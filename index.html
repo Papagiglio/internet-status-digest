@@ -11,96 +11,30 @@ footer{margin-top:2rem;border-top:1px solid #ddd;padding-top:.5rem;font-size:.85
 <header><h1><a href="https://papagiglio.github.io/internet-status-digest/">Internet &amp; Cloud Health Digest</a></h1>
 <p class="note">Major internet, cloud, AI and EDI VAN outages and cyber incidents from the past 24 hours. Published daily around noon Central (America/Chicago), with major incident alerts added as they happen.</p>
 <nav><a href="https://papagiglio.github.io/internet-status-digest/">Latest</a><a href="https://papagiglio.github.io/internet-status-digest/archive.html">Archive</a><a href="https://papagiglio.github.io/internet-status-digest/feed.xml">Subscribe (RSS)</a><a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></nav></header>
-<article><p class="note">Latest: Nov 27, 2026 · <a href="https://papagiglio.github.io/internet-status-digest/2026-11-27.html">permalink</a></p><h1>Internet &amp; Cloud Health Digest — Fri Nov 27, 2026 (noon CST)</h1>
-<p>Source: Scout run 2026-11-27-1030.md, plus live checks (status pages, ransomware.live, BlueVoyant, federal agencies, outage news search)</p>
+<article><p class="note">Latest: Nov 29, 2026 · <a href="https://papagiglio.github.io/internet-status-digest/2026-11-29.html">permalink</a></p><h1>Internet &amp; Cloud Health Digest — Sun Nov 29, 2026 (noon CST)</h1>
+<p>Source: Scout run 2026-11-29-1035.md, plus live checks (Cleo, OCI, Azure, Microsoft 365, Cloudflare, FAA NAS, CISA KEV, ransomware.live, BlueVoyant, outage and federal news searches)</p>
 <h2>1. Cyber incidents</h2>
-<p><strong>U.S. Air Force Cloud One breach</strong></p>
+<p><strong>Foxconn / Hon Hai Precision Industry</strong></p>
 <ul>
-<li>Industry: Government / Defense</li>
-<li>Country / Location: United States (Department of the Air Force)</li>
-<li>Threat Actor: Unknown</li>
-<li>Date Reported: Nov 27</li>
-<li>Status: Investigating</li>
-<li>Summary: Reuters sources say hackers breached the Air Force's flagship Cloud One platform, found within the past month during an upgrade, and it has disrupted the platform. Scope, attacker and any data theft are unconfirmed, and the Air Force declined to comment.</li>
-<li>Supply chain / third-party risk: Cloud One hosts sensitive tactical, personnel and logistics data, so defense contractors and connected systems may be exposed.</li>
-<li>Source: <a href="https://www.cnbc.com/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform.html">CNBC/Reuters</a></li>
+<li>Industry: Manufacturing (electronics)</li>
+<li>Country / Location: Taiwan (parent HQ); the leaked data concerns Chinese candidates and staff</li>
+<li>Threat actor: WhiteArmor ransomware</li>
+<li>Date reported: Nov 29</li>
+<li>Status: Claimed (unverified; Foxconn has not commented)</li>
+<li>Summary: WhiteArmor listed "Foxxcon" on its leak site. It claims HR and recruitment data on about 205,000 job candidates with Chinese national ID numbers, 1,546 employee identities, 19,734 supplier records and factory access logs, and it demands $15M.</li>
+<li>Supply chain / third-party risk: Supplier records and factory station-pass logs could expose Foxconn's many electronics customers and suppliers to targeted phishing or access abuse.</li>
+<li>Source: <a href="https://breachnews.com/ransomware/foxconn-whitearmor-ransomware-leak-site-claim/">BreachNews</a></li>
 </ul>
-<p><strong>UK Department for Work and Pensions (DWP)</strong></p>
+<p><strong>GoDaddy</strong></p>
 <ul>
-<li>Industry: Government</li>
-<li>Country / Location: United Kingdom</li>
-<li>Threat Actor: Unknown</li>
-<li>Date Reported: Nov 27</li>
-<li>Status: Investigating</li>
-<li>Summary: DWP took some online services offline as a precaution after a cyber incident and is working with the NCSC. Regular benefit and pension payments are not affected.</li>
-<li>Supply chain / third-party risk: Contractors and agencies that connect to DWP online services may see disruption; scope not stated.</li>
-<li>Source: <a href="https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services">GOV.UK</a>, <a href="https://www.bbc.com/news/live/c6rrg94lgjrjt">BBC</a></li>
-</ul>
-<p><strong>Manchester Airports Group (MAG)</strong></p>
-<ul>
-<li>Industry: Logistics &amp; Transportation (airports)</li>
-<li>Country / Location: United Kingdom (Manchester, Stansted, East Midlands)</li>
-<li>Threat Actor: Unknown</li>
-<li>Date Reported: Nov 27</li>
-<li>Status: Confirmed</li>
-<li>Summary: MAG says an unauthorized third party accessed data on about 8.7 million customers, mostly email addresses, linked to Wi-Fi sign-ups, parking, lounges and fast-track. No payment data was affected and flight operations were not impacted.</li>
-<li>Supply chain / third-party risk: Customer contact data could fuel phishing against travelers; the access path has not been detailed.</li>
-<li>Source: <a href="https://ilkha.com/english/world/cyberattack-on-three-uk-airports-exposes-data-of-87-million-passengers-558060">İLKHA</a></li>
-</ul>
-<p><strong>Octopus Cards Limited</strong></p>
-<ul>
-<li>Industry: Payments / Transportation</li>
-<li>Country / Location: Hong Kong</li>
-<li>Threat Actor: Unknown</li>
-<li>Date Reported: Nov 27</li>
-<li>Status: Confirmed</li>
-<li>Summary: Octopus detected abnormal activity on Nov 27 and contained it. About 7,500 customers (names, photos, some auto-top-up bank code and amount) and about 22,000 merchants' contact details were affected. Core services still operate and no financial loss has been found.</li>
-<li>Supply chain / third-party risk: Merchant contact data could be used for targeted phishing.</li>
-<li>Source: <a href="https://www.octopus.com.hk/en/corporate/media/press-releases/2026/20261127.html">Octopus press release</a></li>
-</ul>
-<p><strong>SmartPLAY (LCSD contractor system)</strong></p>
-<ul>
-<li>Industry: Government services / Technology provider</li>
-<li>Country / Location: Hong Kong</li>
-<li>Threat Actor: Unknown</li>
-<li>Date Reported: Nov 26–27</li>
-<li>Status: Confirmed</li>
-<li>Summary: Hong Kong's LCSD confirmed its SmartPLAY booking system was illegally accessed, involving personal data linked to about 90,000 Leisure Link accounts. The contractor stopped the hack and the department is investigating.</li>
-<li>Supply chain / third-party risk: The flaw sits in a contractor-run system, so other systems from the same vendor may be affected.</li>
-<li>Source: <a href="https://www.news.gov.hk/eng/2026/11/20261127/20261127_193618_305.html">news.gov.hk</a></li>
-</ul>
-<p><strong>Aptean (ERP software vendor)</strong></p>
-<ul>
-<li>Industry: Technology Provider (ERP for manufacturers, distributors, food)</li>
-<li>Country / Location: United States, Alpharetta, Georgia</li>
-<li>Threat Actor: The Gentlemen</li>
-<li>Date Reported: Nov 26</li>
-<li>Status: Claimed</li>
-<li>Summary: The Gentlemen listed Aptean on its leak site, claiming many terabytes of data including client files. Aptean has made no statement and the claim is unverified.</li>
-<li>Supply chain / third-party risk: High, since Aptean's software serves many manufacturing and food customers.</li>
-<li>Source: <a href="https://breachnews.com/ransomware/the-gentlemen-ransomware-aptean-erp-claim/">BreachNews</a></li>
-</ul>
-<p><strong>Restaurant Brands International (Burger King, Tim Hortons, Popeyes)</strong></p>
-<ul>
-<li>Industry: Food &amp; Retail</li>
-<li>Country / Location: Canada, Toronto (not stated in source; HQ per public record; verify)</li>
-<li>Threat Actor: Inception</li>
-<li>Date Reported: Nov 26</li>
-<li>Status: Claimed</li>
-<li>Summary: Inception claims about 800,000 files (support tickets, loyalty records, partial payment details, OneDrive and Slack exports) and gave a 48-hour deadline. No samples have been shown.</li>
-<li>Supply chain / third-party risk: Franchisee and customer data may be exposed; unverified.</li>
-<li>Source: <a href="https://cybernews.com/security/burger-king-owner-ransomware-claims/">Cybernews</a></li>
-</ul>
-<p><strong>USA Today (Gannett)</strong></p>
-<ul>
-<li>Industry: Media</li>
-<li>Country / Location: United States, New York</li>
-<li>Threat Actor: n0n ransomware group</li>
-<li>Date Reported: Nov 26</li>
-<li>Status: Claimed</li>
-<li>Summary: n0n claims it stole about 166 million subscriber identity records. The company has not yet commented.</li>
-<li>Supply chain / third-party risk: Large subscriber dataset could drive phishing and fraud.</li>
-<li>Source: <a href="https://cybernews.com/security/usa-today-hacker-data-breach/">Cybernews</a></li>
+<li>Industry: Technology provider (domains and web hosting)</li>
+<li>Country / Location: United States (Tempe, Arizona HQ per public record; the source does not state it)</li>
+<li>Threat actor: Inception ransomware</li>
+<li>Date reported: Nov 27 (not reported to you before)</li>
+<li>Status: Claimed (GoDaddy has not acknowledged it)</li>
+<li>Summary: Inception posted about 37.5GB (about 10,800 files) allegedly from GoDaddy. It includes meeting and all-hands videos, internal data-lake configurations, about 570 code files and employee PII. Researchers note older timestamps may limit the impact.</li>
+<li>Supply chain / third-party risk: Moderate. Internal configs and employee data could aid targeted scams against GoDaddy customers, but no customer data is claimed.</li>
+<li>Source: <a href="https://cybernews.com/security/godaddy-data-leak-inception-ransomware/">Cybernews</a></li>
 </ul>
 <h2>2. Notable Ransomware Victims</h2>
 <table>
@@ -117,109 +51,82 @@ footer{margin-top:2rem;border-top:1px solid #ddd;padding-top:.5rem;font-size:.85
 </thead>
 <tbody>
 <tr>
-<td>Nov 26</td>
-<td>SynCardia Systems</td>
-<td>Healthcare</td>
-<td>United States, Tucson, Arizona</td>
-<td>The Gentlemen</td>
+<td>Nov 29</td>
+<td>Ghana Civil Aviation Authority</td>
+<td>Government / Aviation</td>
+<td>Ghana</td>
+<td>Eclipse</td>
 <td>Claimed</td>
-<td>Claims 1.5 TB of finance, clinical and engineering data from the artificial heart maker, unverified (<a href="https://breachnews.com/ransomware/the-gentlemen-ransomware-syncardia-artificial-heart-claim/">BreachNews</a>).</td>
+<td>Listed on Eclipse's leak site, per the tracker (<a href="https://www.ransomware.live/recent">ransomware.live</a>).</td>
 </tr>
 <tr>
-<td>Nov 27</td>
-<td>Brit Insurance</td>
-<td>Insurance</td>
-<td>United Kingdom</td>
-<td>IncRansom</td>
-<td>Claimed</td>
-<td>Listed on ransomware.live today (<a href="https://www.ransomware.live/recent">ransomware.live</a>).</td>
-</tr>
-<tr>
-<td>Nov 27</td>
-<td>Wolters Kluwer</td>
-<td>Technology / Publishing</td>
-<td>Netherlands</td>
-<td>Direwolf</td>
-<td>Claimed</td>
-<td>Listed on ransomware.live today (<a href="https://www.ransomware.live/recent">ransomware.live</a>).</td>
-</tr>
-<tr>
-<td>Nov 26</td>
-<td>Eversource</td>
-<td>Utilities</td>
+<td>Nov 29</td>
+<td>Illinois Telephone</td>
+<td>Telecom (by name)</td>
 <td>United States</td>
-<td>Whitearmor</td>
-<td>Claimed</td>
-<td>Listed on ransomware.live (<a href="https://www.ransomware.live/recent">ransomware.live</a>).</td>
-</tr>
-<tr>
-<td>Nov 26</td>
-<td>Monolithic Power Systems</td>
-<td>Semiconductors</td>
-<td>United States</td>
-<td>PixelLeaks</td>
-<td>Claimed</td>
-<td>Listed on ransomware.live (<a href="https://www.ransomware.live/recent">ransomware.live</a>).</td>
-</tr>
-<tr>
-<td>Nov 27</td>
-<td>AVI-SPL</td>
-<td>Technology / AV integration</td>
-<td>United States</td>
-<td>iah6477</td>
-<td>Claimed</td>
-<td>Listed on ransomware.live, alongside Pregis and Blackstone Consulting from the same group (<a href="https://www.ransomware.live/recent">ransomware.live</a>).</td>
-</tr>
-<tr>
-<td>Nov 27</td>
-<td>Pregis</td>
-<td>Manufacturing (packaging)</td>
-<td>United States</td>
-<td>iah6477</td>
-<td>Claimed</td>
-<td>Listed on ransomware.live (<a href="https://www.ransomware.live/recent">ransomware.live</a>).</td>
-</tr>
-<tr>
-<td>Nov 27</td>
-<td>Thomas More University</td>
-<td>Education</td>
-<td>Belgium</td>
 <td>Qilin</td>
 <td>Claimed</td>
-<td>Listed on ransomware.live (<a href="https://www.ransomware.live/recent">ransomware.live</a>).</td>
+<td>Listed on Qilin's leak site (<a href="https://www.ransomware.live/recent">ransomware.live</a>).</td>
 </tr>
 <tr>
-<td>Nov 27</td>
-<td>Ferrometalco; US CNC Machine Company</td>
-<td>Manufacturing</td>
-<td>Colombia; United States</td>
-<td>SoulGroup</td>
+<td>Nov 29</td>
+<td>GMG Group</td>
+<td>Not stated</td>
+<td>United Kingdom</td>
+<td>Rhysida</td>
 <td>Claimed</td>
-<td>Both listed on ransomware.live (<a href="https://www.ransomware.live/recent">ransomware.live</a>).</td>
+<td>Listed on Rhysida's leak site (<a href="https://www.ransomware.live/recent">ransomware.live</a>).</td>
+</tr>
+<tr>
+<td>Nov 29</td>
+<td>Legacy Group Holdings</td>
+<td>Not stated</td>
+<td>Australia</td>
+<td>Qilin</td>
+<td>Claimed</td>
+<td>Listed on Qilin's leak site (<a href="https://www.ransomware.live/recent">ransomware.live</a>).</td>
+</tr>
+<tr>
+<td>Nov 29</td>
+<td>WRLD Capital Holdings Inc.</td>
+<td>Finance (by name)</td>
+<td>United States</td>
+<td>Qilin</td>
+<td>Claimed</td>
+<td>Listed on Qilin's leak site (<a href="https://www.ransomware.live/recent">ransomware.live</a>).</td>
+</tr>
+<tr>
+<td>Nov 29</td>
+<td>Garcia Law, LLC</td>
+<td>Legal services</td>
+<td>United States</td>
+<td>Rhysida</td>
+<td>Claimed</td>
+<td>Listed on Rhysida's leak site (<a href="https://www.ransomware.live/recent">ransomware.live</a>).</td>
+</tr>
+<tr>
+<td>Nov 28</td>
+<td>Gibson Hill, P.C.</td>
+<td>Legal services</td>
+<td>United States, Houston, Texas</td>
+<td>Rhysida</td>
+<td>Claimed</td>
+<td>Law firm listed on Rhysida's leak site (<a href="https://www.ransomware.live/recent">ransomware.live</a>).</td>
+</tr>
+<tr>
+<td>Nov 29</td>
+<td>Cansure</td>
+<td>Not stated</td>
+<td>Canada</td>
+<td>Beast</td>
+<td>Claimed</td>
+<td>Listed on Beast's leak site (<a href="https://www.ransomware.live/recent">ransomware.live</a>).</td>
 </tr>
 </tbody>
 </table>
-<h2>3. US federal agencies</h2>
+<h2>3. Internet and network outages, cloud, SaaS, EDI</h2>
 <ul>
-<li>U.S. Air Force Cloud One intrusion is covered in section 1. FAA NAS status shows only routine airport events and no ground stop. IRS, SSA, USPS, CISA emergency directives and shutdowns: nothing new found.</li>
-</ul>
-<h2>4. AI service outages</h2>
-<ul>
-<li>Claude (Anthropic), Global: brief "degraded performance for Claude Fable 5.2" incident, listed as resolved by one source and "monitoring" by another, status: monitoring/resolved. <a href="https://status.claude.com/">Claude Status</a> / <a href="https://rewindex.com/outages/2026-11-27">Rewindex</a></li>
-</ul>
-<h2>5. Internet, network, cloud, SaaS and EDI</h2>
-<ul>
-<li>Twilio, UK/Mexico/US carriers: SMS/MMS delivery delays, ongoing. <a href="https://rewindex.com/outages/2026-11-27">Rewindex</a></li>
-<li>Akamai, Global: Edge Delivery problems listed as active, ongoing, unconfirmed on Akamai's page. <a href="https://cyberattack.ai/outages">CyberAttack.ai</a></li>
-<li>Russia (Moscow, St. Petersburg, Tatarstan): mobile internet disruptions, ongoing. <a href="https://www.mentoday.ru/technics/news/27-11-2026/internet-propal-v-moskve-peterburge-i-tatarstane-chto-so-svyazyu-v-regionah-rossii-27-noyabrya/">Mentoday</a></li>
-<li>Lloyds/Halifax apps, UK: Black Friday morning outage, resolved/unknown (Scout).</li>
-<li>Cloudflare, Global: minor ongoing Workers/Queues event-subscription issue. <a href="https://www.cloudflarestatus.com/">Cloudflare Status</a></li>
-<li>All clear: Cleo, OCI (Normal Performance), Azure (no active events), Google Cloud, Microsoft 365; AWS only the long-running me-central-1/me-south-1 events. EDI VANs checked (no issues found beyond Twilio).</li>
-<li>BlueVoyant: blog covers PHP2Shell residual supply chain exposure and weaponized AI coding tools; no new incident. <a href="https://www.bluevoyant.com/blog">BlueVoyant</a></li>
-</ul>
-<h2>6. Status changes</h2>
-<ul>
-<li>FinCEN (United States): still offline per X-sourced reports; no new confirmation (still investigating).</li>
-<li>Keio, 1Password, Mitel MiCollab: no change since the last digest.</li>
+<li>Fly.io, Tokyo, Japan (NRT region): partial outage from an upstream provider's switch crash starting 9:24 AM CST; connectivity restored and under monitoring. Status: ongoing (monitoring). <a href="https://status.flyio.net/incidents/01M8M1ZG69411Y1THM51AFRZ5H">Fly.io status</a></li>
+<li>All clear: Cleo, OCI (Normal Performance), Azure (no events), Microsoft 365 (no issues posted), AWS (only the long-running Middle East regions), Google Cloud, Cloudflare (minor items only, nothing customer-wide), OpenText/SPS/TrueCommerce/Descartes (no incidents found). FAA NAS: no nationwide ground stop (only Florida volume and weather delays). IRS, SSA, VA, USCIS and other federal agencies: nothing new found.</li>
 </ul></article>
 <footer>Each item links to its original source. <a href="https://papagiglio.github.io/internet-status-digest/archive.html">All past digests</a> · <a href="https://papagiglio.github.io/internet-status-digest/feed.xml">RSS</a> · <a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></footer></body></html>

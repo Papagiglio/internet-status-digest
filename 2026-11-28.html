@@ -1,0 +1,177 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Internet &amp; Cloud Health Digest — Nov 28, 2026</title>
+<link rel="alternate" type="application/rss+xml" title="Internet &amp; Cloud Health Digest (RSS)" href="https://papagiglio.github.io/internet-status-digest/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="Internet &amp; Cloud Health Digest (Atom)" href="https://papagiglio.github.io/internet-status-digest/atom.xml">
+<link rel="canonical" href="https://papagiglio.github.io/internet-status-digest/2026-11-28.html"><style>body{font:16px/1.6 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:46rem;margin:0 auto;padding:1rem;color:#1d1d1f;background:#fff}
+header{border-bottom:2px solid #0b5cad;margin-bottom:1rem;padding-bottom:.5rem}header h1{margin:.2rem 0;font-size:1.5rem}header h1 a{color:inherit;text-decoration:none}
+nav a,.sub a{margin-right:1rem}a{color:#0b5cad}ul{padding-left:1.2rem}li{margin:.2rem 0}.note{color:#555;font-size:.9rem}
+article p strong:only-child{display:block;margin-top:1.2rem;font-size:1.05rem}code{background:#f2f2f2;padding:0 .2rem;border-radius:3px}
+footer{margin-top:2rem;border-top:1px solid #ddd;padding-top:.5rem;font-size:.85rem;color:#666}
+@media (prefers-color-scheme:dark){body{background:#111;color:#e6e6e6}a{color:#6cb4ff}code{background:#222}.note,footer{color:#aaa}}</style></head><body>
+<header><h1><a href="https://papagiglio.github.io/internet-status-digest/">Internet &amp; Cloud Health Digest</a></h1>
+<p class="note">Major internet, cloud, AI and EDI VAN outages and cyber incidents from the past 24 hours. Published daily around noon Central (America/Chicago), with major incident alerts added as they happen.</p>
+<nav><a href="https://papagiglio.github.io/internet-status-digest/">Latest</a><a href="https://papagiglio.github.io/internet-status-digest/archive.html">Archive</a><a href="https://papagiglio.github.io/internet-status-digest/feed.xml">Subscribe (RSS)</a><a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></nav></header>
+<article><p class="note">Digest for Nov 28, 2026</p><h1>Internet &amp; Cloud Health Digest — Sat Nov 28, 2026 (noon CST)</h1>
+<p>Source: Scout run 2026-11-28-1035.md, plus live checks of status pages, ransomware.live, BlueVoyant, federal agencies and news.</p>
+<h2>1. Cyber incidents</h2>
+<p><strong>Construction Industry Council (CIC) app, Hong Kong</strong></p>
+<ul>
+<li>Industry: Construction / Government statutory body</li>
+<li>Country / Location: Hong Kong</li>
+<li>Threat actor: Unknown</li>
+<li>Date reported: Nov 28</li>
+<li>Status: Investigating</li>
+<li>Summary: CIC detected suspicious activity on its mobile app server on Nov 27 and found unauthorised access to personal data. Up to about 500,000 registered workers (about 85% of the sector) may be affected.</li>
+<li>Supply chain / third-party risk: Contractors and employers that rely on CIC worker registration data could see worker identity data exposed, which raises phishing and impersonation risk.</li>
+<li>Source: <a href="https://www.scmp.com/news/hong-kong/society/article/3376132/hong-kong-construction-sector-hit-cyberattack-affecting-85-registered-workers">SCMP</a></li>
+</ul>
+<p><strong>eCitizen (Government of Kenya)</strong></p>
+<ul>
+<li>Industry: Government</li>
+<li>Country / Location: Kenya</li>
+<li>Threat actor: Unknown</li>
+<li>Date reported: Nov 28</li>
+<li>Status: Investigating (data reportedly being leaked)</li>
+<li>Summary: Hackers have begun leaking data on the dark web that is said to cover 32 million Kenyans, including identity, biometric and health data. Not independently confirmed by the government in the source I read.</li>
+<li>Supply chain / third-party risk: Banks and telecoms that use national ID data for KYC face identity-fraud exposure.</li>
+<li>Source: <a href="https://nation.africa/kenya/news/ecitizen-hackers-begin-leaking-data-of-32-million-kenyans-on-dark-web-5687214">Daily Nation</a></li>
+</ul>
+<p><strong>Pamtek</strong></p>
+<ul>
+<li>Industry: Manufacturing (camera modules / semiconductor equipment)</li>
+<li>Country / Location: South Korea</li>
+<li>Threat actor: Unknown</li>
+<li>Date reported: Nov 27</li>
+<li>Status: Confirmed</li>
+<li>Summary: Pamtek said one server was encrypted by ransomware on Nov 23 and restored it from backup. It reported the incident to KISA and the PIPC, and shareholder and former-employee personal data may be involved.</li>
+<li>Supply chain / third-party risk: Electronics and semiconductor supply-chain customers may receive data notices. Operations were restored.</li>
+<li>Source: <a href="https://www.thelec.net/news/articleView.html?idxno=15984">The Elec</a></li>
+</ul>
+<p><strong>Korea Post</strong></p>
+<ul>
+<li>Industry: Logistics / Postal</li>
+<li>Country / Location: South Korea</li>
+<li>Threat actor: Unknown</li>
+<li>Date reported: Nov 28</li>
+<li>Status: Confirmed</li>
+<li>Summary: Korea Post confirmed a data breach affecting at least 113,000 customers.</li>
+<li>Supply chain / third-party risk: Shippers and senders using Korea Post may have customer data exposed.</li>
+<li>Source: <a href="https://www.koreaherald.com/article/10952405">Korea Herald</a></li>
+</ul>
+<p><strong>OSGeo GeoServer and Drupal Core exploited (CISA KEV)</strong></p>
+<ul>
+<li>Industry: Technology providers / open-source software</li>
+<li>Country / Location: Global</li>
+<li>Threat actor: Unknown</li>
+<li>Date reported: Nov 27</li>
+<li>Status: Confirmed, actively exploited</li>
+<li>Summary: CISA added GeoServer (CVE-2026-120705 XML injection, CVE-2026-129243 authorization flaw) and Drupal Core (CVE-2026-136716) to the Known Exploited Vulnerabilities catalog.</li>
+<li>Supply chain / third-party risk: Both are widely embedded in mapping and web platforms, so check vendors and hosted sites for exposure and patch.</li>
+<li>Source: <a href="https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog">CISA</a></li>
+</ul>
+<h2>2. Notable Ransomware Victims</h2>
+<table>
+<thead>
+<tr>
+<th>Day</th>
+<th>Organization</th>
+<th>Industry</th>
+<th>Country / Location</th>
+<th>Group</th>
+<th>Status</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nov 28</td>
+<td>Multotec</td>
+<td>Manufacturing (mining equipment)</td>
+<td>South Africa</td>
+<td>Rhysida</td>
+<td>Claimed</td>
+<td>Listed on Rhysida's leak site. (<a href="https://www.ransomware.live/recent">ransomware.live</a>)</td>
+</tr>
+<tr>
+<td>Nov 28</td>
+<td>Decor-rest Furniture</td>
+<td>Manufacturing (furniture)</td>
+<td>Canada</td>
+<td>Qilin</td>
+<td>Claimed</td>
+<td>Listed on Qilin's leak site. (<a href="https://www.ransomware.live/recent">ransomware.live</a>)</td>
+</tr>
+<tr>
+<td>Nov 28</td>
+<td>Servicios Integrales de Salud (SiSalud)</td>
+<td>Healthcare</td>
+<td>Mexico</td>
+<td>Rhysida</td>
+<td>Claimed</td>
+<td>Listed on Rhysida's leak site. (<a href="https://www.ransomware.live/recent">ransomware.live</a>)</td>
+</tr>
+<tr>
+<td>Nov 28</td>
+<td>Marietta Dermatology Associates; Konicom, Inc.; McGlynn &amp; McGlynn</td>
+<td>Healthcare; Technology; Professional services</td>
+<td>United States</td>
+<td>Pear</td>
+<td>Claimed</td>
+<td>All three posted by Pear on the same day. (<a href="https://www.ransomware.live/recent">ransomware.live</a>)</td>
+</tr>
+<tr>
+<td>Nov 28</td>
+<td>GAIA Group Srl</td>
+<td>Not stated</td>
+<td>Italy</td>
+<td>Payload</td>
+<td>Claimed</td>
+<td>Listed on the Payload leak site. (<a href="https://www.ransomware.live/recent">ransomware.live</a>)</td>
+</tr>
+<tr>
+<td>Nov 28</td>
+<td>Chaparral Software</td>
+<td>Technology</td>
+<td>Not stated</td>
+<td>Rhysida</td>
+<td>Claimed</td>
+<td>Software vendor listed on Rhysida's leak site. (<a href="https://www.ransomware.live/recent">ransomware.live</a>)</td>
+</tr>
+<tr>
+<td>Nov 27</td>
+<td>Cinelandia S.p.A; Samlut and Company, P.A.</td>
+<td>Entertainment; Accounting</td>
+<td>Italy; United States</td>
+<td>INC Ransom</td>
+<td>Claimed</td>
+<td>Both posted by INC Ransom. (<a href="https://www.ransomware.live/recent">ransomware.live</a>)</td>
+</tr>
+<tr>
+<td>Nov 27</td>
+<td>Rogers Group; Blackstone Consulting</td>
+<td>Not stated; Consulting</td>
+<td>Canada; United States</td>
+<td>iah6477</td>
+<td>Claimed</td>
+<td>Both posted by iah6477. (<a href="https://www.ransomware.live/recent">ransomware.live</a>)</td>
+</tr>
+</tbody>
+</table>
+<h2>3. AI service outages</h2>
+<ul>
+<li>OpenAI (ChatGPT and API), Global: increased error rate from 11:46 AM PT, caused by a production database change, and normal operation resumed at 11:57 AM PT on Nov 28. Status: resolved. <a href="https://status.openai.com/incidents/01JMYB5Z3WF58PNNGPBZH4KE5M/write-up">OpenAI Status</a></li>
+</ul>
+<h2>4. Internet, network, cloud, SaaS and EDI</h2>
+<ul>
+<li>DR Congo, nationwide: national internet blackout reported by NetSurveil (connectivity score 12/100) since Nov 28. Status: ongoing, single-source. <a href="https://netsurveil.com/">NetSurveil</a></li>
+<li>Twilio, Kenya (Safaricom) and Ethiopia (MTN): SMS delivery and receipt delays, plus SendGrid email delays to Apple Private Relay addresses (Global). Status: ongoing, investigating. <a href="http://outages.live/">outages.live</a></li>
+<li>Cloudflare, United States and Brazil (Columbus, Dallas, Atlanta, São Paulo): Workers subrequests intermittently returned 403 / error 1000 from 10:45 PM to 11:38 PM CST on Nov 27. Status: resolved (minor). <a href="https://www.host-tracker.com/en/is-cloudflare-down/incidents/2026-11-28-0445">Host-Tracker</a></li>
+<li>Palo Alto, Fortinet, CrowdStrike, Zscaler, Akamai: no new incidents. Fortinet FortiSOAR PHP flaws (DoS only, no exploitation reported) are patched. <a href="https://www.fortiguard.com/psirt/FG-IR-26-186">Fortinet PSIRT</a></li>
+<li>BlueVoyant: its newest blog post is on residual PHP2Shell supply-chain exposure, with no new incident. <a href="https://www.bluevoyant.com/blog">BlueVoyant</a></li>
+<li>All clear: Cleo (all operational), OCI (Normal Performance), Azure (no active events), Microsoft 365/Outlook/Teams, Google Cloud. AWS has only the long-running Middle East region events. Other EDI VANs: no issues found. Federal agencies checked and clear: FAA NAS shows routine delays only with no ground stop; IRS, SSA, VA, CMS, USCIS, FEMA, NWS, USPS, SAM.gov, CISA emergency directives and shutdown: nothing new.</li>
+</ul>
+<h2>5. Status changes</h2>
+<ul>
+<li>Thomas More University of Applied Sciences (Belgium): Claimed → Confirmed. It confirmed personal data was stolen in a Webforms security incident after the Qilin claim. <a href="https://breachnews.com/ransomware/thomas-more-university-qilin-ransomware-leak-site-claim/">Breachnews</a></li>
+</ul></article>
+<footer>Each item links to its original source. <a href="https://papagiglio.github.io/internet-status-digest/archive.html">All past digests</a> · <a href="https://papagiglio.github.io/internet-status-digest/feed.xml">RSS</a> · <a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></footer></body></html>
