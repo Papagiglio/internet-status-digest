@@ -3,7 +3,7 @@
 <link rel="alternate" type="text/html" href="https://papagiglio.github.io/internet-status-digest/"/><link rel="self" type="application/atom+xml" href="https://papagiglio.github.io/internet-status-digest/atom.xml"/>
 <updated>2026-11-29T12:00:00-06:00</updated><author><name>Internet Status</name></author>
 <entry><title>Internet &amp; Cloud Health Digest — Nov 29, 2026</title><link rel="alternate" type="text/html" href="https://papagiglio.github.io/internet-status-digest/2026-11-29.html"/><id>https://papagiglio.github.io/internet-status-digest/2026-11-29.html</id>
-<published>2026-11-29T12:00:00-06:00</published><updated>2026-11-29T12:00:00-06:00</updated><summary>Foxconn / Hon Hai Precision Industry; GoDaddy; Fly.io, Tokyo, Japan (NRT region): partial outage from an upstream provider&#x27;s switch crash starting 9:24 AM CST; connectivity restored and under monitoring</summary><content type="html">&lt;h1&gt;Internet &amp;amp; Cloud Health Digest — Sun Nov 29, 2026 (noon CST)&lt;/h1&gt;
+<published>2026-11-29T12:00:00-06:00</published><updated>2026-11-29T12:00:00-06:00</updated><summary>Foxconn / Hon Hai Precision Industry; GoDaddy; Fly.io, Tokyo, Japan (NRT region): partial outage from an upstream provider&#x27;s switch crash starting about 10:24 AM CST; connectivity restored and under monitoring</summary><content type="html">&lt;h1&gt;Internet &amp;amp; Cloud Health Digest — Sun Nov 29, 2026 (noon CST)&lt;/h1&gt;
 &lt;p&gt;Source: Scout run 2026-11-29-1035.md, plus live checks (Cleo, OCI, Azure, Microsoft 365, Cloudflare, FAA NAS, CISA KEV, ransomware.live, BlueVoyant, outage and federal news searches)&lt;/p&gt;
 &lt;h2&gt;1. Cyber incidents&lt;/h2&gt;
 &lt;p&gt;&lt;strong&gt;Foxconn / Hon Hai Precision Industry&lt;/strong&gt;&lt;/p&gt;
@@ -118,7 +118,7 @@
 &lt;/table&gt;
 &lt;h2&gt;3. Internet and network outages, cloud, SaaS, EDI&lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;Fly.io, Tokyo, Japan (NRT region): partial outage from an upstream provider&#x27;s switch crash starting 9:24 AM CST; connectivity restored and under monitoring. Status: ongoing (monitoring). &lt;a href=&quot;https://status.flyio.net/incidents/01M8M1ZG69411Y1THM51AFRZ5H&quot;&gt;Fly.io status&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Fly.io, Tokyo, Japan (NRT region): partial outage from an upstream provider&#x27;s switch crash starting about 10:24 AM CST; connectivity restored and under monitoring. Status: ongoing (monitoring). &lt;a href=&quot;https://status.flyio.net/incidents/01M8M1ZG69411Y1THM51AFRZ5H&quot;&gt;Fly.io status&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;All clear: Cleo, OCI (Normal Performance), Azure (no events), Microsoft 365 (no issues posted), AWS (only the long-running Middle East regions), Google Cloud, Cloudflare (minor items only, nothing customer-wide), OpenText/SPS/TrueCommerce/Descartes (no incidents found). FAA NAS: no nationwide ground stop (only Florida volume and weather delays). IRS, SSA, VA, USCIS and other federal agencies: nothing new found.&lt;/li&gt;
 &lt;/ul&gt;</content></entry>
 <entry><title>Internet &amp; Cloud Health Digest — Nov 28, 2026</title><link rel="alternate" type="text/html" href="https://papagiglio.github.io/internet-status-digest/2026-11-28.html"/><id>https://papagiglio.github.io/internet-status-digest/2026-11-28.html</id>
