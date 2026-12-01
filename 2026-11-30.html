@@ -1,0 +1,218 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Internet &amp; Cloud Health Digest — Nov 30, 2026</title>
+<link rel="alternate" type="application/rss+xml" title="Internet &amp; Cloud Health Digest (RSS)" href="https://papagiglio.github.io/internet-status-digest/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="Internet &amp; Cloud Health Digest (Atom)" href="https://papagiglio.github.io/internet-status-digest/atom.xml">
+<link rel="canonical" href="https://papagiglio.github.io/internet-status-digest/2026-11-30.html"><style>body{font:16px/1.6 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:46rem;margin:0 auto;padding:1rem;color:#1d1d1f;background:#fff}
+header{border-bottom:2px solid #0b5cad;margin-bottom:1rem;padding-bottom:.5rem}header h1{margin:.2rem 0;font-size:1.5rem}header h1 a{color:inherit;text-decoration:none}
+nav a,.sub a{margin-right:1rem}a{color:#0b5cad}ul{padding-left:1.2rem}li{margin:.2rem 0}.note{color:#555;font-size:.9rem}
+article p strong:only-child{display:block;margin-top:1.2rem;font-size:1.05rem}code{background:#f2f2f2;padding:0 .2rem;border-radius:3px}
+footer{margin-top:2rem;border-top:1px solid #ddd;padding-top:.5rem;font-size:.85rem;color:#666}
+@media (prefers-color-scheme:dark){body{background:#111;color:#e6e6e6}a{color:#6cb4ff}code{background:#222}.note,footer{color:#aaa}}</style></head><body>
+<header><h1><a href="https://papagiglio.github.io/internet-status-digest/">Internet &amp; Cloud Health Digest</a></h1>
+<p class="note">Major internet, cloud, AI and EDI VAN outages and cyber incidents from the past 24 hours. Published daily around noon Central (America/Chicago), with major incident alerts added as they happen.</p>
+<nav><a href="https://papagiglio.github.io/internet-status-digest/">Latest</a><a href="https://papagiglio.github.io/internet-status-digest/archive.html">Archive</a><a href="https://papagiglio.github.io/internet-status-digest/feed.xml">Subscribe (RSS)</a><a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></nav></header>
+<article><p class="note">Digest for Nov 30, 2026</p><h1>Internet &amp; Cloud Health Digest, Mon Nov 30, 2026 (noon CST)</h1>
+<p>Source: Scout run 2026-11-30-1034.md, plus live checks of Cleo, OCI, Azure, Microsoft 365, FAA NAS, ransomware.live, BlueVoyant, EDI VANs and news.</p>
+<h2>1. Cyber incidents</h2>
+<p><strong>Pacific Blue Cross</strong></p>
+<ul>
+<li>Industry: Healthcare insurance</li>
+<li>Country / Location: Canada, British Columbia</li>
+<li>Threat Actor: Unknown</li>
+<li>Date Reported: Nov 30</li>
+<li>Status: Investigating</li>
+<li>Summary: BC's largest health benefits provider (about 1.7M members) disclosed a major cyber incident that took its website offline and hit some systems. It is working with outside specialists to restore services securely.</li>
+<li>Supply Chain / Third-Party Risk: Employer group-plan clients and claims administration are delayed; members are warned about impersonation scams.</li>
+<li>Source: <a href="https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/">BleepingComputer</a></li>
+</ul>
+<p><strong>CHU de Bordeaux (university hospital)</strong></p>
+<ul>
+<li>Industry: Healthcare</li>
+<li>Country / Location: France, Bordeaux</li>
+<li>Threat Actor: Unknown</li>
+<li>Date Reported: Nov 30 (attack Nov 22)</li>
+<li>Status: Confirmed</li>
+<li>Summary: The hospital confirmed about 30 GB of sensitive patient data was exfiltrated in the Nov 22 attack and warned patients to beware of scams.</li>
+<li>Supply Chain / Third-Party Risk: Patient data exposure; possible downstream phishing against patients and partners.</li>
+<li>Source: <a href="https://www.sudouest.fr/gironde/cyberattaque-au-chu-de-bordeaux-on-connait-l-etendue-des-donnees-exfiltrees-par-les-pirates-31728263.php">Sud Ouest</a></li>
+</ul>
+<p><strong>Internet Initiative Japan (IIJ), MailSaaS Solution for ISPs</strong></p>
+<ul>
+<li>Industry: Technology provider / ISP services</li>
+<li>Country / Location: Japan, Tokyo</li>
+<li>Threat Actor: Unknown</li>
+<li>Date Reported: Nov 30</li>
+<li>Status: Confirmed</li>
+<li>Summary: IIJ confirmed a third party accessed a server in its MailSaaS service for ISPs and cable operators, and some information may have leaked. Its other corporate, platform and IIJmio services were not affected.</li>
+<li>Supply Chain / Third-Party Risk: Affected ISPs and cable operators are being notified individually; their end users' mail data may be exposed.</li>
+<li>Source: <a href="https://www.iij.ad.jp/en/news/pressrelease/2026/1130.html">IIJ notice</a></li>
+</ul>
+<p><strong>easyDNS</strong></p>
+<ul>
+<li>Industry: DNS / domain registrar and hosting</li>
+<li>Country / Location: Canada</li>
+<li>Threat Actor: Unknown</li>
+<li>Date Reported: Nov 30 (detected Nov 26)</li>
+<li>Status: Confirmed</li>
+<li>Summary: Attackers got into easyDNS's AWS account through an internal monitoring system and stole some customers' personal data and AWS keys; about 100,000 users were notified.</li>
+<li>Supply Chain / Third-Party Risk: Customers' stolen AWS keys were used without authorization, so DNS and hosting customers should rotate credentials.</li>
+<li>Source: <a href="https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/">BleepingComputer</a></li>
+</ul>
+<p><strong>College Board</strong></p>
+<ul>
+<li>Industry: Education services</li>
+<li>Country / Location: United States</li>
+<li>Threat Actor: Unknown</li>
+<li>Date Reported: Nov 30</li>
+<li>Status: Confirmed</li>
+<li>Summary: College Board confirmed a breach of account registration and CSS Profile data after unauthorized password changes.</li>
+<li>Supply Chain / Third-Party Risk: Student and family data exposed; credential-stuffing and phishing risk.</li>
+<li>Source: <a href="https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/">BleepingComputer</a></li>
+</ul>
+<p><strong>Korea Exchange (KRX) listing disclosure system</strong></p>
+<ul>
+<li>Industry: Financial infrastructure</li>
+<li>Country / Location: South Korea, Seoul</li>
+<li>Threat Actor: Unknown</li>
+<li>Date Reported: Nov 30 (found Nov 27)</li>
+<li>Status: Confirmed</li>
+<li>Summary: Malicious code planted in the listing disclosure system exposed names and company phone numbers of 138 people; authorities opened an inspection.</li>
+<li>Supply Chain / Third-Party Risk: Listed-company filing contacts could be targeted for phishing.</li>
+<li>Source: <a href="https://www.koreaherald.com/article/10954028">Korea Herald</a></li>
+</ul>
+<p><strong>Fortinet FortiMail OS command injection (CVE-2026-126158)</strong></p>
+<ul>
+<li>Industry: Technology provider (security vendor)</li>
+<li>Country / Location: Global (Fortinet, United States, Sunnyvale, California)</li>
+<li>Threat Actor: Unknown</li>
+<li>Date Reported: Nov 30 (per Scout)</li>
+<li>Status: Investigating (patch advisory FG-IR-26-210; no exploitation confirmed in my sources)</li>
+<li>Summary: Fortinet published a fix for a FortiMail command injection flaw.</li>
+<li>Supply Chain / Third-Party Risk: Mail gateways at many organizations should be patched.</li>
+<li>Source: <a href="https://networkingpulse.com/news/security/fortimail-os-command-injection-cve-2026-126158/">Networking Pulse</a></li>
+</ul>
+<h2>2. Notable Ransomware Victims</h2>
+<table>
+<thead>
+<tr>
+<th>Day</th>
+<th>Organization</th>
+<th>Industry</th>
+<th>Country / Location</th>
+<th>Group</th>
+<th>Status</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nov 30</td>
+<td>Direct Energy (directenergy.com)</td>
+<td>Energy / Retail utilities</td>
+<td>United States</td>
+<td>LockBit 5</td>
+<td>Claimed</td>
+<td>Listed on LockBit 5's leak site (<a href="https://www.ransomware.live/recent">ransomware.live</a>).</td>
+</tr>
+<tr>
+<td>Nov 30</td>
+<td>City of South Portland</td>
+<td>Government</td>
+<td>United States, Maine (by name)</td>
+<td>Barracuda</td>
+<td>Claimed</td>
+<td>Municipality listed on Barracuda's leak site (<a href="https://www.ransomware.live/recent">ransomware.live</a>).</td>
+</tr>
+<tr>
+<td>Nov 30</td>
+<td>amerifreightsystems.com</td>
+<td>Logistics</td>
+<td>United States</td>
+<td>apt73</td>
+<td>Claimed</td>
+<td>Freight company listed on apt73's leak site (<a href="https://www.ransomware.live/recent">ransomware.live</a>).</td>
+</tr>
+<tr>
+<td>Nov 30</td>
+<td>Dunn Solutions</td>
+<td>Technology / Consulting</td>
+<td>United States</td>
+<td>Aoqin</td>
+<td>Claimed</td>
+<td>Listed on Aoqin's leak site (<a href="https://www.ransomware.live/recent">ransomware.live</a>).</td>
+</tr>
+<tr>
+<td>Nov 30</td>
+<td>Interior Specialists</td>
+<td>Not stated</td>
+<td>United States</td>
+<td>Aoqin</td>
+<td>Claimed</td>
+<td>Listed on Aoqin's leak site (<a href="https://www.ransomware.live/recent">ransomware.live</a>).</td>
+</tr>
+<tr>
+<td>Nov 30</td>
+<td>adorsys</td>
+<td>Technology</td>
+<td>Germany</td>
+<td>Qilin</td>
+<td>Claimed</td>
+<td>Listed on Qilin's leak site (<a href="https://www.ransomware.live/recent">ransomware.live</a>).</td>
+</tr>
+<tr>
+<td>Nov 30</td>
+<td>CD Group Ltd</td>
+<td>Not stated</td>
+<td>United Kingdom</td>
+<td>Qilin</td>
+<td>Claimed</td>
+<td>Listed on Qilin's leak site (<a href="https://www.ransomware.live/recent">ransomware.live</a>).</td>
+</tr>
+<tr>
+<td>Nov 30</td>
+<td>Crue Universidades Españolas</td>
+<td>Education</td>
+<td>Spain</td>
+<td>Qilin</td>
+<td>Claimed</td>
+<td>Listed on Qilin's leak site (<a href="https://www.ransomware.live/recent">ransomware.live</a>).</td>
+</tr>
+<tr>
+<td>Nov 30</td>
+<td>Zhangjiagang Yangtze Spinning Co.</td>
+<td>Manufacturing (textiles)</td>
+<td>China</td>
+<td>Eclipse</td>
+<td>Claimed</td>
+<td>Listed on Eclipse's leak site (<a href="https://www.ransomware.live/recent">ransomware.live</a>).</td>
+</tr>
+<tr>
+<td>Nov 30</td>
+<td>Terme di Tabiano</td>
+<td>Hospitality</td>
+<td>Italy</td>
+<td>Akira</td>
+<td>Claimed</td>
+<td>Listed on Akira's leak site (<a href="https://www.ransomware.live/recent">ransomware.live</a>).</td>
+</tr>
+<tr>
+<td>Nov 30</td>
+<td>Convertech S.A.</td>
+<td>Not stated</td>
+<td>Chile</td>
+<td>Qilin</td>
+<td>Claimed</td>
+<td>Listed on Qilin's leak site (<a href="https://www.ransomware.live/recent">ransomware.live</a>).</td>
+</tr>
+</tbody>
+</table>
+<h2>3. Internet and network outages, cloud, SaaS, EDI</h2>
+<ul>
+<li>Twilio, Global (SMS delays to Israel, Yemen, Egypt; voice post-dial delays to Vodafone Egypt): cause identified, working on a fix. Status: ongoing. <a href="https://onlineornot.com/status">OnlineOrNot feed</a></li>
+<li>Akamai, Global: HTTP/3 edge-delivery issues listed by outage trackers; not confirmed on Akamai's own page. Status: ongoing (unconfirmed). <a href="https://onlineornot.com/status">OnlineOrNot feed</a></li>
+<li>Bluesky, Global: connectivity issues posted on its status page. Status: ongoing. <a href="https://status.bsky.app/cmx3gsb120com13p5skobblza">Bluesky status</a></li>
+<li>Claude (claude.ai), Global: degraded; the Claude for Microsoft 365 add-in disappearing on Mac is still in monitoring. Status: ongoing. <a href="https://status.claude.com/">Claude Status</a></li>
+<li>ChatGPT Work and Codex, Global: elevated errors loading conversations, resolved about 8:50 AM CST. Status: resolved. <a href="https://www.host-tracker.com/en/is-chatgpt-down/incidents/2026-11-30-1450">Host-Tracker</a></li>
+<li>All clear: Cleo (all operational), OCI (Normal Performance), Azure (no events), Microsoft 365/Outlook/Teams (operational), Google Workspace, AWS (only the long-running Middle East regions), FAA NAS (no ground stop; routine delays only), SSA and IRS (operational). Federal agencies checked and clear. No new items found at OpenText, SPS Commerce, TrueCommerce or Descartes. BlueVoyant's newest post (PHP2Shell supply-chain exposure) is already covered.</li>
+</ul></article>
+<footer>Each item links to its original source. <a href="https://papagiglio.github.io/internet-status-digest/archive.html">All past digests</a> · <a href="https://papagiglio.github.io/internet-status-digest/feed.xml">RSS</a> · <a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></footer></body></html>

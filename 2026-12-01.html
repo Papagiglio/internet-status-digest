@@ -1,0 +1,268 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Internet &amp; Cloud Health Digest — Dec 1, 2026</title>
+<link rel="alternate" type="application/rss+xml" title="Internet &amp; Cloud Health Digest (RSS)" href="https://papagiglio.github.io/internet-status-digest/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="Internet &amp; Cloud Health Digest (Atom)" href="https://papagiglio.github.io/internet-status-digest/atom.xml">
+<link rel="canonical" href="https://papagiglio.github.io/internet-status-digest/2026-12-01.html"><style>body{font:16px/1.6 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:46rem;margin:0 auto;padding:1rem;color:#1d1d1f;background:#fff}
+header{border-bottom:2px solid #0b5cad;margin-bottom:1rem;padding-bottom:.5rem}header h1{margin:.2rem 0;font-size:1.5rem}header h1 a{color:inherit;text-decoration:none}
+nav a,.sub a{margin-right:1rem}a{color:#0b5cad}ul{padding-left:1.2rem}li{margin:.2rem 0}.note{color:#555;font-size:.9rem}
+article p strong:only-child{display:block;margin-top:1.2rem;font-size:1.05rem}code{background:#f2f2f2;padding:0 .2rem;border-radius:3px}
+footer{margin-top:2rem;border-top:1px solid #ddd;padding-top:.5rem;font-size:.85rem;color:#666}
+@media (prefers-color-scheme:dark){body{background:#111;color:#e6e6e6}a{color:#6cb4ff}code{background:#222}.note,footer{color:#aaa}}</style></head><body>
+<header><h1><a href="https://papagiglio.github.io/internet-status-digest/">Internet &amp; Cloud Health Digest</a></h1>
+<p class="note">Major internet, cloud, AI and EDI VAN outages and cyber incidents from the past 24 hours. Published daily around noon Central (America/Chicago), with major incident alerts added as they happen.</p>
+<nav><a href="https://papagiglio.github.io/internet-status-digest/">Latest</a><a href="https://papagiglio.github.io/internet-status-digest/archive.html">Archive</a><a href="https://papagiglio.github.io/internet-status-digest/feed.xml">Subscribe (RSS)</a><a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></nav></header>
+<article><p class="note">Digest for Dec 1, 2026</p><h1>Internet &amp; Cloud Health Digest, Tue Dec 1, 2026 (noon CST)</h1>
+<p>Source: Scout run 2026-12-01-1035.md (also 2026-12-01-0535.md), plus live checks of Cleo, OCI, Azure, Microsoft 365, FAA NAS, ransomware.live, BlueVoyant, EDI VANs and news.</p>
+<h2>1. Cyber incidents</h2>
+<p><strong>CISA: AI-driven "agentic offensive framework" attacks on federal, state and critical-infrastructure targets</strong></p>
+<ul>
+<li>Industry: Government / critical infrastructure</li>
+<li>Country / Location: United States (also reported in Canada and Ghana)</li>
+<li>Threat Actor: Unknown (AI pentest tools such as Artex, Cairn, PentAGI, HexStrike)</li>
+<li>Date Reported: Dec 1 (advisory Nov 30)</li>
+<li>Status: Confirmed</li>
+<li>Summary: CISA says it has responded to numerous incidents in which attackers used AI-backed offensive frameworks against federal civilian agencies, state and local governments and critical infrastructure, and published guidance. It would not say how many agencies were hit.</li>
+<li>Supply Chain / Third-Party Risk: Faster, larger-scale intrusions raise the risk for every agency contractor and vendor.</li>
+<li>Source: <a href="https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs">The Record</a></li>
+</ul>
+<p><strong>Rejetto HFS CVE-2026-61500, used to hit Check Point management servers</strong></p>
+<ul>
+<li>Industry: Technology provider</li>
+<li>Country / Location: Global (Rejetto HFS is used worldwide; Check Point is based in Israel)</li>
+<li>Threat Actor: GT13 (per GreyNoise)</li>
+<li>Date Reported: Nov 30 (CISA KEV add)</li>
+<li>Status: Confirmed (actively exploited; federal patch due Dec 3)</li>
+<li>Summary: CISA added the HFS flaw to its exploited list after attackers forged admin cookies and used a compromised HFS server to collect data from 24 already-breached Check Point Security Management servers. CISA also added TYPO3 CMS CVE-2026-125160 (due Dec 14).</li>
+<li>Supply Chain / Third-Party Risk: Compromised security-management servers could expose firewall policies and credentials of many downstream customers.</li>
+<li>Source: <a href="https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html">The Hacker News</a>, <a href="https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog">CISA</a></li>
+</ul>
+<p><strong>VMware vCenter auth bypass CVE-2026-123890</strong></p>
+<ul>
+<li>Industry: Technology provider</li>
+<li>Country / Location: Global (Broadcom/VMware, Palo Alto, California)</li>
+<li>Threat Actor: China-linked actors (per BleepingComputer)</li>
+<li>Date Reported: Nov 30</li>
+<li>Status: Confirmed (exploited as a zero-day since September; patched Nov 19)</li>
+<li>Summary: Attackers have been exploiting the vCenter flaw for about two months before the patch. Unpatched vCenter servers remain at risk.</li>
+<li>Supply Chain / Third-Party Risk: vCenter controls whole virtualization estates, so one compromise can reach many hosted workloads.</li>
+<li>Source: <a href="https://www.bleepingcomputer.com/news/security/vmware-patches-vcenter-zero-day-exploited-in-attacks-since-september/">BleepingComputer</a></li>
+</ul>
+<p><strong>WP Rocket CVE-2026-125812</strong></p>
+<ul>
+<li>Industry: Technology provider (WordPress plugin)</li>
+<li>Country / Location: Global (vendor location not stated)</li>
+<li>Threat Actor: Unknown</li>
+<li>Date Reported: Nov 30</li>
+<li>Status: Confirmed (exploited since Nov 25; fixed in 3.24.2)</li>
+<li>Summary: A critical unauthenticated remote code execution flaw in the WP Rocket plugin is under active attack. Sites should update to 3.24.2.</li>
+<li>Supply Chain / Third-Party Risk: Hosting providers and agencies managing many WordPress sites are exposed.</li>
+<li>Source: <a href="https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html">The Hacker News</a></li>
+</ul>
+<p><strong>Palo Alto Networks PAN-OS / Panorama NGINX HTTP/2 flaws</strong></p>
+<ul>
+<li>Industry: Technology provider (security vendor)</li>
+<li>Country / Location: Global (Palo Alto Networks, Santa Clara, California, United States)</li>
+<li>Threat Actor: Unknown</li>
+<li>Date Reported: Dec 1 (per Scout)</li>
+<li>Status: Investigating (hotfixes available, e.g. 12.2.4-h3 and 12.1.7-h15; no exploitation stated)</li>
+<li>Summary: Critical NGINX HTTP/2 flaws affect PAN-OS and Panorama when HTTP/2 is enabled.</li>
+<li>Supply Chain / Third-Party Risk: Firewalls at many enterprises and managed providers need the hotfix.</li>
+<li>Source: <a href="https://security.paloaltonetworks.com/">Palo Alto Networks</a></li>
+</ul>
+<p><strong>Musashino University school group</strong></p>
+<ul>
+<li>Industry: Education</li>
+<li>Country / Location: Japan</li>
+<li>Threat Actor: Unknown</li>
+<li>Date Reported: Dec 1</li>
+<li>Status: Confirmed</li>
+<li>Summary: The group confirmed ransomware data theft affecting 8,242 people, including 6,204 student and child records.</li>
+<li>Supply Chain / Third-Party Risk: Limited; staff and business contacts were also exposed.</li>
+<li>Source: <a href="https://www.ipcrime.com/2026/12/01/musashino-university-school-group-ransomware-notifies-8242-people/">iPCrime</a></li>
+</ul>
+<p><strong>WHI Holdings (COMPANY HR/payroll suite)</strong></p>
+<ul>
+<li>Industry: Technology provider (HR/payroll software)</li>
+<li>Country / Location: Not stated</li>
+<li>Threat Actor: Unknown</li>
+<li>Date Reported: Nov 30</li>
+<li>Status: Confirmed</li>
+<li>Summary: WHI confirmed that 2,222 HR files for 10 client firms (about 120,000 employees) were stolen, and some were leaked while the attacker threatens to release more.</li>
+<li>Supply Chain / Third-Party Risk: Employee data of ten client companies is exposed through one vendor.</li>
+<li>Source: <a href="https://breachnews.com/breaches/whi-holdings-says-hr-data-on-10-client-companies-leaked-as-attacker-threatens-release/">BreachNews</a></li>
+</ul>
+<p><strong>Shivam Medisoft</strong></p>
+<ul>
+<li>Industry: Healthcare software</li>
+<li>Country / Location: India</li>
+<li>Threat Actor: Unknown</li>
+<li>Date Reported: Dec 1</li>
+<li>Status: Investigating (extortion confirmed; clinical-data exposure not confirmed)</li>
+<li>Summary: The company confirmed an extortion attempt over a claimed 13.6M patient-record breach.</li>
+<li>Supply Chain / Third-Party Risk: Hospital and clinic clients' patient data may be involved.</li>
+<li>Source: <a href="https://www.medianama.com/2026/12/223-shivam-medisoft-extortion-data-breach/">MediaNama</a></li>
+</ul>
+<p><strong>Government of Canada</strong></p>
+<ul>
+<li>Industry: Government</li>
+<li>Country / Location: Canada</li>
+<li>Threat Actor: Unknown</li>
+<li>Date Reported: Dec 1</li>
+<li>Status: Confirmed (per AP headline; I could not open the full article)</li>
+<li>Summary: AP reports Canada confirmed government data was stolen in a cyberattack, with Prime Minister Carney warning about AI-enabled threats.</li>
+<li>Supply Chain / Third-Party Risk: Not stated.</li>
+<li>Source: <a href="https://apnews.com/article/canada-cyberattack-carney-artificial-intelligence-ai-data-compromised-4cc18333bebf1a7a27f72a5de243c35c">AP</a></li>
+</ul>
+<p><strong>Ghana banks and payment systems</strong></p>
+<ul>
+<li>Industry: Financial services</li>
+<li>Country / Location: Ghana</li>
+<li>Threat Actor: Unknown (suspected AI-driven attacks)</li>
+<li>Date Reported: Dec 1</li>
+<li>Status: Investigating</li>
+<li>Summary: Banks and payments were disrupted by suspected AI-driven cyberattacks, and a task force was launched. This is based on an X trending summary, so treat it as unconfirmed.</li>
+<li>Supply Chain / Third-Party Risk: Payment disruption can affect merchants and cross-border partners.</li>
+<li>Source: <a href="https://x.com/i/trending/2127357114767073788">X trending</a></li>
+</ul>
+<h2>2. Notable Ransomware Victims</h2>
+<table>
+<thead>
+<tr>
+<th>Day</th>
+<th>Organization</th>
+<th>Industry</th>
+<th>Country / Location</th>
+<th>Group</th>
+<th>Status</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dec 1</td>
+<td>Costco</td>
+<td>Retail</td>
+<td>United States</td>
+<td>Inception</td>
+<td>Claimed</td>
+<td>Inception claims a 38 GB leak (it also claimed GoDaddy), not confirmed by Costco (<a href="https://www.teiss.co.uk/news/inception-ransomware-group-claims-to-leak-375gb-of-data-stolen-from-godaddy-18556">teiss</a>).</td>
+</tr>
+<tr>
+<td>Dec 1</td>
+<td>Gulf Agency Company</td>
+<td>Shipping / Logistics</td>
+<td>United Arab Emirates</td>
+<td>Wallstreet</td>
+<td>Claimed</td>
+<td>Listed on Wallstreet's leak site (<a href="https://www.ransomware.live/recent">ransomware.live</a>).</td>
+</tr>
+<tr>
+<td>Dec 1</td>
+<td>Master Chemical</td>
+<td>Manufacturing</td>
+<td>United States</td>
+<td>Akira</td>
+<td>Claimed</td>
+<td>Listed on Akira's leak site (<a href="https://www.ransomware.live/recent">ransomware.live</a>).</td>
+</tr>
+<tr>
+<td>Dec 1</td>
+<td>Sicoma OMG</td>
+<td>Manufacturing</td>
+<td>Italy</td>
+<td>Akira</td>
+<td>Claimed</td>
+<td>Listed on Akira's leak site (<a href="https://www.ransomware.live/recent">ransomware.live</a>).</td>
+</tr>
+<tr>
+<td>Dec 1</td>
+<td>Farmers Oil</td>
+<td>Agriculture / Energy</td>
+<td>United States</td>
+<td>Qilin</td>
+<td>Claimed</td>
+<td>Listed on Qilin's leak site (<a href="https://www.ransomware.live/recent">ransomware.live</a>).</td>
+</tr>
+<tr>
+<td>Dec 1</td>
+<td>Aria Systems</td>
+<td>Technology provider</td>
+<td>United States</td>
+<td>Play</td>
+<td>Claimed</td>
+<td>Listed on Play's leak site (<a href="https://www.ransomware.live/recent">ransomware.live</a>).</td>
+</tr>
+<tr>
+<td>Dec 1</td>
+<td>Batten &amp; Shaw, Inc.</td>
+<td>Construction</td>
+<td>United States</td>
+<td>Interlock</td>
+<td>Claimed</td>
+<td>Listed on Interlock's leak site (<a href="https://www.ransomware.live/recent">ransomware.live</a>).</td>
+</tr>
+<tr>
+<td>Dec 1</td>
+<td>SDI Diagnostic Imaging</td>
+<td>Healthcare</td>
+<td>United States</td>
+<td>Booba Project</td>
+<td>Claimed</td>
+<td>Listed on Booba Project's leak site (<a href="https://www.ransomware.live/recent">ransomware.live</a>).</td>
+</tr>
+<tr>
+<td>Dec 1</td>
+<td>iBUYPOWER</td>
+<td>Retail (PC)</td>
+<td>United States</td>
+<td>takahashi</td>
+<td>Claimed</td>
+<td>Listed on takahashi's leak site (<a href="https://www.ransomware.live/recent">ransomware.live</a>).</td>
+</tr>
+<tr>
+<td>Dec 1</td>
+<td>Grupo GIM</td>
+<td>Not stated</td>
+<td>Mexico</td>
+<td>Qilin</td>
+<td>Claimed</td>
+<td>Listed on Qilin's leak site (<a href="https://www.ransomware.live/recent">ransomware.live</a>).</td>
+</tr>
+<tr>
+<td>Dec 1</td>
+<td>Integra Chile</td>
+<td>Not stated</td>
+<td>Chile</td>
+<td>Wallstreet</td>
+<td>Claimed</td>
+<td>Listed on Wallstreet's leak site (<a href="https://www.ransomware.live/recent">ransomware.live</a>).</td>
+</tr>
+</tbody>
+</table>
+<h2>3. US federal agencies</h2>
+<ul>
+<li>USDA (United States, nationwide): new reporting says the cyber incident that took payment and loan applications offline since about Nov 16 required resetting all database passwords; officials say no PII was lost; status ongoing (already reported, see section 6). <a href="https://www.farmersadvance.com/story/news/2026/12/01/cyberattack-hit-usda-impacting-payment-systems/92939575007/">Farmers' Advance/Nextgov</a></li>
+</ul>
+<h2>4. AI service outages</h2>
+<ul>
+<li>ChatGPT and Codex had elevated errors starting and continuing conversations and creating or resuming Codex threads (Global), resolved Dec 1 at 10:18 AM per OpenAI's status page. <a href="https://status.openai.com/incidents/01M8S0Z6V5Y4DN225ZCHTWNE3Z">OpenAI Status</a></li>
+</ul>
+<h2>5. Internet, network, cloud and SaaS</h2>
+<ul>
+<li>Microsoft Outlook.com: some US users saw mail-flow delays of up to an hour after a service update, resolved by about 8 PM CST Nov 30. <a href="https://status.cloud.microsoft/api/posts/m365Consumer">Microsoft status</a></li>
+<li>Cloudflare slow connections via the Seoul (ICN) data center (South Korea), about 6:00 to 8:24 PM CST Nov 30, resolved, minor. <a href="https://squidgrid.net/incident-cloudflare-4d248a63fe">Incident</a></li>
+<li>Egypt: about 24% of reachable networks down since about 10:40 PM CST Nov 29, though independent checks look normal; ongoing/unconfirmed. <a href="https://warnpoint.com/internet-outages">WarnPoint</a></li>
+<li>Malaysia: a national connectivity drop (IODA, about 66% of networks) since 5:10 AM CST Dec 1, possibly a measurement artifact; ongoing/unconfirmed. <a href="https://warnpoint.com/internet-outages">WarnPoint</a></li>
+<li>Spectrum (United States, multiple states): X reports of internet, voice and TV problems, but live trackers show no confirmed nationwide outage; unconfirmed. <a href="https://www.outage.com/spectrum">Outage.com</a></li>
+<li>Pakistan: PEACE submarine cable fault, repairs expected through about Dec 10 with alternate capacity in place; ongoing. <a href="https://www.thenews.pk/story/1451840-another-submarine-cable-hit-by-fault-pta">The News</a></li>
+<li>Localized Vodafone cable outages in Bavaria and in Bochum/Herne/Witten (Germany); ongoing. <a href="https://biz.chosun.com/en/en-international/2026/12/01/62L2NEKWRRFXZNIUYOTTYO4IDY/">Chosun</a></li>
+</ul>
+<h2>6. Status changes</h2>
+<ul>
+<li>Akamai HTTP/3 edge delivery issue (Global): was unconfirmed on Nov 30, now resolved; it ran about 6:38 to 7:22 PM CST Nov 30. <a href="https://downlivemap.com/outage/20929-akamai-outage-december-1-2026/">Downlivemap</a></li>
+<li>Bluesky connectivity (Global): ongoing to resolved; outage was Nov 30 10:10 AM to 2:40 PM CST. <a href="https://x.com/i/trending/2127438561158864998">X</a></li>
+<li>USDA cyber incident (United States): still ongoing, with the new detail that all database passwords were reset (section 3).</li>
+<li>GoDaddy / Inception claim (United States): still claimed; Costco was added to the same group's claims (section 2). <a href="https://www.teiss.co.uk/news/inception-ransomware-group-claims-to-leak-375gb-of-data-stolen-from-godaddy-18556">teiss</a></li>
+</ul>
+<p>All clear: Cleo (0 unresolved), OCI (Normal Performance), Azure (no active events), Microsoft 365 business services, Google Cloud, Google Workspace, FAA NAS (only routine weather/wind delays), and SPS Commerce, TrueCommerce and OpenText EDI networks. Federal agencies checked and clear apart from USDA. BlueVoyant had no new dated post I could confirm in the past 24 hours.</p></article>
+<footer>Each item links to its original source. <a href="https://papagiglio.github.io/internet-status-digest/archive.html">All past digests</a> · <a href="https://papagiglio.github.io/internet-status-digest/feed.xml">RSS</a> · <a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></footer></body></html>
