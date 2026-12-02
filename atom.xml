@@ -1,7 +1,165 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom"><title>Internet &amp; Cloud Health Digest</title><id>https://papagiglio.github.io/internet-status-digest/</id>
 <link rel="alternate" type="text/html" href="https://papagiglio.github.io/internet-status-digest/"/><link rel="self" type="application/atom+xml" href="https://papagiglio.github.io/internet-status-digest/atom.xml"/>
-<updated>2026-12-01T19:58:21-06:00</updated><author><name>Internet Status</name></author>
+<updated>2026-12-02T12:00:00-06:00</updated><author><name>Internet Status</name></author>
+<entry><title>Internet &amp; Cloud Health Digest — Dec 2, 2026</title><link rel="alternate" type="text/html" href="https://papagiglio.github.io/internet-status-digest/2026-12-02.html"/><id>https://papagiglio.github.io/internet-status-digest/2026-12-02.html</id>
+<published>2026-12-02T12:00:00-06:00</published><updated>2026-12-02T12:00:00-06:00</updated><summary>Waterbury Public Schools ransomware attack; BreachForums breached by rival hackers; HPE Networking Central On-Premises: hardcoded credentials; USDA, United States (nationwide): the cyberattack that disrupted farm loan and payment systems is still ongoing; USDA has not publicly confirmed full…</summary><content type="html">&lt;h1&gt;Internet &amp;amp; Cloud Health Digest, Wed Dec 2, 2026 (noon CST)&lt;/h1&gt;
+&lt;p&gt;Source: Scout run 2026-12-02-1030.md (also 2026-12-02-0535.md), plus live checks of Cleo, OCI, Azure, Microsoft 365, FAA NAS, ransomware.live, BlueVoyant, EDI VANs and news.&lt;/p&gt;
+&lt;h2&gt;1. Cyber incidents&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Waterbury Public Schools ransomware attack&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Industry: Education / Local government&lt;/li&gt;
+&lt;li&gt;Country / Location: United States, Waterbury, Connecticut&lt;/li&gt;
+&lt;li&gt;Threat Actor: Unknown&lt;/li&gt;
+&lt;li&gt;Date Reported: Dec 1&lt;/li&gt;
+&lt;li&gt;Status: Confirmed (recovering)&lt;/li&gt;
+&lt;li&gt;Summary: The city says it spotted abnormal activity the day before Thanksgiving and shut systems down; attackers accessed about 1,500 accounts (about 42% of district accounts). Forensics are under way and it may take a month to learn what was accessed.&lt;/li&gt;
+&lt;li&gt;Supply Chain / Third-Party Risk: Email contents in the accessed accounts may expose vendor and parent data.&lt;/li&gt;
+&lt;li&gt;Source: &lt;a href=&quot;https://www.wfsb.com/2026/12/01/waterbury-leaders-release-more-details-school-district-cybersecurity-incident/&quot;&gt;WFSB&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;BreachForums breached by rival hackers&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Industry: Cybercrime forum&lt;/li&gt;
+&lt;li&gt;Country / Location: Not stated&lt;/li&gt;
+&lt;li&gt;Threat Actor: Unknown rival hackers&lt;/li&gt;
+&lt;li&gt;Date Reported: Dec 2&lt;/li&gt;
+&lt;li&gt;Status: Confirmed&lt;/li&gt;
+&lt;li&gt;Summary: A rival group dumped data exposing over 711,000 email addresses tied to the forum.&lt;/li&gt;
+&lt;li&gt;Supply Chain / Third-Party Risk: Low direct risk; exposed addresses may be reused in phishing.&lt;/li&gt;
+&lt;li&gt;Source: &lt;a href=&quot;https://www.theregister.com/cyber-crime/2026/12/02/rival-hackers-put-breachforums-on-the-wrong-side-of-a-data-dump/5313957&quot;&gt;The Register&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;HPE Networking Central On-Premises: hardcoded credentials&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Industry: Technology provider&lt;/li&gt;
+&lt;li&gt;Country / Location: United States, Houston, Texas (HPE HQ)&lt;/li&gt;
+&lt;li&gt;Threat Actor: None (no exploitation reported)&lt;/li&gt;
+&lt;li&gt;Date Reported: Dec 2&lt;/li&gt;
+&lt;li&gt;Status: Patched&lt;/li&gt;
+&lt;li&gt;Summary: HPE patched 21 flaws in Networking Central On-Premises, including two maximum-severity hardcoded credential bugs. No active exploitation was reported.&lt;/li&gt;
+&lt;li&gt;Supply Chain / Third-Party Risk: Unpatched network management consoles could give attackers control of customer networks.&lt;/li&gt;
+&lt;li&gt;Source: &lt;a href=&quot;https://www.bleepingcomputer.com/&quot;&gt;BleepingComputer&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;2. Notable Ransomware Victims&lt;/h2&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Day&lt;/th&gt;
+&lt;th&gt;Organization&lt;/th&gt;
+&lt;th&gt;Industry&lt;/th&gt;
+&lt;th&gt;Country / Location&lt;/th&gt;
+&lt;th&gt;Group&lt;/th&gt;
+&lt;th&gt;Status&lt;/th&gt;
+&lt;th&gt;Summary&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Dec 2&lt;/td&gt;
+&lt;td&gt;McLane Company&lt;/td&gt;
+&lt;td&gt;Retail / food distribution&lt;/td&gt;
+&lt;td&gt;United States&lt;/td&gt;
+&lt;td&gt;WhiteArmor&lt;/td&gt;
+&lt;td&gt;Claimed&lt;/td&gt;
+&lt;td&gt;WhiteArmor says negotiations stalled and posted a small data sample; McLane has made no announcement. &lt;a href=&quot;https://www.ransomware.live/id/TWNMYW5lQFdoaXRlYXJtb3I&quot;&gt;Source&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Dec 2&lt;/td&gt;
+&lt;td&gt;TransUnion&lt;/td&gt;
+&lt;td&gt;Financial services&lt;/td&gt;
+&lt;td&gt;United States (Chicago, Illinois)&lt;/td&gt;
+&lt;td&gt;N0n&lt;/td&gt;
+&lt;td&gt;Claimed&lt;/td&gt;
+&lt;td&gt;N0n claims marketing and identity-graph data; TransUnion says it belongs to a third party and its systems were not compromised. &lt;a href=&quot;https://newsroom.transunion.com/transunion-statement/&quot;&gt;Source&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Dec 1-2&lt;/td&gt;
+&lt;td&gt;LifeStance Health&lt;/td&gt;
+&lt;td&gt;Healthcare&lt;/td&gt;
+&lt;td&gt;United States&lt;/td&gt;
+&lt;td&gt;Redwire&lt;/td&gt;
+&lt;td&gt;Claimed&lt;/td&gt;
+&lt;td&gt;Redwire says it leaked 2.5 GB including about 2.1 million patient records, and one recipient said the details were accurate; LifeStance has not confirmed. &lt;a href=&quot;https://breachnews.com/breaches/lifestance-health-redwire-data-leak-claim/&quot;&gt;Source&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Dec 2&lt;/td&gt;
+&lt;td&gt;Palestine Ministry of Transportation&lt;/td&gt;
+&lt;td&gt;Government / transport&lt;/td&gt;
+&lt;td&gt;Palestine&lt;/td&gt;
+&lt;td&gt;Qilin&lt;/td&gt;
+&lt;td&gt;Claimed&lt;/td&gt;
+&lt;td&gt;Qilin listed the ministry on its leak site. &lt;a href=&quot;https://www.ransomware.live/&quot;&gt;Source&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Dec 2&lt;/td&gt;
+&lt;td&gt;Hager Group&lt;/td&gt;
+&lt;td&gt;Manufacturing&lt;/td&gt;
+&lt;td&gt;Germany&lt;/td&gt;
+&lt;td&gt;N0n&lt;/td&gt;
+&lt;td&gt;Claimed&lt;/td&gt;
+&lt;td&gt;N0n listed the electrical products maker on its leak site. &lt;a href=&quot;https://www.ransomware.live/&quot;&gt;Source&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Dec 2&lt;/td&gt;
+&lt;td&gt;Granzotto / IGITECH&lt;/td&gt;
+&lt;td&gt;Manufacturing&lt;/td&gt;
+&lt;td&gt;Italy&lt;/td&gt;
+&lt;td&gt;Akira&lt;/td&gt;
+&lt;td&gt;Claimed&lt;/td&gt;
+&lt;td&gt;Akira listed the industrial liquid-systems firm. &lt;a href=&quot;https://www.ransomware.live/&quot;&gt;Source&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Dec 2&lt;/td&gt;
+&lt;td&gt;Toronto Metropolitan University&lt;/td&gt;
+&lt;td&gt;Education&lt;/td&gt;
+&lt;td&gt;Canada, Toronto&lt;/td&gt;
+&lt;td&gt;Aoqin&lt;/td&gt;
+&lt;td&gt;Claimed&lt;/td&gt;
+&lt;td&gt;Aoqin listed the university on its leak site. &lt;a href=&quot;https://www.ransomware.live/&quot;&gt;Source&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Dec 2&lt;/td&gt;
+&lt;td&gt;Eviny&lt;/td&gt;
+&lt;td&gt;Energy &amp;amp; utilities&lt;/td&gt;
+&lt;td&gt;Norway&lt;/td&gt;
+&lt;td&gt;N0n&lt;/td&gt;
+&lt;td&gt;Claimed&lt;/td&gt;
+&lt;td&gt;N0n listed the energy company. &lt;a href=&quot;https://www.ransomware.live/&quot;&gt;Source&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Dec 2&lt;/td&gt;
+&lt;td&gt;GulfMark Energy&lt;/td&gt;
+&lt;td&gt;Energy &amp;amp; utilities&lt;/td&gt;
+&lt;td&gt;Not stated&lt;/td&gt;
+&lt;td&gt;N0n&lt;/td&gt;
+&lt;td&gt;Claimed&lt;/td&gt;
+&lt;td&gt;N0n listed the energy firm. &lt;a href=&quot;https://www.ransomware.live/&quot;&gt;Source&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Ransomware.live counted 117 victims in 24 hours (up 134%), mostly N0n, Qilin and The Gentlemen.&lt;/p&gt;
+&lt;h2&gt;3. US federal agencies&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;USDA, United States (nationwide): the cyberattack that disrupted farm loan and payment systems is still ongoing; USDA has not publicly confirmed full restoration. &lt;a href=&quot;https://www.nextgov.com/cybersecurity/2026/11/usda-grapples-security-breach-it-staff-take-multiple-systems-offline/417350/&quot;&gt;Nextgov&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;4. AI service outages&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;ChatGPT, Global: elevated conversation errors about 6:23 PM to 7:38 PM CST Dec 1; resolved. &lt;a href=&quot;https://instatus.com/now/openai.com/outages/2026-12-02-00&quot;&gt;Instatus&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Claude, Global: delayed delivery of purchased credits about 9:56 PM to 11:10 PM CST Dec 1; resolved. &lt;a href=&quot;https://aistatus.page/&quot;&gt;aistatus.page&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;GitHub Copilot, Global: brief MAI-Code-2 503 errors 6:18 AM to 6:34 AM CST; resolved. &lt;a href=&quot;https://www.githubstatus.com/&quot;&gt;GitHub Status&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;5. Internet, network, cloud and SaaS outages&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;GitHub Actions, webhooks, Notifications, Issues and Pull Requests, Global: delays and degraded performance since about 10:26 AM CST, database-related cause found, fix being deployed; ongoing. &lt;a href=&quot;https://www.githubstatus.com/&quot;&gt;GitHub Status&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Localized internet degradations in Tunisia, Mali, Mauritania and Burkina Faso; ongoing, no major global outage. &lt;a href=&quot;https://blackoutmap.net/incidents&quot;&gt;Blackout map&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Checked and clear: Cleo (All Systems Operational), Azure (no active events), FAA NAS (only weather and volume delays, no nationwide ground stop), Microsoft 365/Outlook/Teams, Cloudflare, AWS, Google Cloud, CrowdStrike, Zscaler, Akamai and the other EDI VANs.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;6. Status changes&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Oracle Cloud US East (Ashburn), United States: datacenter power outage (alerted Dec 1) is still ongoing; power is restored and most services recovered, but Compute-dependent services are still impaired and the status page shows &quot;Service Disruption&quot;. &lt;a href=&quot;https://ocistatus.oraclecloud.com/&quot;&gt;OCI Status&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Octopus Cards, Hong Kong: now confirmed about 600,000 payee records, about 700 ID copies and about 100 partial subsidy records accessed (previously investigating). &lt;a href=&quot;https://www.octopus.com.hk/en/corporate/media/press-releases/2026/20261202.html&quot;&gt;Octopus&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Global Affairs Canada (NEXCOL export permit system), Canada: breach now put at about 4,600 people and 125,000 documents; the defence minister says it is contained. &lt;a href=&quot;https://www.canada.ca/en/global-affairs/news/2026/12/update-on-the-global-affairs-canada-cyber-security-breach.html&quot;&gt;Canada.ca&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;pCloud Pass, Switzerland: confirmed encrypted copies of user vault data were exposed (previously investigating). &lt;a href=&quot;https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/&quot;&gt;BleepingComputer&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content></entry>
 <entry><title>Alert: Oracle Cloud (OCI) US East (Ashburn) datacenter power outage hits multiple services (Ongoing)</title><link rel="alternate" type="text/html" href="https://papagiglio.github.io/internet-status-digest/alerts/2026-12-01-1958-oracle-cloud-oci-us-east-ashburn-datacenter-power-.html"/><id>https://papagiglio.github.io/internet-status-digest/alerts/2026-12-01-1958-oracle-cloud-oci-us-east-ashburn-datacenter-power-.html</id>
 <published>2026-12-01T19:58:21-06:00</published><updated>2026-12-01T19:58:21-06:00</updated><summary>A datacenter power issue that began about 3:31 PM CST Dec 1 is disrupting 20 OCI services (Compute, Console, Networking-adjacent and database services among them) in a subset of the US East (Ashburn) region, and dependent services such as NetSuite US Ashburn and Kinsta are also affected; Oracle is working with the datacenter vendor to restore power. Status: Ongoing.</summary><content type="html">&lt;p&gt;&lt;strong&gt;Oracle Cloud (OCI) US East (Ashburn) datacenter power outage hits multiple services&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;A datacenter power issue that began about 3:31 PM CST Dec 1 is disrupting 20 OCI services (Compute, Console, Networking-adjacent and database services among them) in a subset of the US East (Ashburn) region, and dependent services such as NetSuite US Ashburn and Kinsta are also affected; Oracle is working with the datacenter vendor to restore power.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Status: Ongoing&lt;/li&gt;&lt;li&gt;Source: &lt;a href=&quot;https://ocistatus.oraclecloud.com/&quot;&gt;OCI Status&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Alert time: Dec 1, 2026 7:58 PM CST&lt;/li&gt;&lt;/ul&gt;</content></entry>
 <entry><title>Internet &amp; Cloud Health Digest — Dec 1, 2026</title><link rel="alternate" type="text/html" href="https://papagiglio.github.io/internet-status-digest/2026-12-01.html"/><id>https://papagiglio.github.io/internet-status-digest/2026-12-01.html</id>
@@ -3683,6 +3841,4 @@ Source: Scout run &lt;code&gt;2026-10-30-0600.md&lt;/code&gt; (plus Scout&#x27;s
 <published>2026-10-30T10:08:37-05:00</published><updated>2026-10-30T10:08:37-05:00</updated><summary>A malicious version of Anthropic&#x27;s Claude Code VS Code extension was distributed through Cursor&#x27;s extension marketplace for about 11 hours on October 29, exposing up to 5,000 developers to malware that installs persistent SSH backdoors. Status: Ongoing.</summary><content type="html">&lt;p&gt;&lt;strong&gt;Malicious Claude Code extension on Cursor marketplace planted SSH backdoors&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;A malicious version of Anthropic&amp;#x27;s Claude Code VS Code extension was distributed through Cursor&amp;#x27;s extension marketplace for about 11 hours on October 29, exposing up to 5,000 developers to malware that installs persistent SSH backdoors.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Status: Ongoing&lt;/li&gt;&lt;li&gt;Source: &lt;a href=&quot;https://www.bleepingcomputer.com/news/security/malicious-claude-code-extension-on-cursor-planted-ssh-backdoors/&quot;&gt;BleepingComputer&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Alert time: Oct 30, 2026 10:08 AM CDT&lt;/li&gt;&lt;/ul&gt;</content></entry>
 <entry><title>Alert: Drupal Commerce Core flaw CVE-2026-118539 exploited in attacks (Ongoing)</title><link rel="alternate" type="text/html" href="https://papagiglio.github.io/internet-status-digest/alerts/2026-10-30-0600-drupal-commerce-core-flaw-cve-2026-118539-exploite.html"/><id>https://papagiglio.github.io/internet-status-digest/alerts/2026-10-30-0600-drupal-commerce-core-flaw-cve-2026-118539-exploite.html</id>
 <published>2026-10-30T06:00:31-05:00</published><updated>2026-10-30T06:00:31-05:00</updated><summary>Drupal says attackers are actively exploiting a highly critical, unauthenticated access bypass in the Commerce Core e-commerce module (used by 42,000+ sites), and admins should patch to 3.3.13 or 8.x-2.41 and audit orders. Status: Ongoing.</summary><content type="html">&lt;p&gt;&lt;strong&gt;Drupal Commerce Core flaw CVE-2026-118539 exploited in attacks&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Drupal says attackers are actively exploiting a highly critical, unauthenticated access bypass in the Commerce Core e-commerce module (used by 42,000+ sites), and admins should patch to 3.3.13 or 8.x-2.41 and audit orders.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Status: Ongoing&lt;/li&gt;&lt;li&gt;Source: &lt;a href=&quot;https://www.bleepingcomputer.com/news/security/drupal-warns-of-critical-commerce-core-flaw-exploited-in-attacks/&quot;&gt;BleepingComputer&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Alert time: Oct 30, 2026 6:00 AM CDT&lt;/li&gt;&lt;/ul&gt;</content></entry>
-<entry><title>Alert: CISA: GitLab CI/CD remote code execution flaw under active exploitation (Ongoing)</title><link rel="alternate" type="text/html" href="https://papagiglio.github.io/internet-status-digest/alerts/2026-10-29-1505-cisa-gitlab-ci-cd-remote-code-execution-flaw-under.html"/><id>https://papagiglio.github.io/internet-status-digest/alerts/2026-10-29-1505-cisa-gitlab-ci-cd-remote-code-execution-flaw-under.html</id>
-<published>2026-10-29T15:05:56-05:00</published><updated>2026-10-29T15:05:56-05:00</updated><summary>CISA added GitLab CE/EE CVE-2026-97229, an integer overflow in CI/CD regex handling that can let an unauthenticated attacker run code on the GitLab server, to its exploited-vulnerabilities catalog on Oct 29 with a Nov 1 patch deadline. Status: Ongoing.</summary><content type="html">&lt;p&gt;&lt;strong&gt;CISA: GitLab CI/CD remote code execution flaw under active exploitation&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;CISA added GitLab CE/EE CVE-2026-97229, an integer overflow in CI/CD regex handling that can let an unauthenticated attacker run code on the GitLab server, to its exploited-vulnerabilities catalog on Oct 29 with a Nov 1 patch deadline.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Status: Ongoing&lt;/li&gt;&lt;li&gt;Source: &lt;a href=&quot;https://www.cisa.gov/known-exploited-vulnerabilities-catalog&quot;&gt;CISA KEV&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Alert time: Oct 29, 2026 3:05 PM CDT&lt;/li&gt;&lt;/ul&gt;</content></entry>
 </feed>
