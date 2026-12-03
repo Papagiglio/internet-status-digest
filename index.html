@@ -11,41 +11,63 @@ footer{margin-top:2rem;border-top:1px solid #ddd;padding-top:.5rem;font-size:.85
 <header><h1><a href="https://papagiglio.github.io/internet-status-digest/">Internet &amp; Cloud Health Digest</a></h1>
 <p class="note">Major internet, cloud, AI and EDI VAN outages and cyber incidents from the past 24 hours. Published daily around noon Central (America/Chicago), with major incident alerts added as they happen.</p>
 <nav><a href="https://papagiglio.github.io/internet-status-digest/">Latest</a><a href="https://papagiglio.github.io/internet-status-digest/archive.html">Archive</a><a href="https://papagiglio.github.io/internet-status-digest/feed.xml">Subscribe (RSS)</a><a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></nav></header>
-<section><h2>Alerts since this digest</h2><ul><li><a href="https://papagiglio.github.io/internet-status-digest/alerts/2026-12-02-1603-resolved-github-actions-webhooks-issues-and-pull-r.html">Alert: RESOLVED: GitHub Actions, webhooks, Issues and pull requests outage (Resolved)</a> <span class="note">Dec 2 4:03 PM CST</span></li><li><a href="https://papagiglio.github.io/internet-status-digest/alerts/2026-12-02-1603-resolved-oracle-cloud-us-east-ashburn-datacenter-p.html">Alert: RESOLVED: Oracle Cloud US East (Ashburn) datacenter power outage (Resolved)</a> <span class="note">Dec 2 4:03 PM CST</span></li><li><a href="https://papagiglio.github.io/internet-status-digest/alerts/2026-12-02-1401-github-outage-actions-webhooks-issues-and-pull-req.html">Alert: GitHub outage: Actions, webhooks, Issues and pull requests delayed worldwide (Ongoing)</a> <span class="note">Dec 2 2:01 PM CST</span></li></ul></section><article><p class="note">Latest: Dec 2, 2026 · <a href="https://papagiglio.github.io/internet-status-digest/2026-12-02.html">permalink</a></p><h1>Internet &amp; Cloud Health Digest, Wed Dec 2, 2026 (noon CST)</h1>
-<p>Source: Scout run 2026-12-02-1030.md (also 2026-12-02-0535.md), plus live checks of Cleo, OCI, Azure, Microsoft 365, FAA NAS, ransomware.live, BlueVoyant, EDI VANs and news.</p>
+<article><p class="note">Latest: Dec 3, 2026 · <a href="https://papagiglio.github.io/internet-status-digest/2026-12-03.html">permalink</a></p><h1>Internet &amp; Cloud Health Digest, Thu Dec 3, 2026 (noon CST)</h1>
+<p>Source: Scout run 2026-12-03-1035.md, plus live checks of Cleo, OCI, Azure, Microsoft 365, FAA NAS, EDI VANs (SPS Commerce, TrueCommerce, OpenText), ransomware.live, BleepingComputer, BlueVoyant and news.</p>
 <h2>1. Cyber incidents</h2>
-<p><strong>Waterbury Public Schools ransomware attack</strong></p>
+<p><strong>Accenture: INC ransomware data-theft claim</strong></p>
 <ul>
-<li>Industry: Education / Local government</li>
-<li>Country / Location: United States, Waterbury, Connecticut</li>
-<li>Threat Actor: Unknown</li>
-<li>Date Reported: Dec 1</li>
-<li>Status: Confirmed (recovering)</li>
-<li>Summary: The city says it spotted abnormal activity the day before Thanksgiving and shut systems down; attackers accessed about 1,500 accounts (about 42% of district accounts). Forensics are under way and it may take a month to learn what was accessed.</li>
-<li>Supply Chain / Third-Party Risk: Email contents in the accessed accounts may expose vendor and parent data.</li>
-<li>Source: <a href="https://www.wfsb.com/2026/12/01/waterbury-leaders-release-more-details-school-district-cybersecurity-incident/">WFSB</a></li>
+<li>Industry: Technology / consulting provider</li>
+<li>Country / Location: Ireland (Dublin, HQ; not stated in the source)</li>
+<li>Threat Actor: INC ransomware group</li>
+<li>Date Reported: Dec 2-3</li>
+<li>Status: Confirmed (limited to one client's environment)</li>
+<li>Summary: INC claimed it stole 35 GB; Accenture confirmed an incident limited to a single client's service-delivery environment.</li>
+<li>Supply Chain / Third-Party Risk: The affected client's data and credentials could be exposed to that client's own partners.</li>
+<li>Source: <a href="https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/">SecurityWeek</a></li>
 </ul>
-<p><strong>BreachForums breached by rival hackers</strong></p>
+<p><strong>Osaic Wealth breach, 3.3 million people</strong></p>
 <ul>
-<li>Industry: Cybercrime forum</li>
-<li>Country / Location: Not stated</li>
-<li>Threat Actor: Unknown rival hackers</li>
+<li>Industry: Financial services</li>
+<li>Country / Location: United States (city not stated)</li>
+<li>Threat Actor: Unknown</li>
 <li>Date Reported: Dec 2</li>
 <li>Status: Confirmed</li>
-<li>Summary: A rival group dumped data exposing over 711,000 email addresses tied to the forum.</li>
-<li>Supply Chain / Third-Party Risk: Low direct risk; exposed addresses may be reused in phishing.</li>
-<li>Source: <a href="https://www.theregister.com/cyber-crime/2026/12/02/rival-hackers-put-breachforums-on-the-wrong-side-of-a-data-dump/5313957">The Register</a></li>
+<li>Summary: Attackers exploited internet-accessible API endpoints between Nov 1-9, exposing names, SSNs, account numbers, phone numbers and emails of 3,336,120 people.</li>
+<li>Supply Chain / Third-Party Risk: Advisors and partner firms' clients are exposed to fraud and identity theft.</li>
+<li>Source: <a href="https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/">SecurityWeek</a>, <a href="https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/">BleepingComputer</a></li>
 </ul>
-<p><strong>HPE Networking Central On-Premises: hardcoded credentials</strong></p>
+<p><strong>Port of Rotterdam Authority cyberattack</strong></p>
 <ul>
-<li>Industry: Technology provider</li>
-<li>Country / Location: United States, Houston, Texas (HPE HQ)</li>
-<li>Threat Actor: None (no exploitation reported)</li>
-<li>Date Reported: Dec 2</li>
-<li>Status: Patched</li>
-<li>Summary: HPE patched 21 flaws in Networking Central On-Premises, including two maximum-severity hardcoded credential bugs. No active exploitation was reported.</li>
-<li>Supply Chain / Third-Party Risk: Unpatched network management consoles could give attackers control of customer networks.</li>
-<li>Source: <a href="https://www.bleepingcomputer.com/">BleepingComputer</a></li>
+<li>Industry: Logistics &amp; transportation (port authority)</li>
+<li>Country / Location: Netherlands, Rotterdam</li>
+<li>Threat Actor: Unknown</li>
+<li>Date Reported: Dec 3</li>
+<li>Status: Investigating</li>
+<li>Summary: Attackers accessed employees' names, job titles, business phone numbers and email addresses. The port says shipping operations and customer/supplier data were not affected.</li>
+<li>Supply Chain / Third-Party Risk: Exposed staff contact data could fuel phishing aimed at shipping and logistics partners.</li>
+<li>Source: <a href="https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/">BleepingComputer</a>, <a href="https://therecord.media/rotterdam-port-cyberattack-data">The Record</a></li>
+</ul>
+<p><strong>AI pentest console used to breach an ISP</strong></p>
+<ul>
+<li>Industry: Internet service provider</li>
+<li>Country / Location: Not stated</li>
+<li>Threat Actor: Unknown (used the CyberStrikeAI tool)</li>
+<li>Date Reported: Dec 1-2</li>
+<li>Status: Confirmed</li>
+<li>Summary: Microsoft says attackers reached subscriber records about seven minutes after their first command and planted PHP web shells on three more servers within 13 minutes.</li>
+<li>Supply Chain / Third-Party Risk: Subscriber data and the ISP's peer servers were exposed.</li>
+<li>Source: <a href="https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/">BleepingComputer</a></li>
+</ul>
+<p><strong>Device-code phishing plants rogue devices in 305 Microsoft Entra tenants</strong></p>
+<ul>
+<li>Industry: Cross-industry (Microsoft cloud customers)</li>
+<li>Country / Location: Global</li>
+<li>Threat Actor: Unknown</li>
+<li>Date Reported: Dec 3</li>
+<li>Status: Ongoing</li>
+<li>Summary: An active campaign has registered more than 400 rogue Windows devices in Entra ID environments at 305 organizations.</li>
+<li>Supply Chain / Third-Party Risk: Compromised tenants can give attackers a foothold into partners and connected SaaS.</li>
+<li>Source: <a href="https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/">BleepingComputer</a></li>
 </ul>
 <h2>2. Notable Ransomware Victims</h2>
 <table>
@@ -62,110 +84,78 @@ footer{margin-top:2rem;border-top:1px solid #ddd;padding-top:.5rem;font-size:.85
 </thead>
 <tbody>
 <tr>
-<td>Dec 2</td>
-<td>McLane Company</td>
-<td>Retail / food distribution</td>
-<td>United States</td>
-<td>WhiteArmor</td>
+<td>Dec 3</td>
+<td>Saia (LTL trucking)</td>
+<td>Logistics &amp; transportation</td>
+<td>Not stated</td>
+<td>Emperador</td>
 <td>Claimed</td>
-<td>WhiteArmor says negotiations stalled and posted a small data sample; McLane has made no announcement. <a href="https://www.ransomware.live/id/TWNMYW5lQFdoaXRlYXJtb3I">Source</a></td>
+<td>Emperador listed the freight carrier on its leak site. <a href="https://api.ransomware.live/v2/recentvictims">Source</a></td>
 </tr>
 <tr>
-<td>Dec 2</td>
-<td>TransUnion</td>
-<td>Financial services</td>
-<td>United States (Chicago, Illinois)</td>
-<td>N0n</td>
-<td>Claimed</td>
-<td>N0n claims marketing and identity-graph data; TransUnion says it belongs to a third party and its systems were not compromised. <a href="https://newsroom.transunion.com/transunion-statement/">Source</a></td>
-</tr>
-<tr>
-<td>Dec 1-2</td>
-<td>LifeStance Health</td>
-<td>Healthcare</td>
-<td>United States</td>
+<td>Dec 3</td>
+<td>Liberty Mutual</td>
+<td>Insurance</td>
+<td>Not stated</td>
 <td>Redwire</td>
 <td>Claimed</td>
-<td>Redwire says it leaked 2.5 GB including about 2.1 million patient records, and one recipient said the details were accurate; LifeStance has not confirmed. <a href="https://breachnews.com/breaches/lifestance-health-redwire-data-leak-claim/">Source</a></td>
+<td>Redwire listed the insurer on its leak site. <a href="https://api.ransomware.live/v2/recentvictims">Source</a></td>
 </tr>
 <tr>
-<td>Dec 2</td>
-<td>Palestine Ministry of Transportation</td>
-<td>Government / transport</td>
-<td>Palestine</td>
-<td>Qilin</td>
+<td>Dec 3</td>
+<td>University of Rochester Medical Center</td>
+<td>Healthcare</td>
+<td>United States, Rochester, New York</td>
+<td>Redwire</td>
 <td>Claimed</td>
-<td>Qilin listed the ministry on its leak site. <a href="https://www.ransomware.live/">Source</a></td>
+<td>Redwire listed the medical center on its leak site. <a href="https://api.ransomware.live/v2/recentvictims">Source</a></td>
 </tr>
 <tr>
-<td>Dec 2</td>
-<td>Hager Group</td>
-<td>Manufacturing</td>
-<td>Germany</td>
-<td>N0n</td>
+<td>Dec 3</td>
+<td>UChicago Medicine</td>
+<td>Healthcare</td>
+<td>United States, Chicago, Illinois</td>
+<td>Redwire</td>
 <td>Claimed</td>
-<td>N0n listed the electrical products maker on its leak site. <a href="https://www.ransomware.live/">Source</a></td>
+<td>Redwire listed the health system on its leak site. <a href="https://api.ransomware.live/v2/recentvictims">Source</a></td>
 </tr>
 <tr>
-<td>Dec 2</td>
-<td>Granzotto / IGITECH</td>
-<td>Manufacturing</td>
-<td>Italy</td>
-<td>Akira</td>
-<td>Claimed</td>
-<td>Akira listed the industrial liquid-systems firm. <a href="https://www.ransomware.live/">Source</a></td>
-</tr>
-<tr>
-<td>Dec 2</td>
-<td>Toronto Metropolitan University</td>
-<td>Education</td>
-<td>Canada, Toronto</td>
-<td>Aoqin</td>
-<td>Claimed</td>
-<td>Aoqin listed the university on its leak site. <a href="https://www.ransomware.live/">Source</a></td>
-</tr>
-<tr>
-<td>Dec 2</td>
-<td>Eviny</td>
-<td>Energy &amp; utilities</td>
-<td>Norway</td>
-<td>N0n</td>
-<td>Claimed</td>
-<td>N0n listed the energy company. <a href="https://www.ransomware.live/">Source</a></td>
-</tr>
-<tr>
-<td>Dec 2</td>
-<td>GulfMark Energy</td>
-<td>Energy &amp; utilities</td>
+<td>Dec 3</td>
+<td>nvidia.com</td>
+<td>Technology</td>
 <td>Not stated</td>
-<td>N0n</td>
+<td>Incransom</td>
 <td>Claimed</td>
-<td>N0n listed the energy firm. <a href="https://www.ransomware.live/">Source</a></td>
+<td>Incransom posted an entry for the domain; earlier NVIDIA reports pointed to a third party. <a href="https://api.ransomware.live/v2/recentvictims">Source</a></td>
+</tr>
+<tr>
+<td>Dec 3</td>
+<td>Several US government and healthcare entities</td>
+<td>Government / Healthcare</td>
+<td>United States</td>
+<td>Booba Project</td>
+<td>Claimed</td>
+<td>Booba Project posted multiple US government and healthcare victims. <a href="https://cyberthreatintelligence.net/ransomware-victims">Source</a></td>
 </tr>
 </tbody>
 </table>
-<p>Ransomware.live counted 117 victims in 24 hours (up 134%), mostly N0n, Qilin and The Gentlemen.</p>
-<h2>3. US federal agencies</h2>
-<ul>
-<li>USDA, United States (nationwide): the cyberattack that disrupted farm loan and payment systems is still ongoing; USDA has not publicly confirmed full restoration. <a href="https://www.nextgov.com/cybersecurity/2026/11/usda-grapples-security-breach-it-staff-take-multiple-systems-offline/417350/">Nextgov</a></li>
-</ul>
 <h2>4. AI service outages</h2>
 <ul>
-<li>ChatGPT, Global: elevated conversation errors about 6:23 PM to 7:38 PM CST Dec 1; resolved. <a href="https://instatus.com/now/openai.com/outages/2026-12-02-00">Instatus</a></li>
-<li>Claude, Global: delayed delivery of purchased credits about 9:56 PM to 11:10 PM CST Dec 1; resolved. <a href="https://aistatus.page/">aistatus.page</a></li>
-<li>GitHub Copilot, Global: brief MAI-Code-2 503 errors 6:18 AM to 6:34 AM CST; resolved. <a href="https://www.githubstatus.com/">GitHub Status</a></li>
+<li>GitHub and GitHub Copilot: a 28-minute disruption, 5:29 to 5:57 AM CST, Global, resolved. <a href="https://rewindex.com/outages/2026-12-03">Rewindex</a></li>
 </ul>
-<h2>5. Internet, network, cloud and SaaS outages</h2>
+<h2>5. Internet, network, cloud and SaaS issues</h2>
 <ul>
-<li>GitHub Actions, webhooks, Notifications, Issues and Pull Requests, Global: delays and degraded performance since about 10:26 AM CST, database-related cause found, fix being deployed; ongoing. <a href="https://www.githubstatus.com/">GitHub Status</a></li>
-<li>Localized internet degradations in Tunisia, Mali, Mauritania and Burkina Faso; ongoing, no major global outage. <a href="https://blackoutmap.net/incidents">Blackout map</a></li>
-<li>Checked and clear: Cleo (All Systems Operational), Azure (no active events), FAA NAS (only weather and volume delays, no nationwide ground stop), Microsoft 365/Outlook/Teams, Cloudflare, AWS, Google Cloud, CrowdStrike, Zscaler, Akamai and the other EDI VANs.</li>
+<li>Salesforce Core Service disruption since about 11:40 PM CST Dec 2, Global (region not stated), ongoing and under investigation. <a href="https://rewindex.com/outages/2026-12-03">Rewindex</a></li>
+<li>Twilio emergency-call routing problem, United States and Canada, ongoing. <a href="https://onlineornot.com/status">OnlineOrNot</a></li>
+<li>Bandwidth local market impairment, Washington, DC, United States, ongoing since about 11:41 AM CST. <a href="https://rewindex.com/outages/2026-12-03">Rewindex</a></li>
+<li>Cloudflare Dallas-Fort Worth (Texas, United States) network-performance issue, monitoring. <a href="https://www.cloudflarestatus.com/">Cloudflare Status</a></li>
+<li>AWS me-south-1 (Bahrain) and me-central-1 (UAE) regions still show outages, ongoing, start time not published. <a href="https://globalcloudstatus.com/">Global Cloud Status</a></li>
+<li>All clear: Cleo, OCI, Azure, Google Cloud, Microsoft 365/Outlook/Teams (only two minor Teams advisories), SPS Commerce, TrueCommerce and OpenText (no EDI/VAN outage). Federal agencies checked and clear (no new non-cyber outages; FAA ground stops at TEB and HOU are routine airspace/weather).</li>
 </ul>
 <h2>6. Status changes</h2>
 <ul>
-<li>Oracle Cloud US East (Ashburn), United States: datacenter power outage (alerted Dec 1) is still ongoing; power is restored and most services recovered, but Compute-dependent services are still impaired and the status page shows "Service Disruption". <a href="https://ocistatus.oraclecloud.com/">OCI Status</a></li>
-<li>Octopus Cards, Hong Kong: now confirmed about 600,000 payee records, about 700 ID copies and about 100 partial subsidy records accessed (previously investigating). <a href="https://www.octopus.com.hk/en/corporate/media/press-releases/2026/20261202.html">Octopus</a></li>
-<li>Global Affairs Canada (NEXCOL export permit system), Canada: breach now put at about 4,600 people and 125,000 documents; the defence minister says it is contained. <a href="https://www.canada.ca/en/global-affairs/news/2026/12/update-on-the-global-affairs-canada-cyber-security-breach.html">Canada.ca</a></li>
-<li>pCloud Pass, Switzerland: confirmed encrypted copies of user vault data were exposed (previously investigating). <a href="https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/">BleepingComputer</a></li>
+<li>Foxconn (Taiwan): claimed to confirmed. It confirmed a server breach; WhiteArmor demands $15M by Dec 19. <a href="https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238">The Register</a></li>
+<li>LifeStance Health (United States): claimed to confirmed. It reported a marketing-vendor-related exposure of patient contact data; about 1.7-2M records. <a href="https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/">TechCrunch</a></li>
+<li>OCI US East (Ashburn, Virginia): ongoing to resolved (resolved 3:06 PM CST Dec 2). <a href="https://outagedeck.com/incidents/oracle-cloud-multiple-services-us-east-ashburn-fd17d8bc-2026-12-03">Outage Deck</a></li>
 </ul></article>
 <footer>Each item links to its original source. <a href="https://papagiglio.github.io/internet-status-digest/archive.html">All past digests</a> · <a href="https://papagiglio.github.io/internet-status-digest/feed.xml">RSS</a> · <a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></footer></body></html>

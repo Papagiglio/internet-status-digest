@@ -1,7 +1,155 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom"><title>Internet &amp; Cloud Health Digest</title><id>https://papagiglio.github.io/internet-status-digest/</id>
 <link rel="alternate" type="text/html" href="https://papagiglio.github.io/internet-status-digest/"/><link rel="self" type="application/atom+xml" href="https://papagiglio.github.io/internet-status-digest/atom.xml"/>
-<updated>2026-12-02T16:03:30-06:00</updated><author><name>Internet Status</name></author>
+<updated>2026-12-03T12:00:00-06:00</updated><author><name>Internet Status</name></author>
+<entry><title>Internet &amp; Cloud Health Digest — Dec 3, 2026</title><link rel="alternate" type="text/html" href="https://papagiglio.github.io/internet-status-digest/2026-12-03.html"/><id>https://papagiglio.github.io/internet-status-digest/2026-12-03.html</id>
+<published>2026-12-03T12:00:00-06:00</published><updated>2026-12-03T12:00:00-06:00</updated><summary>Accenture: INC ransomware data-theft claim; Osaic Wealth breach, 3.3 million people; Port of Rotterdam Authority cyberattack; AI pentest console used to breach an ISP; Device-code phishing plants rogue devices in 305 Microsoft Entra tenants; Salesforce Core Service disruption since about 11:40 PM…</summary><content type="html">&lt;h1&gt;Internet &amp;amp; Cloud Health Digest, Thu Dec 3, 2026 (noon CST)&lt;/h1&gt;
+&lt;p&gt;Source: Scout run 2026-12-03-1035.md, plus live checks of Cleo, OCI, Azure, Microsoft 365, FAA NAS, EDI VANs (SPS Commerce, TrueCommerce, OpenText), ransomware.live, BleepingComputer, BlueVoyant and news.&lt;/p&gt;
+&lt;h2&gt;1. Cyber incidents&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Accenture: INC ransomware data-theft claim&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Industry: Technology / consulting provider&lt;/li&gt;
+&lt;li&gt;Country / Location: Ireland (Dublin, HQ; not stated in the source)&lt;/li&gt;
+&lt;li&gt;Threat Actor: INC ransomware group&lt;/li&gt;
+&lt;li&gt;Date Reported: Dec 2-3&lt;/li&gt;
+&lt;li&gt;Status: Confirmed (limited to one client&#x27;s environment)&lt;/li&gt;
+&lt;li&gt;Summary: INC claimed it stole 35 GB; Accenture confirmed an incident limited to a single client&#x27;s service-delivery environment.&lt;/li&gt;
+&lt;li&gt;Supply Chain / Third-Party Risk: The affected client&#x27;s data and credentials could be exposed to that client&#x27;s own partners.&lt;/li&gt;
+&lt;li&gt;Source: &lt;a href=&quot;https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/&quot;&gt;SecurityWeek&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Osaic Wealth breach, 3.3 million people&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Industry: Financial services&lt;/li&gt;
+&lt;li&gt;Country / Location: United States (city not stated)&lt;/li&gt;
+&lt;li&gt;Threat Actor: Unknown&lt;/li&gt;
+&lt;li&gt;Date Reported: Dec 2&lt;/li&gt;
+&lt;li&gt;Status: Confirmed&lt;/li&gt;
+&lt;li&gt;Summary: Attackers exploited internet-accessible API endpoints between Nov 1-9, exposing names, SSNs, account numbers, phone numbers and emails of 3,336,120 people.&lt;/li&gt;
+&lt;li&gt;Supply Chain / Third-Party Risk: Advisors and partner firms&#x27; clients are exposed to fraud and identity theft.&lt;/li&gt;
+&lt;li&gt;Source: &lt;a href=&quot;https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/&quot;&gt;SecurityWeek&lt;/a&gt;, &lt;a href=&quot;https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/&quot;&gt;BleepingComputer&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Port of Rotterdam Authority cyberattack&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Industry: Logistics &amp;amp; transportation (port authority)&lt;/li&gt;
+&lt;li&gt;Country / Location: Netherlands, Rotterdam&lt;/li&gt;
+&lt;li&gt;Threat Actor: Unknown&lt;/li&gt;
+&lt;li&gt;Date Reported: Dec 3&lt;/li&gt;
+&lt;li&gt;Status: Investigating&lt;/li&gt;
+&lt;li&gt;Summary: Attackers accessed employees&#x27; names, job titles, business phone numbers and email addresses. The port says shipping operations and customer/supplier data were not affected.&lt;/li&gt;
+&lt;li&gt;Supply Chain / Third-Party Risk: Exposed staff contact data could fuel phishing aimed at shipping and logistics partners.&lt;/li&gt;
+&lt;li&gt;Source: &lt;a href=&quot;https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/&quot;&gt;BleepingComputer&lt;/a&gt;, &lt;a href=&quot;https://therecord.media/rotterdam-port-cyberattack-data&quot;&gt;The Record&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;AI pentest console used to breach an ISP&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Industry: Internet service provider&lt;/li&gt;
+&lt;li&gt;Country / Location: Not stated&lt;/li&gt;
+&lt;li&gt;Threat Actor: Unknown (used the CyberStrikeAI tool)&lt;/li&gt;
+&lt;li&gt;Date Reported: Dec 1-2&lt;/li&gt;
+&lt;li&gt;Status: Confirmed&lt;/li&gt;
+&lt;li&gt;Summary: Microsoft says attackers reached subscriber records about seven minutes after their first command and planted PHP web shells on three more servers within 13 minutes.&lt;/li&gt;
+&lt;li&gt;Supply Chain / Third-Party Risk: Subscriber data and the ISP&#x27;s peer servers were exposed.&lt;/li&gt;
+&lt;li&gt;Source: &lt;a href=&quot;https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/&quot;&gt;BleepingComputer&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Device-code phishing plants rogue devices in 305 Microsoft Entra tenants&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Industry: Cross-industry (Microsoft cloud customers)&lt;/li&gt;
+&lt;li&gt;Country / Location: Global&lt;/li&gt;
+&lt;li&gt;Threat Actor: Unknown&lt;/li&gt;
+&lt;li&gt;Date Reported: Dec 3&lt;/li&gt;
+&lt;li&gt;Status: Ongoing&lt;/li&gt;
+&lt;li&gt;Summary: An active campaign has registered more than 400 rogue Windows devices in Entra ID environments at 305 organizations.&lt;/li&gt;
+&lt;li&gt;Supply Chain / Third-Party Risk: Compromised tenants can give attackers a foothold into partners and connected SaaS.&lt;/li&gt;
+&lt;li&gt;Source: &lt;a href=&quot;https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/&quot;&gt;BleepingComputer&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;2. Notable Ransomware Victims&lt;/h2&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Day&lt;/th&gt;
+&lt;th&gt;Organization&lt;/th&gt;
+&lt;th&gt;Industry&lt;/th&gt;
+&lt;th&gt;Country / Location&lt;/th&gt;
+&lt;th&gt;Group&lt;/th&gt;
+&lt;th&gt;Status&lt;/th&gt;
+&lt;th&gt;Summary&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Dec 3&lt;/td&gt;
+&lt;td&gt;Saia (LTL trucking)&lt;/td&gt;
+&lt;td&gt;Logistics &amp;amp; transportation&lt;/td&gt;
+&lt;td&gt;Not stated&lt;/td&gt;
+&lt;td&gt;Emperador&lt;/td&gt;
+&lt;td&gt;Claimed&lt;/td&gt;
+&lt;td&gt;Emperador listed the freight carrier on its leak site. &lt;a href=&quot;https://api.ransomware.live/v2/recentvictims&quot;&gt;Source&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Dec 3&lt;/td&gt;
+&lt;td&gt;Liberty Mutual&lt;/td&gt;
+&lt;td&gt;Insurance&lt;/td&gt;
+&lt;td&gt;Not stated&lt;/td&gt;
+&lt;td&gt;Redwire&lt;/td&gt;
+&lt;td&gt;Claimed&lt;/td&gt;
+&lt;td&gt;Redwire listed the insurer on its leak site. &lt;a href=&quot;https://api.ransomware.live/v2/recentvictims&quot;&gt;Source&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Dec 3&lt;/td&gt;
+&lt;td&gt;University of Rochester Medical Center&lt;/td&gt;
+&lt;td&gt;Healthcare&lt;/td&gt;
+&lt;td&gt;United States, Rochester, New York&lt;/td&gt;
+&lt;td&gt;Redwire&lt;/td&gt;
+&lt;td&gt;Claimed&lt;/td&gt;
+&lt;td&gt;Redwire listed the medical center on its leak site. &lt;a href=&quot;https://api.ransomware.live/v2/recentvictims&quot;&gt;Source&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Dec 3&lt;/td&gt;
+&lt;td&gt;UChicago Medicine&lt;/td&gt;
+&lt;td&gt;Healthcare&lt;/td&gt;
+&lt;td&gt;United States, Chicago, Illinois&lt;/td&gt;
+&lt;td&gt;Redwire&lt;/td&gt;
+&lt;td&gt;Claimed&lt;/td&gt;
+&lt;td&gt;Redwire listed the health system on its leak site. &lt;a href=&quot;https://api.ransomware.live/v2/recentvictims&quot;&gt;Source&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Dec 3&lt;/td&gt;
+&lt;td&gt;nvidia.com&lt;/td&gt;
+&lt;td&gt;Technology&lt;/td&gt;
+&lt;td&gt;Not stated&lt;/td&gt;
+&lt;td&gt;Incransom&lt;/td&gt;
+&lt;td&gt;Claimed&lt;/td&gt;
+&lt;td&gt;Incransom posted an entry for the domain; earlier NVIDIA reports pointed to a third party. &lt;a href=&quot;https://api.ransomware.live/v2/recentvictims&quot;&gt;Source&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Dec 3&lt;/td&gt;
+&lt;td&gt;Several US government and healthcare entities&lt;/td&gt;
+&lt;td&gt;Government / Healthcare&lt;/td&gt;
+&lt;td&gt;United States&lt;/td&gt;
+&lt;td&gt;Booba Project&lt;/td&gt;
+&lt;td&gt;Claimed&lt;/td&gt;
+&lt;td&gt;Booba Project posted multiple US government and healthcare victims. &lt;a href=&quot;https://cyberthreatintelligence.net/ransomware-victims&quot;&gt;Source&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2&gt;4. AI service outages&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;GitHub and GitHub Copilot: a 28-minute disruption, 5:29 to 5:57 AM CST, Global, resolved. &lt;a href=&quot;https://rewindex.com/outages/2026-12-03&quot;&gt;Rewindex&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;5. Internet, network, cloud and SaaS issues&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Salesforce Core Service disruption since about 11:40 PM CST Dec 2, Global (region not stated), ongoing and under investigation. &lt;a href=&quot;https://rewindex.com/outages/2026-12-03&quot;&gt;Rewindex&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Twilio emergency-call routing problem, United States and Canada, ongoing. &lt;a href=&quot;https://onlineornot.com/status&quot;&gt;OnlineOrNot&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Bandwidth local market impairment, Washington, DC, United States, ongoing since about 11:41 AM CST. &lt;a href=&quot;https://rewindex.com/outages/2026-12-03&quot;&gt;Rewindex&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Cloudflare Dallas-Fort Worth (Texas, United States) network-performance issue, monitoring. &lt;a href=&quot;https://www.cloudflarestatus.com/&quot;&gt;Cloudflare Status&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;AWS me-south-1 (Bahrain) and me-central-1 (UAE) regions still show outages, ongoing, start time not published. &lt;a href=&quot;https://globalcloudstatus.com/&quot;&gt;Global Cloud Status&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;All clear: Cleo, OCI, Azure, Google Cloud, Microsoft 365/Outlook/Teams (only two minor Teams advisories), SPS Commerce, TrueCommerce and OpenText (no EDI/VAN outage). Federal agencies checked and clear (no new non-cyber outages; FAA ground stops at TEB and HOU are routine airspace/weather).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;6. Status changes&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Foxconn (Taiwan): claimed to confirmed. It confirmed a server breach; WhiteArmor demands $15M by Dec 19. &lt;a href=&quot;https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238&quot;&gt;The Register&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;LifeStance Health (United States): claimed to confirmed. It reported a marketing-vendor-related exposure of patient contact data; about 1.7-2M records. &lt;a href=&quot;https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/&quot;&gt;TechCrunch&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;OCI US East (Ashburn, Virginia): ongoing to resolved (resolved 3:06 PM CST Dec 2). &lt;a href=&quot;https://outagedeck.com/incidents/oracle-cloud-multiple-services-us-east-ashburn-fd17d8bc-2026-12-03&quot;&gt;Outage Deck&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content></entry>
 <entry><title>Alert: RESOLVED: GitHub Actions, webhooks, Issues and pull requests outage (Resolved)</title><link rel="alternate" type="text/html" href="https://papagiglio.github.io/internet-status-digest/alerts/2026-12-02-1603-resolved-github-actions-webhooks-issues-and-pull-r.html"/><id>https://papagiglio.github.io/internet-status-digest/alerts/2026-12-02-1603-resolved-github-actions-webhooks-issues-and-pull-r.html</id>
 <published>2026-12-02T16:03:30-06:00</published><updated>2026-12-02T16:03:30-06:00</updated><summary>GitHub resolved the cascading failure that delayed Actions, webhooks, Notifications, Issues and pull requests from about 10:26 AM CST; it was marked resolved at about 2:51 PM CST, though some events from the incident may need to be re-triggered. Location: Global. Status: Resolved.</summary><content type="html">&lt;p&gt;&lt;strong&gt;RESOLVED: GitHub Actions, webhooks, Issues and pull requests outage&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;GitHub resolved the cascading failure that delayed Actions, webhooks, Notifications, Issues and pull requests from about 10:26 AM CST; it was marked resolved at about 2:51 PM CST, though some events from the incident may need to be re-triggered. Location: Global.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Status: Resolved&lt;/li&gt;&lt;li&gt;Source: &lt;a href=&quot;https://www.githubstatus.com/&quot;&gt;GitHub Status&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Alert time: Dec 2, 2026 4:03 PM CST&lt;/li&gt;&lt;/ul&gt;</content></entry>
 <entry><title>Alert: RESOLVED: Oracle Cloud US East (Ashburn) datacenter power outage (Resolved)</title><link rel="alternate" type="text/html" href="https://papagiglio.github.io/internet-status-digest/alerts/2026-12-02-1603-resolved-oracle-cloud-us-east-ashburn-datacenter-p.html"/><id>https://papagiglio.github.io/internet-status-digest/alerts/2026-12-02-1603-resolved-oracle-cloud-us-east-ashburn-datacenter-p.html</id>
@@ -3762,6 +3910,4 @@ Source: Scout run &lt;code&gt;2026-10-31-0600.md&lt;/code&gt; (plus Scout&#x27;s
 &lt;li&gt;Twilio SMS and MMS delays to Altice (Optimum) subscribers in the US went from ongoing to resolved at about 5:15 PM CDT Oct 30. &lt;a href=&quot;https://stspg.io/lbrcfbct44zs&quot;&gt;Twilio Status&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;PHP2Shell (CVE-2026-109618/109619) went from exploited in the wild to confirmed root compromises of about 25 Palo Alto firewalls when chained with Linux CVE-2026-46300 (details in section 1). &lt;a href=&quot;https://www.cybersecuritydive.com/news/palo-alto-networks-firewalls-compromised-chained-attacks-php2shell/873323/&quot;&gt;Cybersecurity Dive&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content></entry>
-<entry><title>Alert: Ivanti Connect Secure VPN zero-day chain added to CISA KEV (Ongoing)</title><link rel="alternate" type="text/html" href="https://papagiglio.github.io/internet-status-digest/alerts/2026-10-30-1304-ivanti-connect-secure-vpn-zero-day-chain-added-to-.html"/><id>https://papagiglio.github.io/internet-status-digest/alerts/2026-10-30-1304-ivanti-connect-secure-vpn-zero-day-chain-added-to-.html</id>
-<published>2026-10-30T13:04:55-05:00</published><updated>2026-10-30T13:04:55-05:00</updated><summary>CISA added two more Ivanti Connect Secure flaws (CVE-2026-111357 and CVE-2026-118527) to its exploited list today; chained with CVE-2026-104935 they give attackers unauthenticated root on the VPN, which actor UTA0576 has used since early October to steal domain credentials and Active Directory secrets, and fixes are in 25.1.1.3 and 22.8R2.6. Status: Ongoing.</summary><content type="html">&lt;p&gt;&lt;strong&gt;Ivanti Connect Secure VPN zero-day chain added to CISA KEV&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;CISA added two more Ivanti Connect Secure flaws (CVE-2026-111357 and CVE-2026-118527) to its exploited list today; chained with CVE-2026-104935 they give attackers unauthenticated root on the VPN, which actor UTA0576 has used since early October to steal domain credentials and Active Directory secrets, and fixes are in 25.1.1.3 and 22.8R2.6.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Status: Ongoing&lt;/li&gt;&lt;li&gt;Source: &lt;a href=&quot;https://www.cisa.gov/known-exploited-vulnerabilities-catalog&quot;&gt;CISA KEV&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Alert time: Oct 30, 2026 1:04 PM CDT&lt;/li&gt;&lt;/ul&gt;</content></entry>
 </feed>
