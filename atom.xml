@@ -1,7 +1,70 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom"><title>Internet &amp; Cloud Health Digest</title><id>https://papagiglio.github.io/internet-status-digest/</id>
 <link rel="alternate" type="text/html" href="https://papagiglio.github.io/internet-status-digest/"/><link rel="self" type="application/atom+xml" href="https://papagiglio.github.io/internet-status-digest/atom.xml"/>
-<updated>2026-12-04T09:59:12-06:00</updated><author><name>Internet Status</name></author>
+<updated>2026-12-04T12:00:00-06:00</updated><author><name>Internet Status</name></author>
+<entry><title>Internet &amp; Cloud Health Digest — Dec 4, 2026</title><link rel="alternate" type="text/html" href="https://papagiglio.github.io/internet-status-digest/2026-12-04.html"/><id>https://papagiglio.github.io/internet-status-digest/2026-12-04.html</id>
+<published>2026-12-04T12:00:00-06:00</published><updated>2026-12-04T12:00:00-06:00</updated><summary>Woolworths Group customer database breach (up to ~14 million records); Source(s): BleepingComputer, Woolworths Group; DoorDash data breach from an AI-driven attack; Source(s): BleepingComputer; American Bar Association website offline after AI-powered attacks; Source(s): BleepingComputer; Acronis…</summary><content type="html">&lt;h1&gt;Internet &amp;amp; Cloud Health Digest, Fri Dec 4, 2026 (noon CST)&lt;/h1&gt;
+&lt;p&gt;Source: Scout run 2026-12-04-1030.md, plus live checks of Cleo, OCI, Azure and BleepingComputer. The ransomware.live API was not readable, so Section 2 is omitted.&lt;/p&gt;
+&lt;h2&gt;1. Cyber incidents&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Woolworths Group customer database breach (up to ~14 million records)&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Industry: Retail (grocery)&lt;/li&gt;
+&lt;li&gt;Country / Location: Australia (New Zealand customers not affected)&lt;/li&gt;
+&lt;li&gt;Threat Actor / Ransomware Group: Not stated&lt;/li&gt;
+&lt;li&gt;Date Reported: Dec 4&lt;/li&gt;
+&lt;li&gt;Status: Investigating&lt;/li&gt;
+&lt;li&gt;Summary: Attackers accessed a customer database with names, dates of birth, addresses, emails, phone numbers and Everyday Rewards card numbers. Woolworths took the Everyday Rewards app and website access offline to contain it. Stores and online shopping continue to operate. It has not said when it found the breach or whether a ransom was demanded.&lt;/li&gt;
+&lt;li&gt;Potential Supply Chain / Third-Party Risk Impact: Rewards-program partners and suppliers may see disruption; customers face phishing risk. Coles is also securing its network, but no link is known.&lt;/li&gt;
+&lt;li&gt;Source(s): &lt;a href=&quot;https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/&quot;&gt;BleepingComputer&lt;/a&gt;, &lt;a href=&quot;https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html&quot;&gt;Woolworths Group&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;DoorDash data breach from an AI-driven attack&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Industry: Technology / delivery and logistics platform&lt;/li&gt;
+&lt;li&gt;Country / Location: Not stated&lt;/li&gt;
+&lt;li&gt;Threat Actor / Ransomware Group: Unknown&lt;/li&gt;
+&lt;li&gt;Date Reported: Dec 3&lt;/li&gt;
+&lt;li&gt;Status: Confirmed&lt;/li&gt;
+&lt;li&gt;Summary: Attackers used automated AI tools to exploit a vulnerability between Oct 22 and Nov 25. They took contact details, delivery addresses and some Dasher delivery data. Passwords, payment data and driver ID data were not exposed. The number of people affected has not been disclosed.&lt;/li&gt;
+&lt;li&gt;Potential Supply Chain / Third-Party Risk Impact: Dashers&#x27; and merchants&#x27; contact data could be used for phishing; it is unclear whether merchants were affected.&lt;/li&gt;
+&lt;li&gt;Source(s): &lt;a href=&quot;https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/&quot;&gt;BleepingComputer&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;American Bar Association website offline after AI-powered attacks&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Industry: Professional association (legal)&lt;/li&gt;
+&lt;li&gt;Country / Location: United States (city not stated)&lt;/li&gt;
+&lt;li&gt;Threat Actor / Ransomware Group: Unknown&lt;/li&gt;
+&lt;li&gt;Date Reported: Dec 3&lt;/li&gt;
+&lt;li&gt;Status: Investigating&lt;/li&gt;
+&lt;li&gt;Summary: The ABA took its site offline Nov 24 and it is still down. A source told BleepingComputer of a breach and extortion demand, but this is unverified and the ABA has not confirmed it. Online membership renewals are disrupted. The State Bar of Texas also had a related incident, with its main systems now restored.&lt;/li&gt;
+&lt;li&gt;Potential Supply Chain / Third-Party Risk Impact: Members&#x27; renewals and CLE services are affected. Event registration still runs through the Cvent platform.&lt;/li&gt;
+&lt;li&gt;Source(s): &lt;a href=&quot;https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/&quot;&gt;BleepingComputer&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Acronis Backup plugin flaw exploited (CVE-2026-87887)&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Industry: Tech providers (backup software, hosting panels)&lt;/li&gt;
+&lt;li&gt;Country / Location: Global (vendor location not stated)&lt;/li&gt;
+&lt;li&gt;Threat Actor / Ransomware Group: Unknown&lt;/li&gt;
+&lt;li&gt;Date Reported: Dec 3-4&lt;/li&gt;
+&lt;li&gt;Status: Confirmed (actively exploited; patch available)&lt;/li&gt;
+&lt;li&gt;Summary: CISA added this flaw in the Acronis Backup plugin for cPanel/WHM and Plesk to the KEV catalog. Exploitation is limited and targeted. The federal patch deadline is Dec 17.&lt;/li&gt;
+&lt;li&gt;Potential Supply Chain / Third-Party Risk Impact: Hosting providers and MSPs running the plugin put their customers&#x27; backups and servers at risk.&lt;/li&gt;
+&lt;li&gt;Source(s): &lt;a href=&quot;https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog&quot;&gt;CISA&lt;/a&gt;, &lt;a href=&quot;https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/&quot;&gt;BleepingComputer&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Veeam critical flaws now exploited in the wild&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Industry: Tech providers (backup software)&lt;/li&gt;
+&lt;li&gt;Country / Location: Global (vendor location not stated)&lt;/li&gt;
+&lt;li&gt;Threat Actor / Ransomware Group: Not stated&lt;/li&gt;
+&lt;li&gt;Date Reported: Dec 4&lt;/li&gt;
+&lt;li&gt;Status: Confirmed (exploited; patched since August)&lt;/li&gt;
+&lt;li&gt;Summary: Attackers are exploiting critical Veeam flaws that were patched in August. Unpatched backup servers are the targets.&lt;/li&gt;
+&lt;li&gt;Potential Supply Chain / Third-Party Risk Impact: Backup servers are common ransomware staging targets across all industries.&lt;/li&gt;
+&lt;li&gt;Source(s): &lt;a href=&quot;https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/&quot;&gt;BleepingComputer&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Other checks&lt;/h2&gt;
+&lt;p&gt;Nothing new reported beyond the above. Cleo&#x27;s only incident in the last 7 days was already reported. Cloudflare showed only scheduled maintenance and a minor aggregator signal. Section 4 (AI outages) had no events in the Scout file.&lt;/p&gt;
+&lt;h2&gt;All clear&lt;/h2&gt;
+&lt;p&gt;Cleo, OCI (Normal Performance) and Azure (0 active events) are clear. Microsoft 365 had no new issues. Federal agencies checked and clear. Oracle Cloud Ashburn outage (resolved Dec 2) and the A1 Austria DNS outage (resolved Dec 3) were already tracked.&lt;/p&gt;</content></entry>
 <entry><title>Alert: Resolved: Cleo Integration Cloud SFTP connectivity outage (all customers) (Resolved)</title><link rel="alternate" type="text/html" href="https://papagiglio.github.io/internet-status-digest/alerts/2026-12-04-0959-resolved-cleo-integration-cloud-sftp-connectivity-.html"/><id>https://papagiglio.github.io/internet-status-digest/alerts/2026-12-04-0959-resolved-cleo-integration-cloud-sftp-connectivity-.html</id>
 <published>2026-12-04T09:59:12-06:00</published><updated>2026-12-04T09:59:12-06:00</updated><summary>Cleo posted after the fact that all customers using SFTP had connectivity affected on Dec 2, 2026 (global; HQ Rock Island, Illinois, USA not stated by status page); already resolved, RCA promised. Status: Resolved.</summary><content type="html">&lt;p&gt;&lt;strong&gt;Resolved: Cleo Integration Cloud SFTP connectivity outage (all customers)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Cleo posted after the fact that all customers using SFTP had connectivity affected on Dec 2, 2026 (global; HQ Rock Island, Illinois, USA not stated by status page); already resolved, RCA promised.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Status: Resolved&lt;/li&gt;&lt;li&gt;Source: &lt;a href=&quot;https://status.cleo.com/&quot;&gt;Cleo Status&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Alert time: Dec 4, 2026 9:59 AM CST&lt;/li&gt;&lt;/ul&gt;</content></entry>
 <entry><title>Internet &amp; Cloud Health Digest — Dec 3, 2026</title><link rel="alternate" type="text/html" href="https://papagiglio.github.io/internet-status-digest/2026-12-03.html"/><id>https://papagiglio.github.io/internet-status-digest/2026-12-03.html</id>
@@ -3795,51 +3858,5 @@ Source: Scout run &lt;code&gt;2026-11-02-0600.md&lt;/code&gt; (plus Scout&#x27;s
 &lt;ul&gt;
 &lt;li&gt;Linode&#x27;s Chennai and Mumbai 2 (IN-MAA / IN-BOM-2) connectivity issue went from ongoing (monitoring) to resolved at 1:52 PM CST Nov 1. &lt;a href=&quot;https://stspg.io/wtr6kw3lz45j&quot;&gt;Linode Status&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;GMO Internet&#x27;s Onamae.com Desktop Cloud breach went from stolen data published to GMO confirming more than 26,000 cases of leaked information and unrecognized transactions across dozens of securities firms and other businesses, with executives apologizing publicly and promising compensation. &lt;a href=&quot;https://apnews.com/article/hack-cyberattack-security-gmo-japan-1a14fac1015f2bbca62a07358615af19&quot;&gt;AP News&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content></entry>
-<entry><title>Internet &amp; Cloud Health Digest — Nov 1, 2026</title><link rel="alternate" type="text/html" href="https://papagiglio.github.io/internet-status-digest/2026-11-01.html"/><id>https://papagiglio.github.io/internet-status-digest/2026-11-01.html</id>
-<published>2026-11-01T12:00:00-06:00</published><updated>2026-11-01T12:00:00-06:00</updated><summary>WordPress sites (versions 4.7 through 7.1.3); b14g (Bitcoin staking protocol on the Core network); Gmail and YouTube users (abuse of real Google security alerts); Linode (Akamai Cloud) had intermittent connection timeouts and errors for all services in its Chennai (IN-MAA) and Mumbai 2 (IN-BOM-2)…</summary><content type="html">&lt;p&gt;&lt;strong&gt;Daily internet &amp;amp; cloud health digest, Nov 1, 2026 (past 24 hours)&lt;/strong&gt;
-Source: Scout run &lt;code&gt;2026-11-01-1200.md&lt;/code&gt; (plus Scout&#x27;s &lt;code&gt;2026-10-31-1800.md&lt;/code&gt;, &lt;code&gt;2026-11-01-0000.md&lt;/code&gt; and &lt;code&gt;2026-11-01-0600.md&lt;/code&gt; runs for the rest of the window), with direct checks of the Oracle Cloud, Azure and EDI VAN status pages.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;1. Cyber incidents&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;WordPress sites (versions 4.7 through 7.1.3)&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Industry: Technology providers (web platform)&lt;/li&gt;
-&lt;li&gt;Threat actor: Unknown (mass automated scanning)&lt;/li&gt;
-&lt;li&gt;Date reported: Nov 1, 2026&lt;/li&gt;
-&lt;li&gt;Status: Investigating (exploitation attempts, no confirmed compromises yet)&lt;/li&gt;
-&lt;li&gt;Summary: Wordfence says attackers are hammering &lt;code&gt;wp-content/upgrade&lt;/code&gt; installer paths to hit the few-second window during full-package WordPress updates and get remote code execution through CVE-2026-119977, with roughly 58,700 to 63,000 blocked attempts in 24 hours. The fix is WordPress 7.1.4 (released Oct 28) or its branch backports.&lt;/li&gt;
-&lt;li&gt;Supply chain / third-party risk: Medium. Lots of vendor, supplier and customer-facing sites run WordPress, so any that haven&#x27;t updated are exposed, and a hijacked site can be used to serve malware or phish partners.&lt;/li&gt;
-&lt;li&gt;Source: &lt;a href=&quot;https://thehackernews.com/2026/10/wordpress-rce-flaw-draws-nearly-63000.html&quot;&gt;The Hacker News&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;b14g (Bitcoin staking protocol on the Core network)&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Industry: Fintech / crypto&lt;/li&gt;
-&lt;li&gt;Threat actor: Unknown&lt;/li&gt;
-&lt;li&gt;Date reported: Oct 31–Nov 1, 2026&lt;/li&gt;
-&lt;li&gt;Status: Confirmed (investigating)&lt;/li&gt;
-&lt;li&gt;Summary: About 97 million staked CORE tokens were withdrawn without authorization at 4:29 AM CDT Oct 31 and sent to attacker addresses. b14g paused the affected contracts, exchanges froze about 9 million tokens, Core DAO says the Core network itself wasn&#x27;t affected, and no post-mortem is out yet.&lt;/li&gt;
-&lt;li&gt;Supply chain / third-party risk: Low outside crypto.&lt;/li&gt;
-&lt;li&gt;Source: &lt;a href=&quot;https://www.cryptotimes.io/2026/11/01/b14g-probes-97m-core-withdrawal-as-exchanges-freeze-9m-tokens/&quot;&gt;The Crypto Times&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Gmail and YouTube users (abuse of real Google security alerts)&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Industry: Technology providers / consumers&lt;/li&gt;
-&lt;li&gt;Threat actor: Unknown (scammers)&lt;/li&gt;
-&lt;li&gt;Date reported: Oct 31, 2026&lt;/li&gt;
-&lt;li&gt;Status: Ongoing&lt;/li&gt;
-&lt;li&gt;Summary: Scammers put fake invoice text, like a $399 McAfee charge, into Google app-password names on throwaway accounts, so Google sends genuine, authenticated security alerts that they forward to victims to push them toward scam phone numbers. Some YouTube creators have lost access to their channels.&lt;/li&gt;
-&lt;li&gt;Supply chain / third-party risk: Low to medium. Because the emails really come from Google, they get past normal filters, so staff should be warned not to call numbers in security alerts.&lt;/li&gt;
-&lt;li&gt;Source: &lt;a href=&quot;https://x.com/i/trending/2116601284442591433&quot;&gt;X news summary&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;3. Internet, network, cloud and EDI VAN issues&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Linode (Akamai Cloud) had intermittent connection timeouts and errors for all services in its Chennai (IN-MAA) and Mumbai 2 (IN-BOM-2) data centers starting at 10:40 AM CST today, and a fix was in place at 11:23 AM CST. Status: ongoing (monitoring). &lt;a href=&quot;https://stspg.io/wtr6kw3lz45j&quot;&gt;Linode Status&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Linode (Akamai Cloud) has a growing number of host failures in its US-Southeast (Atlanta) region that leave some instances unable to boot, open since 12:49 PM CDT Oct 31 with no update since 3:17 PM CDT. Status: ongoing. &lt;a href=&quot;https://stspg.io/kjvggy81n8p4&quot;&gt;Linode Status&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;TrueCommerce DiCentral had an AS2 connectivity problem on its COMM2 server from 4:40 PM CDT Oct 30 to 12:36 AM CDT Oct 31. Status: resolved. &lt;a href=&quot;https://stspg.io/lp38dr95vfqn&quot;&gt;TrueCommerce DiCentral Status&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Discord voice calls had connection problems from 10:26 AM to 4:43 PM CDT Oct 31. Status: resolved. &lt;a href=&quot;https://stspg.io/pl4x16p74j68&quot;&gt;Discord Status&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Oracle Cloud (Normal Performance), Microsoft Azure (no active events), AWS, Google Cloud and Cloudflare had nothing major. Cleo, SPS Commerce and TrueCommerce are all operational, Descartes finished planned data-center maintenance on its EDI and integration services this morning, OpenText Trading Grid shows only a certificate renewal on Nov 22 (the ongoing outage is its unrelated Middle East service-management region), and I didn&#x27;t get a direct read on the other EDI VAN providers.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;4. Status changes&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Binance&#x27;s $6.3 billion theft went from confirmed with withdrawals paused to attributed by the FBI to North Korea&#x27;s TraderTraitor unit, with Binance covering about 95% of the stolen funds and reopening withdrawals in phases starting around 1:00 AM CDT today. A THORChain emergency pause is also stalling the hackers&#x27; laundering. &lt;a href=&quot;https://www.nbcnews.com/business/business-news/fbi-says-north-korea-was-6-billion-binance-crypto-hack-rcna606758&quot;&gt;NBC News&lt;/a&gt;, &lt;a href=&quot;https://www.investing.com/news/stock-market-news/binance-to-resume-withdrawals-after-recovering-bulk-of-6-billion-in-stolen-funds-4989388&quot;&gt;Investing.com&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content></entry>
 </feed>

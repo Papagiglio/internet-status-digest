@@ -11,151 +11,66 @@ footer{margin-top:2rem;border-top:1px solid #ddd;padding-top:.5rem;font-size:.85
 <header><h1><a href="https://papagiglio.github.io/internet-status-digest/">Internet &amp; Cloud Health Digest</a></h1>
 <p class="note">Major internet, cloud, AI and EDI VAN outages and cyber incidents from the past 24 hours. Published daily around noon Central (America/Chicago), with major incident alerts added as they happen.</p>
 <nav><a href="https://papagiglio.github.io/internet-status-digest/">Latest</a><a href="https://papagiglio.github.io/internet-status-digest/archive.html">Archive</a><a href="https://papagiglio.github.io/internet-status-digest/feed.xml">Subscribe (RSS)</a><a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></nav></header>
-<section><h2>Alerts since this digest</h2><ul><li><a href="https://papagiglio.github.io/internet-status-digest/alerts/2026-12-04-0959-resolved-cleo-integration-cloud-sftp-connectivity-.html">Alert: Resolved: Cleo Integration Cloud SFTP connectivity outage (all customers) (Resolved)</a> <span class="note">Dec 4 9:59 AM CST</span></li></ul></section><article><p class="note">Latest: Dec 3, 2026 · <a href="https://papagiglio.github.io/internet-status-digest/2026-12-03.html">permalink</a></p><h1>Internet &amp; Cloud Health Digest, Thu Dec 3, 2026 (noon CST)</h1>
-<p>Source: Scout run 2026-12-03-1035.md, plus live checks of Cleo, OCI, Azure, Microsoft 365, FAA NAS, EDI VANs (SPS Commerce, TrueCommerce, OpenText), ransomware.live, BleepingComputer, BlueVoyant and news.</p>
+<article><p class="note">Latest: Dec 4, 2026 · <a href="https://papagiglio.github.io/internet-status-digest/2026-12-04.html">permalink</a></p><h1>Internet &amp; Cloud Health Digest, Fri Dec 4, 2026 (noon CST)</h1>
+<p>Source: Scout run 2026-12-04-1030.md, plus live checks of Cleo, OCI, Azure and BleepingComputer. The ransomware.live API was not readable, so Section 2 is omitted.</p>
 <h2>1. Cyber incidents</h2>
-<p><strong>Accenture: INC ransomware data-theft claim</strong></p>
+<p><strong>Woolworths Group customer database breach (up to ~14 million records)</strong></p>
 <ul>
-<li>Industry: Technology / consulting provider</li>
-<li>Country / Location: Ireland (Dublin, HQ; not stated in the source)</li>
-<li>Threat Actor: INC ransomware group</li>
-<li>Date Reported: Dec 2-3</li>
-<li>Status: Confirmed (limited to one client's environment)</li>
-<li>Summary: INC claimed it stole 35 GB; Accenture confirmed an incident limited to a single client's service-delivery environment.</li>
-<li>Supply Chain / Third-Party Risk: The affected client's data and credentials could be exposed to that client's own partners.</li>
-<li>Source: <a href="https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/">SecurityWeek</a></li>
+<li>Industry: Retail (grocery)</li>
+<li>Country / Location: Australia (New Zealand customers not affected)</li>
+<li>Threat Actor / Ransomware Group: Not stated</li>
+<li>Date Reported: Dec 4</li>
+<li>Status: Investigating</li>
+<li>Summary: Attackers accessed a customer database with names, dates of birth, addresses, emails, phone numbers and Everyday Rewards card numbers. Woolworths took the Everyday Rewards app and website access offline to contain it. Stores and online shopping continue to operate. It has not said when it found the breach or whether a ransom was demanded.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Rewards-program partners and suppliers may see disruption; customers face phishing risk. Coles is also securing its network, but no link is known.</li>
+<li>Source(s): <a href="https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/">BleepingComputer</a>, <a href="https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html">Woolworths Group</a></li>
 </ul>
-<p><strong>Osaic Wealth breach, 3.3 million people</strong></p>
+<p><strong>DoorDash data breach from an AI-driven attack</strong></p>
 <ul>
-<li>Industry: Financial services</li>
-<li>Country / Location: United States (city not stated)</li>
-<li>Threat Actor: Unknown</li>
-<li>Date Reported: Dec 2</li>
+<li>Industry: Technology / delivery and logistics platform</li>
+<li>Country / Location: Not stated</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 3</li>
 <li>Status: Confirmed</li>
-<li>Summary: Attackers exploited internet-accessible API endpoints between Nov 1-9, exposing names, SSNs, account numbers, phone numbers and emails of 3,336,120 people.</li>
-<li>Supply Chain / Third-Party Risk: Advisors and partner firms' clients are exposed to fraud and identity theft.</li>
-<li>Source: <a href="https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/">SecurityWeek</a>, <a href="https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/">BleepingComputer</a></li>
+<li>Summary: Attackers used automated AI tools to exploit a vulnerability between Oct 22 and Nov 25. They took contact details, delivery addresses and some Dasher delivery data. Passwords, payment data and driver ID data were not exposed. The number of people affected has not been disclosed.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Dashers' and merchants' contact data could be used for phishing; it is unclear whether merchants were affected.</li>
+<li>Source(s): <a href="https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/">BleepingComputer</a></li>
 </ul>
-<p><strong>Port of Rotterdam Authority cyberattack</strong></p>
+<p><strong>American Bar Association website offline after AI-powered attacks</strong></p>
 <ul>
-<li>Industry: Logistics &amp; transportation (port authority)</li>
-<li>Country / Location: Netherlands, Rotterdam</li>
-<li>Threat Actor: Unknown</li>
+<li>Industry: Professional association (legal)</li>
+<li>Country / Location: United States (city not stated)</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
 <li>Date Reported: Dec 3</li>
 <li>Status: Investigating</li>
-<li>Summary: Attackers accessed employees' names, job titles, business phone numbers and email addresses. The port says shipping operations and customer/supplier data were not affected.</li>
-<li>Supply Chain / Third-Party Risk: Exposed staff contact data could fuel phishing aimed at shipping and logistics partners.</li>
-<li>Source: <a href="https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/">BleepingComputer</a>, <a href="https://therecord.media/rotterdam-port-cyberattack-data">The Record</a></li>
+<li>Summary: The ABA took its site offline Nov 24 and it is still down. A source told BleepingComputer of a breach and extortion demand, but this is unverified and the ABA has not confirmed it. Online membership renewals are disrupted. The State Bar of Texas also had a related incident, with its main systems now restored.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Members' renewals and CLE services are affected. Event registration still runs through the Cvent platform.</li>
+<li>Source(s): <a href="https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/">BleepingComputer</a></li>
 </ul>
-<p><strong>AI pentest console used to breach an ISP</strong></p>
+<p><strong>Acronis Backup plugin flaw exploited (CVE-2026-87887)</strong></p>
 <ul>
-<li>Industry: Internet service provider</li>
-<li>Country / Location: Not stated</li>
-<li>Threat Actor: Unknown (used the CyberStrikeAI tool)</li>
-<li>Date Reported: Dec 1-2</li>
-<li>Status: Confirmed</li>
-<li>Summary: Microsoft says attackers reached subscriber records about seven minutes after their first command and planted PHP web shells on three more servers within 13 minutes.</li>
-<li>Supply Chain / Third-Party Risk: Subscriber data and the ISP's peer servers were exposed.</li>
-<li>Source: <a href="https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/">BleepingComputer</a></li>
+<li>Industry: Tech providers (backup software, hosting panels)</li>
+<li>Country / Location: Global (vendor location not stated)</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 3-4</li>
+<li>Status: Confirmed (actively exploited; patch available)</li>
+<li>Summary: CISA added this flaw in the Acronis Backup plugin for cPanel/WHM and Plesk to the KEV catalog. Exploitation is limited and targeted. The federal patch deadline is Dec 17.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Hosting providers and MSPs running the plugin put their customers' backups and servers at risk.</li>
+<li>Source(s): <a href="https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog">CISA</a>, <a href="https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/">BleepingComputer</a></li>
 </ul>
-<p><strong>Device-code phishing plants rogue devices in 305 Microsoft Entra tenants</strong></p>
+<p><strong>Veeam critical flaws now exploited in the wild</strong></p>
 <ul>
-<li>Industry: Cross-industry (Microsoft cloud customers)</li>
-<li>Country / Location: Global</li>
-<li>Threat Actor: Unknown</li>
-<li>Date Reported: Dec 3</li>
-<li>Status: Ongoing</li>
-<li>Summary: An active campaign has registered more than 400 rogue Windows devices in Entra ID environments at 305 organizations.</li>
-<li>Supply Chain / Third-Party Risk: Compromised tenants can give attackers a foothold into partners and connected SaaS.</li>
-<li>Source: <a href="https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/">BleepingComputer</a></li>
+<li>Industry: Tech providers (backup software)</li>
+<li>Country / Location: Global (vendor location not stated)</li>
+<li>Threat Actor / Ransomware Group: Not stated</li>
+<li>Date Reported: Dec 4</li>
+<li>Status: Confirmed (exploited; patched since August)</li>
+<li>Summary: Attackers are exploiting critical Veeam flaws that were patched in August. Unpatched backup servers are the targets.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Backup servers are common ransomware staging targets across all industries.</li>
+<li>Source(s): <a href="https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/">BleepingComputer</a></li>
 </ul>
-<h2>2. Notable Ransomware Victims</h2>
-<table>
-<thead>
-<tr>
-<th>Day</th>
-<th>Organization</th>
-<th>Industry</th>
-<th>Country / Location</th>
-<th>Group</th>
-<th>Status</th>
-<th>Summary</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Dec 3</td>
-<td>Saia (LTL trucking)</td>
-<td>Logistics &amp; transportation</td>
-<td>Not stated</td>
-<td>Emperador</td>
-<td>Claimed</td>
-<td>Emperador listed the freight carrier on its leak site. <a href="https://api.ransomware.live/v2/recentvictims">Source</a></td>
-</tr>
-<tr>
-<td>Dec 3</td>
-<td>Liberty Mutual</td>
-<td>Insurance</td>
-<td>Not stated</td>
-<td>Redwire</td>
-<td>Claimed</td>
-<td>Redwire listed the insurer on its leak site. <a href="https://api.ransomware.live/v2/recentvictims">Source</a></td>
-</tr>
-<tr>
-<td>Dec 3</td>
-<td>University of Rochester Medical Center</td>
-<td>Healthcare</td>
-<td>United States, Rochester, New York</td>
-<td>Redwire</td>
-<td>Claimed</td>
-<td>Redwire listed the medical center on its leak site. <a href="https://api.ransomware.live/v2/recentvictims">Source</a></td>
-</tr>
-<tr>
-<td>Dec 3</td>
-<td>UChicago Medicine</td>
-<td>Healthcare</td>
-<td>United States, Chicago, Illinois</td>
-<td>Redwire</td>
-<td>Claimed</td>
-<td>Redwire listed the health system on its leak site. <a href="https://api.ransomware.live/v2/recentvictims">Source</a></td>
-</tr>
-<tr>
-<td>Dec 3</td>
-<td>nvidia.com</td>
-<td>Technology</td>
-<td>Not stated</td>
-<td>Incransom</td>
-<td>Claimed</td>
-<td>Incransom posted an entry for the domain; earlier NVIDIA reports pointed to a third party. <a href="https://api.ransomware.live/v2/recentvictims">Source</a></td>
-</tr>
-<tr>
-<td>Dec 3</td>
-<td>Several US government and healthcare entities</td>
-<td>Government / Healthcare</td>
-<td>United States</td>
-<td>Booba Project</td>
-<td>Claimed</td>
-<td>Booba Project posted multiple US government and healthcare victims. <a href="https://cyberthreatintelligence.net/ransomware-victims">Source</a></td>
-</tr>
-</tbody>
-</table>
-<h2>4. AI service outages</h2>
-<ul>
-<li>GitHub and GitHub Copilot: a 28-minute disruption, 5:29 to 5:57 AM CST, Global, resolved. <a href="https://rewindex.com/outages/2026-12-03">Rewindex</a></li>
-</ul>
-<h2>5. Internet, network, cloud and SaaS issues</h2>
-<ul>
-<li>Salesforce Core Service disruption since about 11:40 PM CST Dec 2, Global (region not stated), ongoing and under investigation. <a href="https://rewindex.com/outages/2026-12-03">Rewindex</a></li>
-<li>Twilio emergency-call routing problem, United States and Canada, ongoing. <a href="https://onlineornot.com/status">OnlineOrNot</a></li>
-<li>Bandwidth local market impairment, Washington, DC, United States, ongoing since about 11:41 AM CST. <a href="https://rewindex.com/outages/2026-12-03">Rewindex</a></li>
-<li>Cloudflare Dallas-Fort Worth (Texas, United States) network-performance issue, monitoring. <a href="https://www.cloudflarestatus.com/">Cloudflare Status</a></li>
-<li>AWS me-south-1 (Bahrain) and me-central-1 (UAE) regions still show outages, ongoing, start time not published. <a href="https://globalcloudstatus.com/">Global Cloud Status</a></li>
-<li>All clear: Cleo, OCI, Azure, Google Cloud, Microsoft 365/Outlook/Teams (only two minor Teams advisories), SPS Commerce, TrueCommerce and OpenText (no EDI/VAN outage). Federal agencies checked and clear (no new non-cyber outages; FAA ground stops at TEB and HOU are routine airspace/weather).</li>
-</ul>
-<h2>6. Status changes</h2>
-<ul>
-<li>Foxconn (Taiwan): claimed to confirmed. It confirmed a server breach; WhiteArmor demands $15M by Dec 19. <a href="https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238">The Register</a></li>
-<li>LifeStance Health (United States): claimed to confirmed. It reported a marketing-vendor-related exposure of patient contact data; about 1.7-2M records. <a href="https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/">TechCrunch</a></li>
-<li>OCI US East (Ashburn, Virginia): ongoing to resolved (resolved 3:06 PM CST Dec 2). <a href="https://outagedeck.com/incidents/oracle-cloud-multiple-services-us-east-ashburn-fd17d8bc-2026-12-03">Outage Deck</a></li>
-</ul></article>
+<h2>Other checks</h2>
+<p>Nothing new reported beyond the above. Cleo's only incident in the last 7 days was already reported. Cloudflare showed only scheduled maintenance and a minor aggregator signal. Section 4 (AI outages) had no events in the Scout file.</p>
+<h2>All clear</h2>
+<p>Cleo, OCI (Normal Performance) and Azure (0 active events) are clear. Microsoft 365 had no new issues. Federal agencies checked and clear. Oracle Cloud Ashburn outage (resolved Dec 2) and the A1 Austria DNS outage (resolved Dec 3) were already tracked.</p></article>
 <footer>Each item links to its original source. <a href="https://papagiglio.github.io/internet-status-digest/archive.html">All past digests</a> · <a href="https://papagiglio.github.io/internet-status-digest/feed.xml">RSS</a> · <a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></footer></body></html>

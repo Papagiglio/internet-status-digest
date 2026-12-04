@@ -1,0 +1,76 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Internet &amp; Cloud Health Digest — Dec 4, 2026</title>
+<link rel="alternate" type="application/rss+xml" title="Internet &amp; Cloud Health Digest (RSS)" href="https://papagiglio.github.io/internet-status-digest/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="Internet &amp; Cloud Health Digest (Atom)" href="https://papagiglio.github.io/internet-status-digest/atom.xml">
+<link rel="canonical" href="https://papagiglio.github.io/internet-status-digest/2026-12-04.html"><style>body{font:16px/1.6 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:46rem;margin:0 auto;padding:1rem;color:#1d1d1f;background:#fff}
+header{border-bottom:2px solid #0b5cad;margin-bottom:1rem;padding-bottom:.5rem}header h1{margin:.2rem 0;font-size:1.5rem}header h1 a{color:inherit;text-decoration:none}
+nav a,.sub a{margin-right:1rem}a{color:#0b5cad}ul{padding-left:1.2rem}li{margin:.2rem 0}.note{color:#555;font-size:.9rem}
+article p strong:only-child{display:block;margin-top:1.2rem;font-size:1.05rem}code{background:#f2f2f2;padding:0 .2rem;border-radius:3px}
+footer{margin-top:2rem;border-top:1px solid #ddd;padding-top:.5rem;font-size:.85rem;color:#666}
+@media (prefers-color-scheme:dark){body{background:#111;color:#e6e6e6}a{color:#6cb4ff}code{background:#222}.note,footer{color:#aaa}}</style></head><body>
+<header><h1><a href="https://papagiglio.github.io/internet-status-digest/">Internet &amp; Cloud Health Digest</a></h1>
+<p class="note">Major internet, cloud, AI and EDI VAN outages and cyber incidents from the past 24 hours. Published daily around noon Central (America/Chicago), with major incident alerts added as they happen.</p>
+<nav><a href="https://papagiglio.github.io/internet-status-digest/">Latest</a><a href="https://papagiglio.github.io/internet-status-digest/archive.html">Archive</a><a href="https://papagiglio.github.io/internet-status-digest/feed.xml">Subscribe (RSS)</a><a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></nav></header>
+<article><p class="note">Digest for Dec 4, 2026</p><h1>Internet &amp; Cloud Health Digest, Fri Dec 4, 2026 (noon CST)</h1>
+<p>Source: Scout run 2026-12-04-1030.md, plus live checks of Cleo, OCI, Azure and BleepingComputer. The ransomware.live API was not readable, so Section 2 is omitted.</p>
+<h2>1. Cyber incidents</h2>
+<p><strong>Woolworths Group customer database breach (up to ~14 million records)</strong></p>
+<ul>
+<li>Industry: Retail (grocery)</li>
+<li>Country / Location: Australia (New Zealand customers not affected)</li>
+<li>Threat Actor / Ransomware Group: Not stated</li>
+<li>Date Reported: Dec 4</li>
+<li>Status: Investigating</li>
+<li>Summary: Attackers accessed a customer database with names, dates of birth, addresses, emails, phone numbers and Everyday Rewards card numbers. Woolworths took the Everyday Rewards app and website access offline to contain it. Stores and online shopping continue to operate. It has not said when it found the breach or whether a ransom was demanded.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Rewards-program partners and suppliers may see disruption; customers face phishing risk. Coles is also securing its network, but no link is known.</li>
+<li>Source(s): <a href="https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/">BleepingComputer</a>, <a href="https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html">Woolworths Group</a></li>
+</ul>
+<p><strong>DoorDash data breach from an AI-driven attack</strong></p>
+<ul>
+<li>Industry: Technology / delivery and logistics platform</li>
+<li>Country / Location: Not stated</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 3</li>
+<li>Status: Confirmed</li>
+<li>Summary: Attackers used automated AI tools to exploit a vulnerability between Oct 22 and Nov 25. They took contact details, delivery addresses and some Dasher delivery data. Passwords, payment data and driver ID data were not exposed. The number of people affected has not been disclosed.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Dashers' and merchants' contact data could be used for phishing; it is unclear whether merchants were affected.</li>
+<li>Source(s): <a href="https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/">BleepingComputer</a></li>
+</ul>
+<p><strong>American Bar Association website offline after AI-powered attacks</strong></p>
+<ul>
+<li>Industry: Professional association (legal)</li>
+<li>Country / Location: United States (city not stated)</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 3</li>
+<li>Status: Investigating</li>
+<li>Summary: The ABA took its site offline Nov 24 and it is still down. A source told BleepingComputer of a breach and extortion demand, but this is unverified and the ABA has not confirmed it. Online membership renewals are disrupted. The State Bar of Texas also had a related incident, with its main systems now restored.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Members' renewals and CLE services are affected. Event registration still runs through the Cvent platform.</li>
+<li>Source(s): <a href="https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/">BleepingComputer</a></li>
+</ul>
+<p><strong>Acronis Backup plugin flaw exploited (CVE-2026-87887)</strong></p>
+<ul>
+<li>Industry: Tech providers (backup software, hosting panels)</li>
+<li>Country / Location: Global (vendor location not stated)</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 3-4</li>
+<li>Status: Confirmed (actively exploited; patch available)</li>
+<li>Summary: CISA added this flaw in the Acronis Backup plugin for cPanel/WHM and Plesk to the KEV catalog. Exploitation is limited and targeted. The federal patch deadline is Dec 17.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Hosting providers and MSPs running the plugin put their customers' backups and servers at risk.</li>
+<li>Source(s): <a href="https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog">CISA</a>, <a href="https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/">BleepingComputer</a></li>
+</ul>
+<p><strong>Veeam critical flaws now exploited in the wild</strong></p>
+<ul>
+<li>Industry: Tech providers (backup software)</li>
+<li>Country / Location: Global (vendor location not stated)</li>
+<li>Threat Actor / Ransomware Group: Not stated</li>
+<li>Date Reported: Dec 4</li>
+<li>Status: Confirmed (exploited; patched since August)</li>
+<li>Summary: Attackers are exploiting critical Veeam flaws that were patched in August. Unpatched backup servers are the targets.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Backup servers are common ransomware staging targets across all industries.</li>
+<li>Source(s): <a href="https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/">BleepingComputer</a></li>
+</ul>
+<h2>Other checks</h2>
+<p>Nothing new reported beyond the above. Cleo's only incident in the last 7 days was already reported. Cloudflare showed only scheduled maintenance and a minor aggregator signal. Section 4 (AI outages) had no events in the Scout file.</p>
+<h2>All clear</h2>
+<p>Cleo, OCI (Normal Performance) and Azure (0 active events) are clear. Microsoft 365 had no new issues. Federal agencies checked and clear. Oracle Cloud Ashburn outage (resolved Dec 2) and the A1 Austria DNS outage (resolved Dec 3) were already tracked.</p></article>
+<footer>Each item links to its original source. <a href="https://papagiglio.github.io/internet-status-digest/archive.html">All past digests</a> · <a href="https://papagiglio.github.io/internet-status-digest/feed.xml">RSS</a> · <a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></footer></body></html>
