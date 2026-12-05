@@ -11,66 +11,104 @@ footer{margin-top:2rem;border-top:1px solid #ddd;padding-top:.5rem;font-size:.85
 <header><h1><a href="https://papagiglio.github.io/internet-status-digest/">Internet &amp; Cloud Health Digest</a></h1>
 <p class="note">Major internet, cloud, AI and EDI VAN outages and cyber incidents from the past 24 hours. Published daily around noon Central (America/Chicago), with major incident alerts added as they happen.</p>
 <nav><a href="https://papagiglio.github.io/internet-status-digest/">Latest</a><a href="https://papagiglio.github.io/internet-status-digest/archive.html">Archive</a><a href="https://papagiglio.github.io/internet-status-digest/feed.xml">Subscribe (RSS)</a><a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></nav></header>
-<section><h2>Alerts since this digest</h2><ul><li><a href="https://papagiglio.github.io/internet-status-digest/alerts/2026-12-04-1601-resolved-cleo-webedi-outbound-document-transmissio.html">Alert: Resolved: Cleo WebEDI outbound document transmission outage (Resolved)</a> <span class="note">Dec 4 4:01 PM CST</span></li><li><a href="https://papagiglio.github.io/internet-status-digest/alerts/2026-12-04-1509-cleo-partial-outage-affecting-outbound-document-tr.html">Alert: Cleo: partial outage affecting outbound document transmission (Ongoing)</a> <span class="note">Dec 4 3:09 PM CST</span></li></ul></section><article><p class="note">Latest: Dec 4, 2026 · <a href="https://papagiglio.github.io/internet-status-digest/2026-12-04.html">permalink</a></p><h1>Internet &amp; Cloud Health Digest, Fri Dec 4, 2026 (noon CST)</h1>
-<p>Source: Scout run 2026-12-04-1030.md, plus live checks of Cleo, OCI, Azure and BleepingComputer. The ransomware.live API was not readable, so Section 2 is omitted.</p>
+<article><p class="note">Latest: Dec 5, 2026 · <a href="https://papagiglio.github.io/internet-status-digest/2026-12-05.html">permalink</a></p><h1>Internet &amp; Cloud Health Digest — Dec 5, 2026, noon CST</h1>
+<p>Source: Scout run 2026-12-05-1035.md, plus live checks (Cleo, OCI, Cloudflare, GitHub, Claude, outage search, ransomware trackers, BlueVoyant, federal agencies)</p>
 <h2>1. Cyber incidents</h2>
-<p><strong>Woolworths Group customer database breach (up to ~14 million records)</strong></p>
+<p><strong>Allied Media</strong></p>
 <ul>
-<li>Industry: Retail (grocery)</li>
-<li>Country / Location: Australia (New Zealand customers not affected)</li>
-<li>Threat Actor / Ransomware Group: Not stated</li>
-<li>Date Reported: Dec 4</li>
-<li>Status: Investigating</li>
-<li>Summary: Attackers accessed a customer database with names, dates of birth, addresses, emails, phone numbers and Everyday Rewards card numbers. Woolworths took the Everyday Rewards app and website access offline to contain it. Stores and online shopping continue to operate. It has not said when it found the breach or whether a ransom was demanded.</li>
-<li>Potential Supply Chain / Third-Party Risk Impact: Rewards-program partners and suppliers may see disruption; customers face phishing risk. Coles is also securing its network, but no link is known.</li>
-<li>Source(s): <a href="https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/">BleepingComputer</a>, <a href="https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html">Woolworths Group</a></li>
+<li>Industry: Media / Marketing</li>
+<li>Country / Location: Not stated</li>
+<li>Threat Actor / Ransomware Group: Play (claimed)</li>
+<li>Date Reported: Dec 3–5, 2026</li>
+<li>Status: Confirmed</li>
+<li>Brief Summary: Allied Media confirmed customer records were accessed; the Play group claims it stole the data.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Client and customer data of its marketing customers may be exposed.</li>
+<li>Source(s): <a href="https://skylancesecurity.com/briefings/global-2026-12-03-allied-media-ransomware">Skylance Security</a></li>
 </ul>
-<p><strong>DoorDash data breach from an AI-driven attack</strong></p>
+<p><strong>CISA KEV additions: Azure API Management (CVE-2026-139934) and Ping Identity PingIDM (CVE-2026-80325/80326)</strong></p>
 <ul>
-<li>Industry: Technology / delivery and logistics platform</li>
+<li>Industry: Technology Providers (cloud and identity software)</li>
+<li>Country / Location: Global</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 4, 2026</li>
+<li>Status: Confirmed (actively exploited)</li>
+<li>Brief Summary: CISA added these flaws to its Known Exploited Vulnerabilities catalog on Dec 4, which means they are being exploited in the wild. Federal agencies must patch by CISA's deadline.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Organizations using Azure API Management or PingIDM for identity and API gateways face exposure and should patch.</li>
+<li>Source(s): <a href="https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog">CISA alert</a></li>
+</ul>
+<p><strong>TJMG (court system)</strong></p>
+<ul>
+<li>Industry: Government / Judiciary</li>
 <li>Country / Location: Not stated</li>
 <li>Threat Actor / Ransomware Group: Unknown</li>
-<li>Date Reported: Dec 3</li>
-<li>Status: Confirmed</li>
-<li>Summary: Attackers used automated AI tools to exploit a vulnerability between Oct 22 and Nov 25. They took contact details, delivery addresses and some Dasher delivery data. Passwords, payment data and driver ID data were not exposed. The number of people affected has not been disclosed.</li>
-<li>Potential Supply Chain / Third-Party Risk Impact: Dashers' and merchants' contact data could be used for phishing; it is unclear whether merchants were affected.</li>
-<li>Source(s): <a href="https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/">BleepingComputer</a></li>
-</ul>
-<p><strong>American Bar Association website offline after AI-powered attacks</strong></p>
-<ul>
-<li>Industry: Professional association (legal)</li>
-<li>Country / Location: United States (city not stated)</li>
-<li>Threat Actor / Ransomware Group: Unknown</li>
-<li>Date Reported: Dec 3</li>
+<li>Date Reported: Dec 5, 2026</li>
 <li>Status: Investigating</li>
-<li>Summary: The ABA took its site offline Nov 24 and it is still down. A source told BleepingComputer of a breach and extortion demand, but this is unverified and the ABA has not confirmed it. Online membership renewals are disrupted. The State Bar of Texas also had a related incident, with its main systems now restored.</li>
-<li>Potential Supply Chain / Third-Party Risk Impact: Members' renewals and CLE services are affected. Event registration still runs through the Cvent platform.</li>
-<li>Source(s): <a href="https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/">BleepingComputer</a></li>
+<li>Brief Summary: A ransomware attack leaked sealed case files and staff data.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Sensitive legal and personal records are exposed.</li>
+<li>Source(s): <a href="https://cybersixt.com/originals/tjmg-ransomware-attack">CyberSixt</a></li>
 </ul>
-<p><strong>Acronis Backup plugin flaw exploited (CVE-2026-87887)</strong></p>
+<p><strong>B-EN-G</strong></p>
 <ul>
-<li>Industry: Tech providers (backup software, hosting panels)</li>
-<li>Country / Location: Global (vendor location not stated)</li>
+<li>Industry: Technology / IT services</li>
+<li>Country / Location: Japan</li>
 <li>Threat Actor / Ransomware Group: Unknown</li>
-<li>Date Reported: Dec 3-4</li>
-<li>Status: Confirmed (actively exploited; patch available)</li>
-<li>Summary: CISA added this flaw in the Acronis Backup plugin for cPanel/WHM and Plesk to the KEV catalog. Exploitation is limited and targeted. The federal patch deadline is Dec 17.</li>
-<li>Potential Supply Chain / Third-Party Risk Impact: Hosting providers and MSPs running the plugin put their customers' backups and servers at risk.</li>
-<li>Source(s): <a href="https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog">CISA</a>, <a href="https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/">BleepingComputer</a></li>
+<li>Date Reported: Dec 5, 2026</li>
+<li>Status: Confirmed</li>
+<li>Brief Summary: B-EN-G confirmed a ransomware attack that disrupted services for four Japanese customers.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Downstream customers of this service provider were directly disrupted.</li>
+<li>Source(s): <a href="https://undercodenews.com/b-en-g-confirms-ransomware-attack-disrupted-services-for-four-japanese-customers-video/">Undercode News</a></li>
 </ul>
-<p><strong>Veeam critical flaws now exploited in the wild</strong></p>
+<h2>2. Notable Ransomware Victims</h2>
+<table>
+<thead>
+<tr>
+<th>Day</th>
+<th>Organization</th>
+<th>Industry</th>
+<th>Country / Location</th>
+<th>Group</th>
+<th>Status</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dec 5</td>
+<td>Graphic Packaging International</td>
+<td>Manufacturing (packaging)</td>
+<td>United States</td>
+<td>Unknown</td>
+<td>Claimed</td>
+<td>Listed on a leak site as a claimed victim; unverified (<a href="https://www.ransomlook.io/recent?window=1">RansomLook</a>).</td>
+</tr>
+<tr>
+<td>Dec 5</td>
+<td>Turkish Airlines Business Class Services</td>
+<td>Logistics &amp; Transportation</td>
+<td>Turkey</td>
+<td>Unknown</td>
+<td>Claimed</td>
+<td>Listed on a leak site as a claimed victim; unverified (<a href="https://tracker.exposuredrift.com/ransomware-attacks/2026-12/listings">Exposure Drift</a>).</td>
+</tr>
+<tr>
+<td>Dec 5</td>
+<td>The Specialty Hospital</td>
+<td>Healthcare</td>
+<td>Not stated</td>
+<td>Unknown</td>
+<td>Claimed</td>
+<td>Listed on a leak site as a claimed victim; unverified (<a href="https://www.ransomlook.io/recent?window=1">RansomLook</a>).</td>
+</tr>
+</tbody>
+</table>
+<h2>5. Internet, network, cloud and security-vendor issues</h2>
 <ul>
-<li>Industry: Tech providers (backup software)</li>
-<li>Country / Location: Global (vendor location not stated)</li>
-<li>Threat Actor / Ransomware Group: Not stated</li>
-<li>Date Reported: Dec 4</li>
-<li>Status: Confirmed (exploited; patched since August)</li>
-<li>Summary: Attackers are exploiting critical Veeam flaws that were patched in August. Unpatched backup servers are the targets.</li>
-<li>Potential Supply Chain / Third-Party Risk Impact: Backup servers are common ransomware staging targets across all industries.</li>
-<li>Source(s): <a href="https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/">BleepingComputer</a></li>
+<li>Akamai Web Security Analytics latency (Global): fix applied and being monitored; mostly resolved. <a href="https://outagedb.com/status/akamai/2026-12-04-latency-issues-in-web-security-analytics/">Outage DB</a></li>
+<li>IONOS Cloud (location not stated): degraded Kubernetes control plane and VPN Gateway services; ongoing. <a href="https://status.ionos.cloud/">IONOS status</a></li>
+<li>All clear: Cleo (no new incidents in the 7-day scan), OCI, Azure, Microsoft 365, GitHub, Claude, and OpenAI. Federal agencies checked and clear (the FAA Nov 13 ground stop is under review, with no new outage).</li>
 </ul>
-<h2>Other checks</h2>
-<p>Nothing new reported beyond the above. Cleo's only incident in the last 7 days was already reported. Cloudflare showed only scheduled maintenance and a minor aggregator signal. Section 4 (AI outages) had no events in the Scout file.</p>
-<h2>All clear</h2>
-<p>Cleo, OCI (Normal Performance) and Azure (0 active events) are clear. Microsoft 365 had no new issues. Federal agencies checked and clear. Oracle Cloud Ashburn outage (resolved Dec 2) and the A1 Austria DNS outage (resolved Dec 3) were already tracked.</p></article>
+<h2>6. Status changes</h2>
+<ul>
+<li>Palo Alto Networks, Java flaw CVE-2026-114938 (Global): patched for on-prem Idira/Secure Access products; PAN-OS is unaffected. Earlier reported as disclosed, now patch released. <a href="https://security.paloaltonetworks.com/CVE-2026-114938">PAN advisory</a></li>
+</ul></article>
 <footer>Each item links to its original source. <a href="https://papagiglio.github.io/internet-status-digest/archive.html">All past digests</a> · <a href="https://papagiglio.github.io/internet-status-digest/feed.xml">RSS</a> · <a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></footer></body></html>

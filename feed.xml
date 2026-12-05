@@ -1,7 +1,108 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>Internet &amp; Cloud Health Digest</title><link>https://papagiglio.github.io/internet-status-digest/</link><description>Daily digest of major internet, cloud, AI and EDI VAN outages and cyber incidents. Published around noon Central, plus major incident alerts as they happen.</description>
-<language>en-us</language><lastBuildDate>Fri, 04 Dec 2026 16:01:11 -0600</lastBuildDate><atom:link href="https://papagiglio.github.io/internet-status-digest/feed.xml" rel="self" type="application/rss+xml"/>
+<language>en-us</language><lastBuildDate>Sat, 05 Dec 2026 12:00:00 -0600</lastBuildDate><atom:link href="https://papagiglio.github.io/internet-status-digest/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Internet &amp; Cloud Health Digest — Dec 5, 2026</title><link>https://papagiglio.github.io/internet-status-digest/2026-12-05.html</link><guid isPermaLink="true">https://papagiglio.github.io/internet-status-digest/2026-12-05.html</guid>
+<pubDate>Sat, 05 Dec 2026 12:00:00 -0600</pubDate><description>Allied Media; Source(s): Skylance Security; CISA KEV additions: Azure API Management (CVE-2026-139934) and Ping Identity PingIDM (CVE-2026-80325/80326); Source(s): CISA alert; TJMG (court system); Source(s): CyberSixt; B-EN-G; Source(s): Undercode News; Akamai Web Security Analytics latency…</description><content:encoded><![CDATA[<h1>Internet &amp; Cloud Health Digest — Dec 5, 2026, noon CST</h1>
+<p>Source: Scout run 2026-12-05-1035.md, plus live checks (Cleo, OCI, Cloudflare, GitHub, Claude, outage search, ransomware trackers, BlueVoyant, federal agencies)</p>
+<h2>1. Cyber incidents</h2>
+<p><strong>Allied Media</strong></p>
+<ul>
+<li>Industry: Media / Marketing</li>
+<li>Country / Location: Not stated</li>
+<li>Threat Actor / Ransomware Group: Play (claimed)</li>
+<li>Date Reported: Dec 3–5, 2026</li>
+<li>Status: Confirmed</li>
+<li>Brief Summary: Allied Media confirmed customer records were accessed; the Play group claims it stole the data.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Client and customer data of its marketing customers may be exposed.</li>
+<li>Source(s): <a href="https://skylancesecurity.com/briefings/global-2026-12-03-allied-media-ransomware">Skylance Security</a></li>
+</ul>
+<p><strong>CISA KEV additions: Azure API Management (CVE-2026-139934) and Ping Identity PingIDM (CVE-2026-80325/80326)</strong></p>
+<ul>
+<li>Industry: Technology Providers (cloud and identity software)</li>
+<li>Country / Location: Global</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 4, 2026</li>
+<li>Status: Confirmed (actively exploited)</li>
+<li>Brief Summary: CISA added these flaws to its Known Exploited Vulnerabilities catalog on Dec 4, which means they are being exploited in the wild. Federal agencies must patch by CISA's deadline.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Organizations using Azure API Management or PingIDM for identity and API gateways face exposure and should patch.</li>
+<li>Source(s): <a href="https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog">CISA alert</a></li>
+</ul>
+<p><strong>TJMG (court system)</strong></p>
+<ul>
+<li>Industry: Government / Judiciary</li>
+<li>Country / Location: Not stated</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 5, 2026</li>
+<li>Status: Investigating</li>
+<li>Brief Summary: A ransomware attack leaked sealed case files and staff data.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Sensitive legal and personal records are exposed.</li>
+<li>Source(s): <a href="https://cybersixt.com/originals/tjmg-ransomware-attack">CyberSixt</a></li>
+</ul>
+<p><strong>B-EN-G</strong></p>
+<ul>
+<li>Industry: Technology / IT services</li>
+<li>Country / Location: Japan</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 5, 2026</li>
+<li>Status: Confirmed</li>
+<li>Brief Summary: B-EN-G confirmed a ransomware attack that disrupted services for four Japanese customers.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Downstream customers of this service provider were directly disrupted.</li>
+<li>Source(s): <a href="https://undercodenews.com/b-en-g-confirms-ransomware-attack-disrupted-services-for-four-japanese-customers-video/">Undercode News</a></li>
+</ul>
+<h2>2. Notable Ransomware Victims</h2>
+<table>
+<thead>
+<tr>
+<th>Day</th>
+<th>Organization</th>
+<th>Industry</th>
+<th>Country / Location</th>
+<th>Group</th>
+<th>Status</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dec 5</td>
+<td>Graphic Packaging International</td>
+<td>Manufacturing (packaging)</td>
+<td>United States</td>
+<td>Unknown</td>
+<td>Claimed</td>
+<td>Listed on a leak site as a claimed victim; unverified (<a href="https://www.ransomlook.io/recent?window=1">RansomLook</a>).</td>
+</tr>
+<tr>
+<td>Dec 5</td>
+<td>Turkish Airlines Business Class Services</td>
+<td>Logistics &amp; Transportation</td>
+<td>Turkey</td>
+<td>Unknown</td>
+<td>Claimed</td>
+<td>Listed on a leak site as a claimed victim; unverified (<a href="https://tracker.exposuredrift.com/ransomware-attacks/2026-12/listings">Exposure Drift</a>).</td>
+</tr>
+<tr>
+<td>Dec 5</td>
+<td>The Specialty Hospital</td>
+<td>Healthcare</td>
+<td>Not stated</td>
+<td>Unknown</td>
+<td>Claimed</td>
+<td>Listed on a leak site as a claimed victim; unverified (<a href="https://www.ransomlook.io/recent?window=1">RansomLook</a>).</td>
+</tr>
+</tbody>
+</table>
+<h2>5. Internet, network, cloud and security-vendor issues</h2>
+<ul>
+<li>Akamai Web Security Analytics latency (Global): fix applied and being monitored; mostly resolved. <a href="https://outagedb.com/status/akamai/2026-12-04-latency-issues-in-web-security-analytics/">Outage DB</a></li>
+<li>IONOS Cloud (location not stated): degraded Kubernetes control plane and VPN Gateway services; ongoing. <a href="https://status.ionos.cloud/">IONOS status</a></li>
+<li>All clear: Cleo (no new incidents in the 7-day scan), OCI, Azure, Microsoft 365, GitHub, Claude, and OpenAI. Federal agencies checked and clear (the FAA Nov 13 ground stop is under review, with no new outage).</li>
+</ul>
+<h2>6. Status changes</h2>
+<ul>
+<li>Palo Alto Networks, Java flaw CVE-2026-114938 (Global): patched for on-prem Idira/Secure Access products; PAN-OS is unaffected. Earlier reported as disclosed, now patch released. <a href="https://security.paloaltonetworks.com/CVE-2026-114938">PAN advisory</a></li>
+</ul>]]></content:encoded></item>
 <item><title>Alert: Resolved: Cleo WebEDI outbound document transmission outage (Resolved)</title><link>https://papagiglio.github.io/internet-status-digest/alerts/2026-12-04-1601-resolved-cleo-webedi-outbound-document-transmissio.html</link><guid isPermaLink="true">https://papagiglio.github.io/internet-status-digest/alerts/2026-12-04-1601-resolved-cleo-webedi-outbound-document-transmissio.html</guid>
 <pubDate>Fri, 04 Dec 2026 16:01:11 -0600</pubDate><description>Cleo resolved its WebEDI (US) partial outage affecting outbound document transmission; documents that hit Failed Validation must be restaged by customers. Status: Resolved.</description><content:encoded><![CDATA[<p><strong>Resolved: Cleo WebEDI outbound document transmission outage</strong></p><p>Cleo resolved its WebEDI (US) partial outage affecting outbound document transmission; documents that hit Failed Validation must be restaged by customers.</p><ul><li>Status: Resolved</li><li>Source: <a href="https://status.cleo.com/">Cleo Status</a></li><li>Alert time: Dec 4, 2026 4:01 PM CST</li></ul>]]></content:encoded></item>
 <item><title>Alert: Cleo: partial outage affecting outbound document transmission (Ongoing)</title><link>https://papagiglio.github.io/internet-status-digest/alerts/2026-12-04-1509-cleo-partial-outage-affecting-outbound-document-tr.html</link><guid isPermaLink="true">https://papagiglio.github.io/internet-status-digest/alerts/2026-12-04-1509-cleo-partial-outage-affecting-outbound-document-tr.html</guid>
@@ -3753,6 +3854,4 @@ Source: Scout run <code>2026-11-03-0600.md</code>, with direct checks of the Ora
 </ul>]]></content:encoded></item>
 <item><title>Alert: cPGuard update channel hijacked to backdoor Linux servers (Ongoing)</title><link>https://papagiglio.github.io/internet-status-digest/alerts/2026-11-03-1003-cpguard-update-channel-hijacked-to-backdoor-linux-.html</link><guid isPermaLink="true">https://papagiglio.github.io/internet-status-digest/alerts/2026-11-03-1003-cpguard-update-channel-hijacked-to-backdoor-linux-.html</guid>
 <pubDate>Tue, 03 Nov 2026 10:03:26 -0600</pubDate><description>An attacker used stolen credentials to push a malicious script through cPGuard&#x27;s update system on Nov 2 (versions 5.88.12 to 5.88.19), backdooring customers&#x27; Linux servers and stealing password hashes and other sensitive files; fixed in 5.88.25, but affected servers need new passwords and keys. Status: Ongoing.</description><content:encoded><![CDATA[<p><strong>cPGuard update channel hijacked to backdoor Linux servers</strong></p><p>An attacker used stolen credentials to push a malicious script through cPGuard&#x27;s update system on Nov 2 (versions 5.88.12 to 5.88.19), backdooring customers&#x27; Linux servers and stealing password hashes and other sensitive files; fixed in 5.88.25, but affected servers need new passwords and keys.</p><ul><li>Status: Ongoing</li><li>Source: <a href="https://thehackernews.com/2026/11/cpguard-update-channel-hijacked-to.html">The Hacker News</a></li><li>Alert time: Nov 3, 2026 10:03 AM CST</li></ul>]]></content:encoded></item>
-<item><title>Alert: Synology NAS ransomware attacks exploit patched DSM flaw (Ongoing)</title><link>https://papagiglio.github.io/internet-status-digest/alerts/2026-11-03-0208-synology-nas-ransomware-attacks-exploit-patched-ds.html</link><guid isPermaLink="true">https://papagiglio.github.io/internet-status-digest/alerts/2026-11-03-0208-synology-nas-ransomware-attacks-exploit-patched-ds.html</guid>
-<pubDate>Tue, 03 Nov 2026 02:08:11 -0600</pubDate><description>Synology warns that attackers are exploiting an old, patched DiskStation Manager flaw (likely CVE-2024-10441, CVSS 9.8) on outdated NAS devices to encrypt data with C3RB3R ransomware, so owners should update DSM now. Status: Ongoing.</description><content:encoded><![CDATA[<p><strong>Synology NAS ransomware attacks exploit patched DSM flaw</strong></p><p>Synology warns that attackers are exploiting an old, patched DiskStation Manager flaw (likely CVE-2024-10441, CVSS 9.8) on outdated NAS devices to encrypt data with C3RB3R ransomware, so owners should update DSM now.</p><ul><li>Status: Ongoing</li><li>Source: <a href="https://thehackernews.com/2026/11/synology-nas-devices-targeted-in.html">The Hacker News</a></li><li>Alert time: Nov 3, 2026 2:08 AM CST</li></ul>]]></content:encoded></item>
 </channel></rss>

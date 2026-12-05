@@ -1,0 +1,114 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Internet &amp; Cloud Health Digest — Dec 5, 2026</title>
+<link rel="alternate" type="application/rss+xml" title="Internet &amp; Cloud Health Digest (RSS)" href="https://papagiglio.github.io/internet-status-digest/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="Internet &amp; Cloud Health Digest (Atom)" href="https://papagiglio.github.io/internet-status-digest/atom.xml">
+<link rel="canonical" href="https://papagiglio.github.io/internet-status-digest/2026-12-05.html"><style>body{font:16px/1.6 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:46rem;margin:0 auto;padding:1rem;color:#1d1d1f;background:#fff}
+header{border-bottom:2px solid #0b5cad;margin-bottom:1rem;padding-bottom:.5rem}header h1{margin:.2rem 0;font-size:1.5rem}header h1 a{color:inherit;text-decoration:none}
+nav a,.sub a{margin-right:1rem}a{color:#0b5cad}ul{padding-left:1.2rem}li{margin:.2rem 0}.note{color:#555;font-size:.9rem}
+article p strong:only-child{display:block;margin-top:1.2rem;font-size:1.05rem}code{background:#f2f2f2;padding:0 .2rem;border-radius:3px}
+footer{margin-top:2rem;border-top:1px solid #ddd;padding-top:.5rem;font-size:.85rem;color:#666}
+@media (prefers-color-scheme:dark){body{background:#111;color:#e6e6e6}a{color:#6cb4ff}code{background:#222}.note,footer{color:#aaa}}</style></head><body>
+<header><h1><a href="https://papagiglio.github.io/internet-status-digest/">Internet &amp; Cloud Health Digest</a></h1>
+<p class="note">Major internet, cloud, AI and EDI VAN outages and cyber incidents from the past 24 hours. Published daily around noon Central (America/Chicago), with major incident alerts added as they happen.</p>
+<nav><a href="https://papagiglio.github.io/internet-status-digest/">Latest</a><a href="https://papagiglio.github.io/internet-status-digest/archive.html">Archive</a><a href="https://papagiglio.github.io/internet-status-digest/feed.xml">Subscribe (RSS)</a><a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></nav></header>
+<article><p class="note">Digest for Dec 5, 2026</p><h1>Internet &amp; Cloud Health Digest — Dec 5, 2026, noon CST</h1>
+<p>Source: Scout run 2026-12-05-1035.md, plus live checks (Cleo, OCI, Cloudflare, GitHub, Claude, outage search, ransomware trackers, BlueVoyant, federal agencies)</p>
+<h2>1. Cyber incidents</h2>
+<p><strong>Allied Media</strong></p>
+<ul>
+<li>Industry: Media / Marketing</li>
+<li>Country / Location: Not stated</li>
+<li>Threat Actor / Ransomware Group: Play (claimed)</li>
+<li>Date Reported: Dec 3–5, 2026</li>
+<li>Status: Confirmed</li>
+<li>Brief Summary: Allied Media confirmed customer records were accessed; the Play group claims it stole the data.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Client and customer data of its marketing customers may be exposed.</li>
+<li>Source(s): <a href="https://skylancesecurity.com/briefings/global-2026-12-03-allied-media-ransomware">Skylance Security</a></li>
+</ul>
+<p><strong>CISA KEV additions: Azure API Management (CVE-2026-139934) and Ping Identity PingIDM (CVE-2026-80325/80326)</strong></p>
+<ul>
+<li>Industry: Technology Providers (cloud and identity software)</li>
+<li>Country / Location: Global</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 4, 2026</li>
+<li>Status: Confirmed (actively exploited)</li>
+<li>Brief Summary: CISA added these flaws to its Known Exploited Vulnerabilities catalog on Dec 4, which means they are being exploited in the wild. Federal agencies must patch by CISA's deadline.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Organizations using Azure API Management or PingIDM for identity and API gateways face exposure and should patch.</li>
+<li>Source(s): <a href="https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog">CISA alert</a></li>
+</ul>
+<p><strong>TJMG (court system)</strong></p>
+<ul>
+<li>Industry: Government / Judiciary</li>
+<li>Country / Location: Not stated</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 5, 2026</li>
+<li>Status: Investigating</li>
+<li>Brief Summary: A ransomware attack leaked sealed case files and staff data.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Sensitive legal and personal records are exposed.</li>
+<li>Source(s): <a href="https://cybersixt.com/originals/tjmg-ransomware-attack">CyberSixt</a></li>
+</ul>
+<p><strong>B-EN-G</strong></p>
+<ul>
+<li>Industry: Technology / IT services</li>
+<li>Country / Location: Japan</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 5, 2026</li>
+<li>Status: Confirmed</li>
+<li>Brief Summary: B-EN-G confirmed a ransomware attack that disrupted services for four Japanese customers.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Downstream customers of this service provider were directly disrupted.</li>
+<li>Source(s): <a href="https://undercodenews.com/b-en-g-confirms-ransomware-attack-disrupted-services-for-four-japanese-customers-video/">Undercode News</a></li>
+</ul>
+<h2>2. Notable Ransomware Victims</h2>
+<table>
+<thead>
+<tr>
+<th>Day</th>
+<th>Organization</th>
+<th>Industry</th>
+<th>Country / Location</th>
+<th>Group</th>
+<th>Status</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dec 5</td>
+<td>Graphic Packaging International</td>
+<td>Manufacturing (packaging)</td>
+<td>United States</td>
+<td>Unknown</td>
+<td>Claimed</td>
+<td>Listed on a leak site as a claimed victim; unverified (<a href="https://www.ransomlook.io/recent?window=1">RansomLook</a>).</td>
+</tr>
+<tr>
+<td>Dec 5</td>
+<td>Turkish Airlines Business Class Services</td>
+<td>Logistics &amp; Transportation</td>
+<td>Turkey</td>
+<td>Unknown</td>
+<td>Claimed</td>
+<td>Listed on a leak site as a claimed victim; unverified (<a href="https://tracker.exposuredrift.com/ransomware-attacks/2026-12/listings">Exposure Drift</a>).</td>
+</tr>
+<tr>
+<td>Dec 5</td>
+<td>The Specialty Hospital</td>
+<td>Healthcare</td>
+<td>Not stated</td>
+<td>Unknown</td>
+<td>Claimed</td>
+<td>Listed on a leak site as a claimed victim; unverified (<a href="https://www.ransomlook.io/recent?window=1">RansomLook</a>).</td>
+</tr>
+</tbody>
+</table>
+<h2>5. Internet, network, cloud and security-vendor issues</h2>
+<ul>
+<li>Akamai Web Security Analytics latency (Global): fix applied and being monitored; mostly resolved. <a href="https://outagedb.com/status/akamai/2026-12-04-latency-issues-in-web-security-analytics/">Outage DB</a></li>
+<li>IONOS Cloud (location not stated): degraded Kubernetes control plane and VPN Gateway services; ongoing. <a href="https://status.ionos.cloud/">IONOS status</a></li>
+<li>All clear: Cleo (no new incidents in the 7-day scan), OCI, Azure, Microsoft 365, GitHub, Claude, and OpenAI. Federal agencies checked and clear (the FAA Nov 13 ground stop is under review, with no new outage).</li>
+</ul>
+<h2>6. Status changes</h2>
+<ul>
+<li>Palo Alto Networks, Java flaw CVE-2026-114938 (Global): patched for on-prem Idira/Secure Access products; PAN-OS is unaffected. Earlier reported as disclosed, now patch released. <a href="https://security.paloaltonetworks.com/CVE-2026-114938">PAN advisory</a></li>
+</ul></article>
+<footer>Each item links to its original source. <a href="https://papagiglio.github.io/internet-status-digest/archive.html">All past digests</a> · <a href="https://papagiglio.github.io/internet-status-digest/feed.xml">RSS</a> · <a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></footer></body></html>
