@@ -1,7 +1,148 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>Internet &amp; Cloud Health Digest</title><link>https://papagiglio.github.io/internet-status-digest/</link><description>Daily digest of major internet, cloud, AI and EDI VAN outages and cyber incidents. Published around noon Central, plus major incident alerts as they happen.</description>
-<language>en-us</language><lastBuildDate>Sat, 05 Dec 2026 12:00:00 -0600</lastBuildDate><atom:link href="https://papagiglio.github.io/internet-status-digest/feed.xml" rel="self" type="application/rss+xml"/>
+<language>en-us</language><lastBuildDate>Sun, 06 Dec 2026 12:00:00 -0600</lastBuildDate><atom:link href="https://papagiglio.github.io/internet-status-digest/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Internet &amp; Cloud Health Digest — Dec 6, 2026</title><link>https://papagiglio.github.io/internet-status-digest/2026-12-06.html</link><guid isPermaLink="true">https://papagiglio.github.io/internet-status-digest/2026-12-06.html</guid>
+<pubDate>Sun, 06 Dec 2026 12:00:00 -0600</pubDate><description>Microsoft Teams (incident TM1578723): some users intermittently can&#x27;t join meetings via specific connection methods; fix about 80% rolled out by Dec 5, full rollout expected before Dec 9 — Global — ongoing — M365 Archive; Minor routing issues in Botswana and Ethiopia — ongoing — isitupordown</description><content:encoded><![CDATA[<h1>Internet &amp; Cloud Health Digest — Sun Dec 6, 2026 (noon CST)</h1>
+<p>Source: Scout run 2026-12-06-1035.md, plus direct checks (Cleo, OCI, Azure, M365, ransomware.live, BlueVoyant, FAA/federal news, AI status, outage search)</p>
+<h2>1. Cyber incidents</h2>
+<p><strong>Monash IVF Group</strong> — Healthcare (fertility)</p>
+<ul>
+<li>Country / Location: Australia</li>
+<li>Threat Actor: Unknown</li>
+<li>Date Reported: Dec 6</li>
+<li>Status: Confirmed</li>
+<li>Summary: Monash IVF says hackers breached its network (found Dec 1–2) via a website vulnerability and social engineering, and stole patient health and fertility treatment data.</li>
+<li>Supply chain / third-party risk: Patient and clinic data across Australian and international operations; possible downstream phishing of patients.</li>
+<li>Source: <a href="https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/">BleepingComputer</a></li>
+</ul>
+<p><strong>Sonnen-Gesundheitszentrum (Munich medical center)</strong> — Healthcare</p>
+<ul>
+<li>Country / Location: Germany, Munich, Bavaria</li>
+<li>Threat Actor: Not named (ransomware)</li>
+<li>Date Reported: Dec 5</li>
+<li>Status: Confirmed (Bavarian prosecutors)</li>
+<li>Summary: Prosecutors confirmed a ransomware attack that may affect up to about 225,000 patient records.</li>
+<li>Supply chain / third-party risk: Large patient dataset; referring providers and insurers may be exposed.</li>
+<li>Source: <a href="https://blockvision.news/2026/12/05/munich-medical-center-confirms-breach-report-puts-potential-toll-at-225000-patients/">BlockVision</a></li>
+</ul>
+<p><strong>Manulife (Hong Kong)</strong> — Financial services / insurance</p>
+<ul>
+<li>Country / Location: Hong Kong</li>
+<li>Threat Actor: Unknown</li>
+<li>Date Reported: Dec 6</li>
+<li>Status: Investigating</li>
+<li>Summary: Unauthorized access may expose data of about 68,667 clients and 6,578 agents, per Hong Kong's privacy commissioner.</li>
+<li>Supply chain / third-party risk: Agent and client data could fuel targeted phishing.</li>
+<li>Source: <a href="https://www.thestandard.com.hk/news/article/350606/PCPD-says-Manulife-info-security-incident-may-expose-74000-clients-and-agents-data">The Standard (HK)</a></li>
+</ul>
+<p><strong>Interac</strong> — Financial services / payments</p>
+<ul>
+<li>Country / Location: Canada</li>
+<li>Threat Actor: Unknown</li>
+<li>Date Reported: Dec 6</li>
+<li>Status: Confirmed</li>
+<li>Summary: Interac says an AI-assisted cyberattack exposed personal or sensitive information of fewer than 8,000 people.</li>
+<li>Supply chain / third-party risk: Payments network; limited number of people affected.</li>
+<li>Source: <a href="https://newsglobalcanada.com/2026/12/06/ai-assisted-cyberattack-exposed-personal-or-sensitive-information-interac-says/">Global News Canada</a></li>
+</ul>
+<p><strong>Mooney S.p.A.</strong> — Financial services / payments</p>
+<ul>
+<li>Country / Location: Italy, Milan</li>
+<li>Threat Actor: h4x0r LAaB (claimed ~66 GB; unverified)</li>
+<li>Date Reported: Dec 5</li>
+<li>Status: Confirmed (company confirmed attack, says no ransom paid)</li>
+<li>Summary: Mooney confirmed a cyberattack and extortion attempts; the group published samples with tax codes, IBANs and AML documents of 100,000+ people and merchants.</li>
+<li>Supply chain / third-party risk: Neighborhood payment merchants' data exposed.</li>
+<li>Source: <a href="https://pasqualepillitteri.it/en/news/39743/mooney-confirms-cyberattack-no-ransom-paid">Pasquale Pillitteri</a></li>
+</ul>
+<h2>2. Notable Ransomware Victims</h2>
+<table>
+<thead>
+<tr>
+<th>Day</th>
+<th>Organization</th>
+<th>Industry</th>
+<th>Country / Location</th>
+<th>Group</th>
+<th>Status</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dec 6</td>
+<td>Estes Express Lines</td>
+<td>Transportation / Logistics</td>
+<td>United States</td>
+<td>emperador</td>
+<td>Claimed</td>
+<td>Major US LTL freight carrier listed on a leak site. <a href="https://www.ransomware.live">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 6</td>
+<td>Mount Sinai Health System</td>
+<td>Healthcare</td>
+<td>United States</td>
+<td>Redwire</td>
+<td>Claimed</td>
+<td>Large New York health system listed on a leak site. <a href="https://www.ransomware.live">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 6</td>
+<td>Spine Institute of Central Florida</td>
+<td>Healthcare</td>
+<td>United States (Florida)</td>
+<td>Qilin</td>
+<td>Claimed</td>
+<td>Medical practice listed by Qilin. <a href="https://www.ransomware.live">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 5</td>
+<td>Leware Construction Company of Florida</td>
+<td>Manufacturing</td>
+<td>United States (Florida)</td>
+<td>Akira</td>
+<td>Claimed</td>
+<td>Construction/manufacturing firm listed by Akira. <a href="https://www.ransomware.live">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 5</td>
+<td>NCM Engineering</td>
+<td>Manufacturing</td>
+<td>United Kingdom</td>
+<td>Qilin</td>
+<td>Claimed</td>
+<td>Engineering firm listed by Qilin. <a href="https://www.ransomware.live">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 5</td>
+<td>Mudajaya Group Berhad</td>
+<td>Manufacturing / Construction</td>
+<td>Malaysia</td>
+<td>Lamashtu</td>
+<td>Claimed</td>
+<td>Listed on the Lamashtu leak site. <a href="https://www.ransomware.live">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 5</td>
+<td>Enteracloud</td>
+<td>Technology</td>
+<td>United States</td>
+<td>Qilin</td>
+<td>Claimed</td>
+<td>Cloud tech provider listed by Qilin. <a href="https://www.ransomware.live">ransomware.live</a></td>
+</tr>
+</tbody>
+</table>
+<h2>5. Internet, network, cloud and SaaS issues</h2>
+<ul>
+<li>Microsoft Teams (incident TM1578723): some users intermittently can't join meetings via specific connection methods; fix about 80% rolled out by Dec 5, full rollout expected before Dec 9 — Global — ongoing — <a href="https://m365archive.com/health/TM1578723/">M365 Archive</a></li>
+<li>Qdrant Cloud: security maintenance on Azure regions (Japan East, UK South, Germany West Central, East US), vendor rated critical — ongoing — <a href="https://rewindex.com/outages/2026-12-06">Rewindex</a></li>
+<li>Cloudflare: scheduled maintenance in several data centers Dec 7–16 (incl. ORD, DFW, EWR), no incident — United States — upcoming — <a href="https://www.cloudflarestatus.com/">Cloudflare Status</a></li>
+<li>Minor routing issues in Botswana and Ethiopia — ongoing — <a href="https://isitupordown.com/internet-outage-today/">isitupordown</a></li>
+<li>All clear: Cleo (no new incidents in 7-day scan), OCI (Normal Performance), Azure (no active events), Outlook, ChatGPT/Claude/Gemini, FAA and federal agencies (no new non-cyber outage found); BlueVoyant has no new December posts.</li>
+</ul>]]></content:encoded></item>
 <item><title>Internet &amp; Cloud Health Digest — Dec 5, 2026</title><link>https://papagiglio.github.io/internet-status-digest/2026-12-05.html</link><guid isPermaLink="true">https://papagiglio.github.io/internet-status-digest/2026-12-05.html</guid>
 <pubDate>Sat, 05 Dec 2026 12:00:00 -0600</pubDate><description>Allied Media; Source(s): Skylance Security; CISA KEV additions: Azure API Management (CVE-2026-139934) and Ping Identity PingIDM (CVE-2026-80325/80326); Source(s): CISA alert; TJMG (court system); Source(s): CyberSixt; B-EN-G; Source(s): Undercode News; Akamai Web Security Analytics latency…</description><content:encoded><![CDATA[<h1>Internet &amp; Cloud Health Digest — Dec 5, 2026, noon CST</h1>
 <p>Source: Scout run 2026-12-05-1035.md, plus live checks (Cleo, OCI, Cloudflare, GitHub, Claude, outage search, ransomware trackers, BlueVoyant, federal agencies)</p>
@@ -3852,6 +3993,4 @@ Source: Scout run <code>2026-11-03-0600.md</code>, with direct checks of the Ora
 <li>The critical Linux TCP remote code execution flaw CVE-2026-98432 (the one Akamai and Linode are still investigating on their platforms) went from no Red Hat fix to fixed kernels for RHEL 8, 9 and 10, rated 9.8. Ubuntu's fixes are still only in testing, and no attacks have been reported. <a href="https://thehackernews.com/2026/11/red-hat-patches-98-rated-linux-tcp-rce.html">The Hacker News</a></li>
 <li>Linode's Paris 2 (FR-PAR-2) connectivity issue went from ongoing to resolved at 2:53 PM CST Nov 2. <a href="https://stspg.io/9whblgmkt6x6">Linode Status</a></li>
 </ul>]]></content:encoded></item>
-<item><title>Alert: cPGuard update channel hijacked to backdoor Linux servers (Ongoing)</title><link>https://papagiglio.github.io/internet-status-digest/alerts/2026-11-03-1003-cpguard-update-channel-hijacked-to-backdoor-linux-.html</link><guid isPermaLink="true">https://papagiglio.github.io/internet-status-digest/alerts/2026-11-03-1003-cpguard-update-channel-hijacked-to-backdoor-linux-.html</guid>
-<pubDate>Tue, 03 Nov 2026 10:03:26 -0600</pubDate><description>An attacker used stolen credentials to push a malicious script through cPGuard&#x27;s update system on Nov 2 (versions 5.88.12 to 5.88.19), backdooring customers&#x27; Linux servers and stealing password hashes and other sensitive files; fixed in 5.88.25, but affected servers need new passwords and keys. Status: Ongoing.</description><content:encoded><![CDATA[<p><strong>cPGuard update channel hijacked to backdoor Linux servers</strong></p><p>An attacker used stolen credentials to push a malicious script through cPGuard&#x27;s update system on Nov 2 (versions 5.88.12 to 5.88.19), backdooring customers&#x27; Linux servers and stealing password hashes and other sensitive files; fixed in 5.88.25, but affected servers need new passwords and keys.</p><ul><li>Status: Ongoing</li><li>Source: <a href="https://thehackernews.com/2026/11/cpguard-update-channel-hijacked-to.html">The Hacker News</a></li><li>Alert time: Nov 3, 2026 10:03 AM CST</li></ul>]]></content:encoded></item>
 </channel></rss>

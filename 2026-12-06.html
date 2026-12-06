@@ -1,0 +1,154 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Internet &amp; Cloud Health Digest — Dec 6, 2026</title>
+<link rel="alternate" type="application/rss+xml" title="Internet &amp; Cloud Health Digest (RSS)" href="https://papagiglio.github.io/internet-status-digest/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="Internet &amp; Cloud Health Digest (Atom)" href="https://papagiglio.github.io/internet-status-digest/atom.xml">
+<link rel="canonical" href="https://papagiglio.github.io/internet-status-digest/2026-12-06.html"><style>body{font:16px/1.6 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:46rem;margin:0 auto;padding:1rem;color:#1d1d1f;background:#fff}
+header{border-bottom:2px solid #0b5cad;margin-bottom:1rem;padding-bottom:.5rem}header h1{margin:.2rem 0;font-size:1.5rem}header h1 a{color:inherit;text-decoration:none}
+nav a,.sub a{margin-right:1rem}a{color:#0b5cad}ul{padding-left:1.2rem}li{margin:.2rem 0}.note{color:#555;font-size:.9rem}
+article p strong:only-child{display:block;margin-top:1.2rem;font-size:1.05rem}code{background:#f2f2f2;padding:0 .2rem;border-radius:3px}
+footer{margin-top:2rem;border-top:1px solid #ddd;padding-top:.5rem;font-size:.85rem;color:#666}
+@media (prefers-color-scheme:dark){body{background:#111;color:#e6e6e6}a{color:#6cb4ff}code{background:#222}.note,footer{color:#aaa}}</style></head><body>
+<header><h1><a href="https://papagiglio.github.io/internet-status-digest/">Internet &amp; Cloud Health Digest</a></h1>
+<p class="note">Major internet, cloud, AI and EDI VAN outages and cyber incidents from the past 24 hours. Published daily around noon Central (America/Chicago), with major incident alerts added as they happen.</p>
+<nav><a href="https://papagiglio.github.io/internet-status-digest/">Latest</a><a href="https://papagiglio.github.io/internet-status-digest/archive.html">Archive</a><a href="https://papagiglio.github.io/internet-status-digest/feed.xml">Subscribe (RSS)</a><a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></nav></header>
+<article><p class="note">Digest for Dec 6, 2026</p><h1>Internet &amp; Cloud Health Digest — Sun Dec 6, 2026 (noon CST)</h1>
+<p>Source: Scout run 2026-12-06-1035.md, plus direct checks (Cleo, OCI, Azure, M365, ransomware.live, BlueVoyant, FAA/federal news, AI status, outage search)</p>
+<h2>1. Cyber incidents</h2>
+<p><strong>Monash IVF Group</strong> — Healthcare (fertility)</p>
+<ul>
+<li>Country / Location: Australia</li>
+<li>Threat Actor: Unknown</li>
+<li>Date Reported: Dec 6</li>
+<li>Status: Confirmed</li>
+<li>Summary: Monash IVF says hackers breached its network (found Dec 1–2) via a website vulnerability and social engineering, and stole patient health and fertility treatment data.</li>
+<li>Supply chain / third-party risk: Patient and clinic data across Australian and international operations; possible downstream phishing of patients.</li>
+<li>Source: <a href="https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/">BleepingComputer</a></li>
+</ul>
+<p><strong>Sonnen-Gesundheitszentrum (Munich medical center)</strong> — Healthcare</p>
+<ul>
+<li>Country / Location: Germany, Munich, Bavaria</li>
+<li>Threat Actor: Not named (ransomware)</li>
+<li>Date Reported: Dec 5</li>
+<li>Status: Confirmed (Bavarian prosecutors)</li>
+<li>Summary: Prosecutors confirmed a ransomware attack that may affect up to about 225,000 patient records.</li>
+<li>Supply chain / third-party risk: Large patient dataset; referring providers and insurers may be exposed.</li>
+<li>Source: <a href="https://blockvision.news/2026/12/05/munich-medical-center-confirms-breach-report-puts-potential-toll-at-225000-patients/">BlockVision</a></li>
+</ul>
+<p><strong>Manulife (Hong Kong)</strong> — Financial services / insurance</p>
+<ul>
+<li>Country / Location: Hong Kong</li>
+<li>Threat Actor: Unknown</li>
+<li>Date Reported: Dec 6</li>
+<li>Status: Investigating</li>
+<li>Summary: Unauthorized access may expose data of about 68,667 clients and 6,578 agents, per Hong Kong's privacy commissioner.</li>
+<li>Supply chain / third-party risk: Agent and client data could fuel targeted phishing.</li>
+<li>Source: <a href="https://www.thestandard.com.hk/news/article/350606/PCPD-says-Manulife-info-security-incident-may-expose-74000-clients-and-agents-data">The Standard (HK)</a></li>
+</ul>
+<p><strong>Interac</strong> — Financial services / payments</p>
+<ul>
+<li>Country / Location: Canada</li>
+<li>Threat Actor: Unknown</li>
+<li>Date Reported: Dec 6</li>
+<li>Status: Confirmed</li>
+<li>Summary: Interac says an AI-assisted cyberattack exposed personal or sensitive information of fewer than 8,000 people.</li>
+<li>Supply chain / third-party risk: Payments network; limited number of people affected.</li>
+<li>Source: <a href="https://newsglobalcanada.com/2026/12/06/ai-assisted-cyberattack-exposed-personal-or-sensitive-information-interac-says/">Global News Canada</a></li>
+</ul>
+<p><strong>Mooney S.p.A.</strong> — Financial services / payments</p>
+<ul>
+<li>Country / Location: Italy, Milan</li>
+<li>Threat Actor: h4x0r LAaB (claimed ~66 GB; unverified)</li>
+<li>Date Reported: Dec 5</li>
+<li>Status: Confirmed (company confirmed attack, says no ransom paid)</li>
+<li>Summary: Mooney confirmed a cyberattack and extortion attempts; the group published samples with tax codes, IBANs and AML documents of 100,000+ people and merchants.</li>
+<li>Supply chain / third-party risk: Neighborhood payment merchants' data exposed.</li>
+<li>Source: <a href="https://pasqualepillitteri.it/en/news/39743/mooney-confirms-cyberattack-no-ransom-paid">Pasquale Pillitteri</a></li>
+</ul>
+<h2>2. Notable Ransomware Victims</h2>
+<table>
+<thead>
+<tr>
+<th>Day</th>
+<th>Organization</th>
+<th>Industry</th>
+<th>Country / Location</th>
+<th>Group</th>
+<th>Status</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dec 6</td>
+<td>Estes Express Lines</td>
+<td>Transportation / Logistics</td>
+<td>United States</td>
+<td>emperador</td>
+<td>Claimed</td>
+<td>Major US LTL freight carrier listed on a leak site. <a href="https://www.ransomware.live">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 6</td>
+<td>Mount Sinai Health System</td>
+<td>Healthcare</td>
+<td>United States</td>
+<td>Redwire</td>
+<td>Claimed</td>
+<td>Large New York health system listed on a leak site. <a href="https://www.ransomware.live">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 6</td>
+<td>Spine Institute of Central Florida</td>
+<td>Healthcare</td>
+<td>United States (Florida)</td>
+<td>Qilin</td>
+<td>Claimed</td>
+<td>Medical practice listed by Qilin. <a href="https://www.ransomware.live">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 5</td>
+<td>Leware Construction Company of Florida</td>
+<td>Manufacturing</td>
+<td>United States (Florida)</td>
+<td>Akira</td>
+<td>Claimed</td>
+<td>Construction/manufacturing firm listed by Akira. <a href="https://www.ransomware.live">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 5</td>
+<td>NCM Engineering</td>
+<td>Manufacturing</td>
+<td>United Kingdom</td>
+<td>Qilin</td>
+<td>Claimed</td>
+<td>Engineering firm listed by Qilin. <a href="https://www.ransomware.live">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 5</td>
+<td>Mudajaya Group Berhad</td>
+<td>Manufacturing / Construction</td>
+<td>Malaysia</td>
+<td>Lamashtu</td>
+<td>Claimed</td>
+<td>Listed on the Lamashtu leak site. <a href="https://www.ransomware.live">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 5</td>
+<td>Enteracloud</td>
+<td>Technology</td>
+<td>United States</td>
+<td>Qilin</td>
+<td>Claimed</td>
+<td>Cloud tech provider listed by Qilin. <a href="https://www.ransomware.live">ransomware.live</a></td>
+</tr>
+</tbody>
+</table>
+<h2>5. Internet, network, cloud and SaaS issues</h2>
+<ul>
+<li>Microsoft Teams (incident TM1578723): some users intermittently can't join meetings via specific connection methods; fix about 80% rolled out by Dec 5, full rollout expected before Dec 9 — Global — ongoing — <a href="https://m365archive.com/health/TM1578723/">M365 Archive</a></li>
+<li>Qdrant Cloud: security maintenance on Azure regions (Japan East, UK South, Germany West Central, East US), vendor rated critical — ongoing — <a href="https://rewindex.com/outages/2026-12-06">Rewindex</a></li>
+<li>Cloudflare: scheduled maintenance in several data centers Dec 7–16 (incl. ORD, DFW, EWR), no incident — United States — upcoming — <a href="https://www.cloudflarestatus.com/">Cloudflare Status</a></li>
+<li>Minor routing issues in Botswana and Ethiopia — ongoing — <a href="https://isitupordown.com/internet-outage-today/">isitupordown</a></li>
+<li>All clear: Cleo (no new incidents in 7-day scan), OCI (Normal Performance), Azure (no active events), Outlook, ChatGPT/Claude/Gemini, FAA and federal agencies (no new non-cyber outage found); BlueVoyant has no new December posts.</li>
+</ul></article>
+<footer>Each item links to its original source. <a href="https://papagiglio.github.io/internet-status-digest/archive.html">All past digests</a> · <a href="https://papagiglio.github.io/internet-status-digest/feed.xml">RSS</a> · <a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></footer></body></html>
