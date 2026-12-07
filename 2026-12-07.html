@@ -1,0 +1,133 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Internet &amp; Cloud Health Digest — Dec 7, 2026</title>
+<link rel="alternate" type="application/rss+xml" title="Internet &amp; Cloud Health Digest (RSS)" href="https://papagiglio.github.io/internet-status-digest/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="Internet &amp; Cloud Health Digest (Atom)" href="https://papagiglio.github.io/internet-status-digest/atom.xml">
+<link rel="canonical" href="https://papagiglio.github.io/internet-status-digest/2026-12-07.html"><style>body{font:16px/1.6 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:46rem;margin:0 auto;padding:1rem;color:#1d1d1f;background:#fff}
+header{border-bottom:2px solid #0b5cad;margin-bottom:1rem;padding-bottom:.5rem}header h1{margin:.2rem 0;font-size:1.5rem}header h1 a{color:inherit;text-decoration:none}
+nav a,.sub a{margin-right:1rem}a{color:#0b5cad}ul{padding-left:1.2rem}li{margin:.2rem 0}.note{color:#555;font-size:.9rem}
+article p strong:only-child{display:block;margin-top:1.2rem;font-size:1.05rem}code{background:#f2f2f2;padding:0 .2rem;border-radius:3px}
+footer{margin-top:2rem;border-top:1px solid #ddd;padding-top:.5rem;font-size:.85rem;color:#666}
+@media (prefers-color-scheme:dark){body{background:#111;color:#e6e6e6}a{color:#6cb4ff}code{background:#222}.note,footer{color:#aaa}}</style></head><body>
+<header><h1><a href="https://papagiglio.github.io/internet-status-digest/">Internet &amp; Cloud Health Digest</a></h1>
+<p class="note">Major internet, cloud, AI and EDI VAN outages and cyber incidents from the past 24 hours. Published daily around noon Central (America/Chicago), with major incident alerts added as they happen.</p>
+<nav><a href="https://papagiglio.github.io/internet-status-digest/">Latest</a><a href="https://papagiglio.github.io/internet-status-digest/archive.html">Archive</a><a href="https://papagiglio.github.io/internet-status-digest/feed.xml">Subscribe (RSS)</a><a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></nav></header>
+<article><p class="note">Digest for Dec 7, 2026</p><h1>Internet &amp; Cloud Health Digest — Mon Dec 7, 2026 (noon CST)</h1>
+<p>Source: Scout run 2026-12-07-1032.md, plus direct checks (Cleo, OCI, Azure, ransomware trackers, BlueVoyant, federal agencies, outage search)</p>
+<h2>1. Cyber incidents</h2>
+<p><strong>Microsoft Exchange Server (on-prem, Subscription Edition)</strong> — Technology provider</p>
+<ul>
+<li>Country / Location: Global (Microsoft HQ: United States, Redmond, Washington)</li>
+<li>Threat Actor: Unknown</li>
+<li>Date Reported: Dec 6–7</li>
+<li>Status: Confirmed (actively exploited, no patch yet)</li>
+<li>Summary: Microsoft confirmed zero-day CVE-2026-145693, a crafted-email flaw in Outlook Web Access that lets attackers read and send mail as victims. Mitigation is available via EEMS/EOMT; on-prem servers only.</li>
+<li>Supply chain / third-party risk: Any organization running on-prem Exchange SE is exposed; compromised mailboxes can enable phishing of partners and customers.</li>
+<li>Source: <a href="https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588">Microsoft</a></li>
+</ul>
+<p><strong>HashiCorp (Terraform, Vault, Packer)</strong> — Technology provider</p>
+<ul>
+<li>Country / Location: United States (HQ not confirmed in source; Not stated)</li>
+<li>Threat Actor: Unknown</li>
+<li>Date Reported: Dec 7 (breach began Dec 5)</li>
+<li>Status: Investigating</li>
+<li>Summary: A GitHub/CI breach allegedly stole release-signing keys and Terraform Registry tokens. No tampered releases have been found yet; users are advised to pin versions and avoid auto-upgrades.</li>
+<li>Supply chain / third-party risk: High — signing keys could allow trojanized infrastructure-as-code tooling downstream.</li>
+<li>Source: <a href="https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969">The Register</a></li>
+</ul>
+<p><strong>NHN Cloud / NHN Techorus</strong> — Technology provider (cloud, gaming hosting)</p>
+<ul>
+<li>Country / Location: South Korea, Gwangju (national AI data center)</li>
+<li>Threat Actor: Unknown</li>
+<li>Date Reported: Dec 6–7</li>
+<li>Status: Investigating (ongoing)</li>
+<li>Summary: A cyberattack reportedly compromised the hypervisor at NHN Cloud's Gwangju AI data center, and an NHN Techorus incident put Cygames titles into emergency maintenance around 10:20 PM CST Dec 6.</li>
+<li>Supply chain / third-party risk: Cloud customers hosted at the facility and game publishers relying on Techorus.</li>
+<li>Source: <a href="https://x.com/i/trending/2129782177521139824">X trending summary</a> (social source; treat as unconfirmed detail)</li>
+</ul>
+<p><strong>Collab.Land Discord bot</strong> — Technology / crypto community tooling</p>
+<ul>
+<li>Country / Location: Not stated</li>
+<li>Threat Actor: Unknown</li>
+<li>Date Reported: Dec 7</li>
+<li>Status: Investigating</li>
+<li>Summary: The bot, used in 58,000+ Discord servers, was reportedly compromised to push wallet-drainer phishing links.</li>
+<li>Supply chain / third-party risk: Server admins and members across many crypto communities.</li>
+<li>Source: <a href="https://x.com/i/trending/2129814923056206266">X trending summary</a></li>
+</ul>
+<h2>2. Notable Ransomware Victims (leak-site claims, not independently confirmed)</h2>
+<table>
+<thead>
+<tr>
+<th>Day</th>
+<th>Organization</th>
+<th>Industry</th>
+<th>Country / Location</th>
+<th>Group</th>
+<th>Status</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dec 7</td>
+<td>Komatsu</td>
+<td>Manufacturing (heavy equipment)</td>
+<td>Japan (HQ)</td>
+<td>Thecabal</td>
+<td>Claimed</td>
+<td>The group claims an attack on the construction-equipment maker. <a href="https://qpulse.quasarcybertech.com/news/10065/thecabal-ransomware-group-claims-attack-on-komatsu">QPulse</a></td>
+</tr>
+<tr>
+<td>Dec 7</td>
+<td>ShipMonk</td>
+<td>Logistics (e-commerce fulfillment)</td>
+<td>Not stated</td>
+<td>Emperador</td>
+<td>Claimed</td>
+<td>The group listed the fulfillment provider, which has a large B2B/merchant footprint. <a href="https://www.ransomlook.io/recent?window=1">RansomLook</a></td>
+</tr>
+<tr>
+<td>Dec 7</td>
+<td>Lauderdale County</td>
+<td>Government</td>
+<td>United States (state not stated)</td>
+<td>SoulGroup</td>
+<td>Claimed</td>
+<td>The group listed a county government as a victim. <a href="https://www.ransomlook.io/recent?window=1">RansomLook</a></td>
+</tr>
+<tr>
+<td>Dec 7</td>
+<td>Corex Finland Oy</td>
+<td>Manufacturing/industrial</td>
+<td>Finland</td>
+<td>Qilin</td>
+<td>Claimed</td>
+<td>Qilin claims an attack on the Finnish company. <a href="https://qpulse.quasarcybertech.com/news/10060/qilin-ransomware-group-claims-attack-on-corex-finland-oy">QPulse</a></td>
+</tr>
+<tr>
+<td>Dec 7</td>
+<td>Zimmer + Rohde</td>
+<td>Not stated</td>
+<td>Not stated</td>
+<td>Ransomhouse</td>
+<td>Claimed</td>
+<td>Ransomhouse marked the victim as disclosed (data posted). <a href="https://www.ransomlook.io/recent?window=1">RansomLook</a></td>
+</tr>
+</tbody>
+</table>
+<h2>4. AI service outages</h2>
+<ul>
+<li>Anthropic Claude (claude.ai, API, Claude Code) had errors across multiple models for about 51 minutes starting ~1:30 AM CST; Global; resolved. <a href="https://x.com/i/trending/2129849023183921296">Source</a></li>
+</ul>
+<h2>5. Internet and network outages, security/network firms, cloud and SaaS</h2>
+<ul>
+<li>Rostelecom fixed-line internet outage in Russia (widespread, from ~8:50 AM CST Dec 7); resolved by ~10 AM CST. <a href="https://ria.ru/20261207/rostelekom-2136796879.html">RIA</a></li>
+<li>Cloudflare: degraded performance on some Network Interconnects in Paris, France (CDG), started 10:12 AM CST; minor; ongoing. <a href="https://www.cloudflarestatus.com/incidents/sx0zydi694sa">Cloudflare Status</a></li>
+<li>X media uploads (photos/videos/GIFs) failed ~7:48–9:00 AM CST; Global; resolved. <a href="https://x.com/i/trending/2129943397930618925">Source</a></li>
+<li>All clear: Cleo (no new incidents in 7-day history scan), OCI (Normal Performance), Azure (no active events), Google Cloud (nothing since Nov 5), Microsoft 365 (nothing new found), federal agencies (no FAA/SSA/IRS outage or agency breach found). AWS shows only the long-running UAE/Bahrain disruption already known.</li>
+</ul>
+<h2>6. Status changes</h2>
+<ul>
+<li>TeamViewer CVE-2026-125690 (CVSS 10 RCE, Global): patched across Remote/Tensor/ONE clients, no exploitation reported. <a href="https://x.com/i/trending/2129924309573361828">Source</a></li>
+</ul></article>
+<footer>Each item links to its original source. <a href="https://papagiglio.github.io/internet-status-digest/archive.html">All past digests</a> · <a href="https://papagiglio.github.io/internet-status-digest/feed.xml">RSS</a> · <a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></footer></body></html>
