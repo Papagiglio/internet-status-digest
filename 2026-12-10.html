@@ -1,0 +1,161 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Internet &amp; Cloud Health Digest — Dec 10, 2026</title>
+<link rel="alternate" type="application/rss+xml" title="Internet &amp; Cloud Health Digest (RSS)" href="https://papagiglio.github.io/internet-status-digest/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="Internet &amp; Cloud Health Digest (Atom)" href="https://papagiglio.github.io/internet-status-digest/atom.xml">
+<link rel="canonical" href="https://papagiglio.github.io/internet-status-digest/2026-12-10.html"><style>body{font:16px/1.6 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:46rem;margin:0 auto;padding:1rem;color:#1d1d1f;background:#fff}
+header{border-bottom:2px solid #0b5cad;margin-bottom:1rem;padding-bottom:.5rem}header h1{margin:.2rem 0;font-size:1.5rem}header h1 a{color:inherit;text-decoration:none}
+nav a,.sub a{margin-right:1rem}a{color:#0b5cad}ul{padding-left:1.2rem}li{margin:.2rem 0}.note{color:#555;font-size:.9rem}
+article p strong:only-child{display:block;margin-top:1.2rem;font-size:1.05rem}code{background:#f2f2f2;padding:0 .2rem;border-radius:3px}
+footer{margin-top:2rem;border-top:1px solid #ddd;padding-top:.5rem;font-size:.85rem;color:#666}
+@media (prefers-color-scheme:dark){body{background:#111;color:#e6e6e6}a{color:#6cb4ff}code{background:#222}.note,footer{color:#aaa}}</style></head><body>
+<header><h1><a href="https://papagiglio.github.io/internet-status-digest/">Internet &amp; Cloud Health Digest</a></h1>
+<p class="note">Major internet, cloud, AI and EDI VAN outages and cyber incidents from the past 24 hours. Published daily around noon Central (America/Chicago), with major incident alerts added as they happen.</p>
+<nav><a href="https://papagiglio.github.io/internet-status-digest/">Latest</a><a href="https://papagiglio.github.io/internet-status-digest/archive.html">Archive</a><a href="https://papagiglio.github.io/internet-status-digest/feed.xml">Subscribe (RSS)</a><a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></nav></header>
+<article><p class="note">Digest for Dec 10, 2026</p><h1>Internet &amp; Cloud Health Digest — Thu Dec 10, 2026 (noon CST)</h1>
+<p>Source: Scout run 2026-12-10-1026.md, plus direct checks (Cleo 7-day history, OCI, Azure, Microsoft 365, EDI VAN providers, ransomware.live, BlueVoyant, federal agencies, outage search)</p>
+<h2>1. Cyber incidents</h2>
+<p><strong>State unemployment insurance systems (17+ states, incl. Texas, New Jersey, Kansas, Wisconsin, Maryland)</strong> — Government</p>
+<ul>
+<li>Country / Location: United States, nationwide (at least 17 states; 7 took systems offline)</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 9–10</li>
+<li>Status: Investigating (several state sites offline)</li>
+<li>Brief Summary: A wave of cyberattacks has hit at least 17 state unemployment portals; seven states took theirs down, and the U.S. Labor Department opened a criminal investigation. Maryland says its system was taken offline Tuesday evening in response to a cybersecurity incident.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: The states use different vendors, so a shared vendor or credential-stuffing/fraud pattern is possible but unconfirmed; claims filing is disrupted.</li>
+<li>Source(s): <a href="https://www.arkansasonline.com/news/2026/dec/10/unemployment-sites-in-17-states-affected-by-major/">Washington Post via Arkansas Democrat-Gazette</a>, <a href="https://www.forbes.com/sites/siladityaray/2026/12/10/cyberattacks-target-unemployment-systems-in-at-least-17-states-forcing-several-offline/">Forbes</a></li>
+</ul>
+<p><strong>Fortinet FortiManager / FortiAnalyzer (CVE-2026-147577)</strong> — Technology Provider</p>
+<ul>
+<li>Country / Location: Global (Fortinet HQ: United States, Sunnyvale, California)</li>
+<li>Threat Actor: Unknown</li>
+<li>Date Reported: Dec 10 (added to CISA KEV)</li>
+<li>Status: Confirmed, actively exploited; fixes in 8.0.3 / 7.6.9</li>
+<li>Brief Summary: Critical unauthenticated auth bypass/code execution in versions 8.0.1–8.0.2 and 7.6.8, exploited in the wild; Fortinet published IOCs and workarounds.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: High for MSSPs and enterprises that manage fleets of firewalls through FortiManager.</li>
+<li>Source(s): <a href="https://www.helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed/">Help Net Security</a></li>
+</ul>
+<p><strong>Palo Alto Networks PAN-OS (CVE-2026-0342)</strong> — Technology Provider</p>
+<ul>
+<li>Country / Location: Global (Palo Alto HQ: United States, Santa Clara, California)</li>
+<li>Threat Actor: Unknown</li>
+<li>Date Reported: Dec 10 (CISA KEV)</li>
+<li>Status: Confirmed, exploited in the wild</li>
+<li>Brief Summary: Improper signature validation flaw in PAN-OS is being exploited; see vendor advisory for fixed versions.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Perimeter firewalls at many enterprises and service providers.</li>
+<li>Source(s): <a href="https://www.helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed/">Help Net Security</a></li>
+</ul>
+<p><strong>Roche</strong> — Healthcare / Pharmaceuticals</p>
+<ul>
+<li>Country / Location: Switzerland, Basel</li>
+<li>Threat Actor: INCEPTION (reportedly linked to ShinyHunters)</li>
+<li>Date Reported: Dec 10</li>
+<li>Status: Claimed / Investigating (Roche activated incident response)</li>
+<li>Brief Summary: The group claims to have stolen up to 169 GB of data and threatens to leak it; Roche confirmed it is aware of reports and is investigating.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Possible exposure of partner, clinical and supplier data; SSO-credential phishing was reportedly the vector.</li>
+<li>Source(s): <a href="https://www.bioprocessintl.com/bioprocess-insider/roche-held-for-ransom-as-large-cyberattack-sees-company-data-stolen">BioProcess Insider</a></li>
+</ul>
+<p><strong>Other newly CISA-KEV-listed exploited flaws (Dec 9–10)</strong> — JetBrains TeamCity CVE-2026-136858, Linux kernel BPF CVE-2026-52910, WhatsApp CVE-2026-23871 (Global); patch promptly. <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV</a></p>
+<h2>2. Notable Ransomware Victims</h2>
+<table>
+<thead>
+<tr>
+<th>Day</th>
+<th>Organization</th>
+<th>Industry</th>
+<th>Country / Location</th>
+<th>Group</th>
+<th>Status</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dec 10</td>
+<td>Kenya Airways</td>
+<td>Transportation</td>
+<td>Kenya</td>
+<td>Everest</td>
+<td>Claimed</td>
+<td>Everest listed the national airline on its leak site. <a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 10</td>
+<td>Port of Greater Baton Rouge</td>
+<td>Transportation / Logistics</td>
+<td>United States, Louisiana</td>
+<td>Akira</td>
+<td>Claimed</td>
+<td>Akira listed the port authority on its leak site. <a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 10</td>
+<td>Global Aviation Training Services (ATS)</td>
+<td>Transportation / Aviation training</td>
+<td>United Kingdom</td>
+<td>Aurora</td>
+<td>Claimed</td>
+<td>Aurora claims the UK air-traffic-control training firm. <a href="https://ransomnews.com/ransomware-attacks-today/">Ransomnews</a></td>
+</tr>
+<tr>
+<td>Dec 10</td>
+<td>Bati Group</td>
+<td>Manufacturing</td>
+<td>Not stated</td>
+<td>Qilin</td>
+<td>Claimed</td>
+<td>Qilin listed the manufacturer. <a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 10</td>
+<td>Ningbo Boway Alloy Material</td>
+<td>Manufacturing</td>
+<td>China</td>
+<td>Eclipse</td>
+<td>Claimed</td>
+<td>Eclipse listed the alloy maker. <a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 10</td>
+<td>Mekalerun</td>
+<td>Industrial machinery</td>
+<td>Not stated</td>
+<td>Qilin</td>
+<td>Claimed</td>
+<td>Qilin listed the machinery firm. <a href="https://ransomnews.com/ransomware-attacks-today/">Ransomnews</a></td>
+</tr>
+<tr>
+<td>Dec 10</td>
+<td>Pacific Capital</td>
+<td>Insurance / Financial</td>
+<td>Not stated</td>
+<td>Qilin</td>
+<td>Claimed</td>
+<td>Qilin listed the firm. <a href="https://ransomnews.com/ransomware-attacks-today/">Ransomnews</a></td>
+</tr>
+<tr>
+<td>Dec 10</td>
+<td>Intmed</td>
+<td>Technology consulting</td>
+<td>Brazil</td>
+<td>Rhysida</td>
+<td>Claimed</td>
+<td>Rhysida listed the software consultancy. <a href="https://ransomnews.com/ransomware-attacks-today/">Ransomnews</a></td>
+</tr>
+</tbody>
+</table>
+<p>Leak-site volume is high: 143 victims in 24 hours (ransomware.live), led by N0N. All entries are unverified operator claims.</p>
+<h2>4. AI service outages</h2>
+<ul>
+<li>ChatGPT web and Codex Web had elevated errors (conversations, Projects, ChatGPT Work) starting about 5:03 AM ET (4:03 AM CST) Dec 10, Global; resolved after a fix, no API impact. <a href="https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/">BleepingComputer</a></li>
+</ul>
+<h2>5. Internet, cloud, SaaS and EDI VAN</h2>
+<ul>
+<li>Outlook / Microsoft 365 had email-sending problems starting 11:53 UTC (5:53 AM CST) Dec 10, Global (reports mostly U.S.); resolved after about 1.5 hours. <a href="https://www.androidauthority.com/microsoft-outlook-outage-dec-2026-3744739/">Android Authority</a></li>
+<li>All clear: OCI Normal Performance; Azure no active events; Cloudflare no outage (maintenance only); AWS/Google Cloud nothing confirmed; Cleo 7-day history only incident 4dsfhs6fkcgj (already reported, resolved); no EDI VAN issues found; no Fortinet/CrowdStrike/Zscaler/Akamai outages; BlueVoyant blog shows no new incident posts (latest is a WESP kernel-bypass research piece); federal agencies checked and clear apart from section 1 (FAA only routine airport delays).</li>
+</ul>
+<h2>6. Status changes</h2>
+<ul>
+<li>LG Energy Solution (South Korea / global plants): all 15 plants were back online per Dec 9 digest; no further change. Skipped.</li>
+<li>F5 BIG-IP APM CVE-2026-145717 (Global): reported Dec 9; Scout says still being exploited, with a second flaw (AI Guardrails CVE-2026-144435) now also exploited. <a href="https://www.helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed/">Help Net Security</a></li>
+</ul></article>
+<footer>Each item links to its original source. <a href="https://papagiglio.github.io/internet-status-digest/archive.html">All past digests</a> · <a href="https://papagiglio.github.io/internet-status-digest/feed.xml">RSS</a> · <a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></footer></body></html>

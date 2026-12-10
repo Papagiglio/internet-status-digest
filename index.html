@@ -11,70 +11,51 @@ footer{margin-top:2rem;border-top:1px solid #ddd;padding-top:.5rem;font-size:.85
 <header><h1><a href="https://papagiglio.github.io/internet-status-digest/">Internet &amp; Cloud Health Digest</a></h1>
 <p class="note">Major internet, cloud, AI and EDI VAN outages and cyber incidents from the past 24 hours. Published daily around noon Central (America/Chicago), with major incident alerts added as they happen.</p>
 <nav><a href="https://papagiglio.github.io/internet-status-digest/">Latest</a><a href="https://papagiglio.github.io/internet-status-digest/archive.html">Archive</a><a href="https://papagiglio.github.io/internet-status-digest/feed.xml">Subscribe (RSS)</a><a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></nav></header>
-<article><p class="note">Latest: Dec 9, 2026 · <a href="https://papagiglio.github.io/internet-status-digest/2026-12-09.html">permalink</a></p><h1>Internet &amp; Cloud Health Digest — Wed Dec 9, 2026 (noon CST)</h1>
-<p>Source: Scout run 2026-12-09-1030.md, plus direct checks (Cleo 7-day history, OCI, Azure, Microsoft 365, EDI VAN providers, ransomware.live, BlueVoyant, federal agencies, outage search)</p>
+<article><p class="note">Latest: Dec 10, 2026 · <a href="https://papagiglio.github.io/internet-status-digest/2026-12-10.html">permalink</a></p><h1>Internet &amp; Cloud Health Digest — Thu Dec 10, 2026 (noon CST)</h1>
+<p>Source: Scout run 2026-12-10-1026.md, plus direct checks (Cleo 7-day history, OCI, Azure, Microsoft 365, EDI VAN providers, ransomware.live, BlueVoyant, federal agencies, outage search)</p>
 <h2>1. Cyber incidents</h2>
-<p><strong>AGCO Corporation (PTx)</strong> — Manufacturing / Food &amp; Agriculture (farm equipment and precision agriculture)</p>
+<p><strong>State unemployment insurance systems (17+ states, incl. Texas, New Jersey, Kansas, Wisconsin, Maryland)</strong> — Government</p>
 <ul>
-<li>Country / Location: United States, metro Atlanta, Georgia</li>
-<li>Threat Actor / Ransomware Group: Unknown (no group has claimed it)</li>
-<li>Date Reported: Dec 7–8 (SEC Form 8-K filed Dec 7; BleepingComputer Dec 8)</li>
-<li>Status: Confirmed (some PTx facilities temporarily unavailable)</li>
-<li>Brief Summary: AGCO, the farm-equipment maker behind Fendt, Massey Ferguson and Valtra, disclosed in a material cybersecurity 8-K that on Nov 15 it detected unauthorized third-party access to certain business and manufacturing systems at PTx, its precision-agriculture unit. Operations at certain PTx facilities are temporarily unavailable and fulfillment of certain PTx orders is affected; AGCO says the incident is reasonably likely to have a material impact on fourth-quarter and full-year 2026 results. It believes the threat is contained within PTx and has found no evidence that product quality or safety was affected.</li>
-<li>Potential Supply Chain / Third-Party Risk Impact: High for farm customers and dealers waiting on delayed PTx orders. AGCO says there is no evidence of a broader compromise of its corporate environment.</li>
-<li>Source(s): <a href="https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/">BleepingComputer</a>, <a href="https://www.bloomberg.com/news/articles/2026-12-07/tractor-maker-agco-says-results-to-be-impacted-by-cyber-attack">Bloomberg</a></li>
-</ul>
-<p><strong>Munich Re Group (Munich Re, ERGO, MEAG)</strong> — Financial services (reinsurance, insurance, asset management)</p>
-<ul>
-<li>Country / Location: Germany, Munich</li>
-<li>Threat Actor / Ransomware Group: Unknown (no group had claimed it as of Wednesday morning)</li>
-<li>Date Reported: Dec 7–9 (company statement Dec 7; SecurityWeek and Cybersecurity Dive Dec 9)</li>
-<li>Status: Confirmed (restoring in phases)</li>
-<li>Brief Summary: Munich Re Group said it detected cyberattacks on several group companies the previous week and, as a precaution, took all internet-facing systems offline worldwide, affecting Munich Re, ERGO and MEAG. It restarted some systems Monday and is restoring services in phases by business relevance, warning that full recovery may take considerable time. As of Dec 9, some ERGO and DKV online services in several European markets remained unavailable while core insurance and claims operations continued. Bavarian cybercrime prosecutors have opened a criminal inquiry; Munich Re has not said whether customer data was stolen.</li>
-<li>Potential Supply Chain / Third-Party Risk Impact: Internet-facing services for a global reinsurer and its insurance and asset-management arms were taken offline, so customers and business partners in affected European markets face continued online-service outages.</li>
-<li>Source(s): <a href="https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/">SecurityWeek</a>, <a href="https://www.cybersecuritydive.com/news/munich-re-recovers-cyberattack-disrupted-global-systems/876831/">Cybersecurity Dive</a></li>
-</ul>
-<p><strong>Microsoft IIS / ASP.NET — NemesIIS (CVE-2026-142748)</strong> — Technology provider</p>
-<ul>
-<li>Country / Location: Global (Microsoft HQ: United States, Redmond, Washington)</li>
+<li>Country / Location: United States, nationwide (at least 17 states; 7 took systems offline)</li>
 <li>Threat Actor / Ransomware Group: Unknown</li>
-<li>Date Reported: Dec 8–9 (patched Dec 8; added to CISA KEV Dec 9)</li>
-<li>Status: Confirmed (actively exploited; added to CISA KEV Dec 9, federal due date Dec 12)</li>
-<li>Brief Summary: NemesIIS is a critical (CVSS 9.8) pre-authentication remote code execution flaw in Microsoft IIS running classic ASP.NET on .NET Framework. Microsoft patched it on Dec 8 Patch Tuesday. WatchTowr and Previdian reported in-the-wild exploitation attempts within hours, mostly probes reusing public proof-of-concept code; no successful compromise has been confirmed. CISA added CVE-2026-142748 to its Known Exploited Vulnerabilities catalog on Dec 9.</li>
-<li>Potential Supply Chain / Third-Party Risk Impact: High for internet-facing IIS servers running classic ASP.NET, including products that sit on that stack such as Exchange OWA, RD Web Access, WSUS and Citrix StoreFront. ASP.NET Core is not affected.</li>
-<li>Source(s): <a href="https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/">SecurityWeek</a>, <a href="https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html">The Hacker News</a>, <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV</a></li>
+<li>Date Reported: Dec 9–10</li>
+<li>Status: Investigating (several state sites offline)</li>
+<li>Brief Summary: A wave of cyberattacks has hit at least 17 state unemployment portals; seven states took theirs down, and the U.S. Labor Department opened a criminal investigation. Maryland says its system was taken offline Tuesday evening in response to a cybersecurity incident.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: The states use different vendors, so a shared vendor or credential-stuffing/fraud pattern is possible but unconfirmed; claims filing is disrupted.</li>
+<li>Source(s): <a href="https://www.arkansasonline.com/news/2026/dec/10/unemployment-sites-in-17-states-affected-by-major/">Washington Post via Arkansas Democrat-Gazette</a>, <a href="https://www.forbes.com/sites/siladityaray/2026/12/10/cyberattacks-target-unemployment-systems-in-at-least-17-states-forcing-several-offline/">Forbes</a></li>
 </ul>
-<p><strong>F5 BIG-IP Access Policy Manager (CVE-2026-145717)</strong> — Technology provider (network and security appliances)</p>
+<p><strong>Fortinet FortiManager / FortiAnalyzer (CVE-2026-147577)</strong> — Technology Provider</p>
 <ul>
-<li>Country / Location: Global</li>
-<li>Threat Actor / Ransomware Group: Unknown</li>
-<li>Date Reported: Dec 9</li>
-<li>Status: Confirmed (actively exploited; added to CISA KEV Dec 9, federal due date Dec 12)</li>
-<li>Brief Summary: CISA added CVE-2026-145717, an eval-injection flaw in F5 BIG-IP APM, to its Known Exploited Vulnerabilities catalog on Dec 9. When APM is provisioned and a virtual-desktop (VDI) profile is configured, an unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel to execute attacker-supplied code.</li>
-<li>Potential Supply Chain / Third-Party Risk Impact: BIG-IP APM is widely used as an access gateway in front of enterprise applications, so a compromised appliance can expose downstream internal systems.</li>
-<li>Source(s): <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV</a>, <a href="https://my.f5.com/manage/s/article/K000163963">F5 advisory</a></li>
+<li>Country / Location: Global (Fortinet HQ: United States, Sunnyvale, California)</li>
+<li>Threat Actor: Unknown</li>
+<li>Date Reported: Dec 10 (added to CISA KEV)</li>
+<li>Status: Confirmed, actively exploited; fixes in 8.0.3 / 7.6.9</li>
+<li>Brief Summary: Critical unauthenticated auth bypass/code execution in versions 8.0.1–8.0.2 and 7.6.8, exploited in the wild; Fortinet published IOCs and workarounds.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: High for MSSPs and enterprises that manage fleets of firewalls through FortiManager.</li>
+<li>Source(s): <a href="https://www.helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed/">Help Net Security</a></li>
 </ul>
-<p><strong>Cisco Secure Email Gateway (CVE-2026-131530)</strong> — Technology provider (email security)</p>
+<p><strong>Palo Alto Networks PAN-OS (CVE-2026-0342)</strong> — Technology Provider</p>
 <ul>
-<li>Country / Location: Global</li>
-<li>Threat Actor / Ransomware Group: Unknown</li>
-<li>Date Reported: Dec 9</li>
-<li>Status: Confirmed (actively exploited; added to CISA KEV Dec 9, federal due date Dec 12)</li>
-<li>Brief Summary: Cisco published an advisory on Dec 9 for CVE-2026-131530, a code-injection flaw in the anti-spam engine of Cisco AsyncOS for Secure Email Gateway. An unauthenticated remote attacker can send a crafted email with arbitrary code in certain SMTP headers, which may result in root-level command execution. CISA added it to the Known Exploited Vulnerabilities catalog the same day.</li>
-<li>Potential Supply Chain / Third-Party Risk Impact: Email security gateways sit in the mail path for many organizations, so compromise can expose inbound and outbound business email.</li>
-<li>Source(s): <a href="https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW">Cisco advisory</a>, <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV</a></li>
+<li>Country / Location: Global (Palo Alto HQ: United States, Santa Clara, California)</li>
+<li>Threat Actor: Unknown</li>
+<li>Date Reported: Dec 10 (CISA KEV)</li>
+<li>Status: Confirmed, exploited in the wild</li>
+<li>Brief Summary: Improper signature validation flaw in PAN-OS is being exploited; see vendor advisory for fixed versions.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Perimeter firewalls at many enterprises and service providers.</li>
+<li>Source(s): <a href="https://www.helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed/">Help Net Security</a></li>
 </ul>
-<p><strong>National Australia Bank</strong> — Financial services (banking)</p>
+<p><strong>Roche</strong> — Healthcare / Pharmaceuticals</p>
 <ul>
-<li>Country / Location: Australia (nationwide)</li>
-<li>Threat Actor / Ransomware Group: Unknown (DDoS)</li>
-<li>Date Reported: Dec 9</li>
-<li>Status: Confirmed (resolved; online and app banking restored)</li>
-<li>Brief Summary: NAB said customers experienced disruption to internet and app banking from about 4:45 PM AEDT on Dec 9 (about 11:45 PM CST Dec 8), caused by a distributed denial-of-service attack. The bank said this was not a hack to steal data and that it found no evidence customer accounts or data were compromised. It later said customers across the country could access their accounts again.</li>
-<li>Potential Supply Chain / Third-Party Risk Impact: Limited to service availability. No data compromise was reported.</li>
-<li>Source(s): <a href="https://www.sbs.com.au/news/article/nab-customers-experiencing-outage/35hhtyot2">SBS News</a>, <a href="https://www.reuters.com/world/asia-pacific/australian-online-banking-services-disrupted-westpac-nz-fixes-payments-issue-2026-12-09/">Reuters</a></li>
+<li>Country / Location: Switzerland, Basel</li>
+<li>Threat Actor: INCEPTION (reportedly linked to ShinyHunters)</li>
+<li>Date Reported: Dec 10</li>
+<li>Status: Claimed / Investigating (Roche activated incident response)</li>
+<li>Brief Summary: The group claims to have stolen up to 169 GB of data and threatens to leak it; Roche confirmed it is aware of reports and is investigating.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Possible exposure of partner, clinical and supplier data; SSO-credential phishing was reportedly the vector.</li>
+<li>Source(s): <a href="https://www.bioprocessintl.com/bioprocess-insider/roche-held-for-ransom-as-large-cyberattack-sees-company-data-stolen">BioProcess Insider</a></li>
 </ul>
-<h2>2. Notable Ransomware Victims (leak-site claims, not independently confirmed)</h2>
+<p><strong>Other newly CISA-KEV-listed exploited flaws (Dec 9–10)</strong> — JetBrains TeamCity CVE-2026-136858, Linux kernel BPF CVE-2026-52910, WhatsApp CVE-2026-23871 (Global); patch promptly. <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV</a></p>
+<h2>2. Notable Ransomware Victims</h2>
 <table>
 <thead>
 <tr>
@@ -89,96 +70,92 @@ footer{margin-top:2rem;border-top:1px solid #ddd;padding-top:.5rem;font-size:.85
 </thead>
 <tbody>
 <tr>
-<td>Dec 9</td>
-<td>BWI Group</td>
-<td>Manufacturing (automotive suspension and braking)</td>
+<td>Dec 10</td>
+<td>Kenya Airways</td>
+<td>Transportation</td>
+<td>Kenya</td>
+<td>Everest</td>
+<td>Claimed</td>
+<td>Everest listed the national airline on its leak site. <a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 10</td>
+<td>Port of Greater Baton Rouge</td>
+<td>Transportation / Logistics</td>
+<td>United States, Louisiana</td>
+<td>Akira</td>
+<td>Claimed</td>
+<td>Akira listed the port authority on its leak site. <a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 10</td>
+<td>Global Aviation Training Services (ATS)</td>
+<td>Transportation / Aviation training</td>
 <td>United Kingdom</td>
-<td>Silentvault</td>
+<td>Aurora</td>
 <td>Claimed</td>
-<td>Silentvault listed BWI Group, an automotive suspension and braking supplier it describes as having about $835 million in revenue and 9,336 employees, and claims 8.3 TB of data. <a href="https://www.ransomware.live/id/QldJIEdyb3VwQFNpbGVudFZhdWx0">ransomware.live</a></td>
+<td>Aurora claims the UK air-traffic-control training firm. <a href="https://ransomnews.com/ransomware-attacks-today/">Ransomnews</a></td>
 </tr>
 <tr>
-<td>Dec 8</td>
-<td>Freudenberg Medical</td>
-<td>Healthcare (medical manufacturing)</td>
-<td>Germany</td>
-<td>Vortex</td>
+<td>Dec 10</td>
+<td>Bati Group</td>
+<td>Manufacturing</td>
+<td>Not stated</td>
+<td>Qilin</td>
 <td>Claimed</td>
-<td>Vortex listed Freudenberg Medical with a Dec 11 deadline. <a href="https://www.ransomware.live/id/RnJldWRlbmJlcmcgTWVkaWNhbEBWb3J0ZXg">ransomware.live</a></td>
+<td>Qilin listed the manufacturer. <a href="https://www.ransomware.live/">ransomware.live</a></td>
 </tr>
 <tr>
-<td>Dec 8</td>
-<td>Tolmar Pharmaceuticals</td>
-<td>Healthcare (pharmaceuticals)</td>
-<td>United States</td>
-<td>Vortex</td>
+<td>Dec 10</td>
+<td>Ningbo Boway Alloy Material</td>
+<td>Manufacturing</td>
+<td>China</td>
+<td>Eclipse</td>
 <td>Claimed</td>
-<td>Vortex listed Tolmar Pharmaceuticals with a Dec 11 deadline. <a href="https://www.ransomware.live/id/VG9sbWFyIFBoYXJtYWNldXRpY2Fsc0BWb3J0ZXg">ransomware.live</a></td>
+<td>Eclipse listed the alloy maker. <a href="https://www.ransomware.live/">ransomware.live</a></td>
 </tr>
 <tr>
-<td>Dec 9</td>
-<td>Melissa's</td>
-<td>Food &amp; Agriculture (produce distribution)</td>
-<td>United States</td>
-<td>Silentvault</td>
+<td>Dec 10</td>
+<td>Mekalerun</td>
+<td>Industrial machinery</td>
+<td>Not stated</td>
+<td>Qilin</td>
 <td>Claimed</td>
-<td>Silentvault listed Melissa's, a produce distributor, with a Dec 16 deadline. <a href="https://www.ransomware.live/id/TWVsaXNzYSdzQFNpbGVudFZhdWx0">ransomware.live</a></td>
+<td>Qilin listed the machinery firm. <a href="https://ransomnews.com/ransomware-attacks-today/">Ransomnews</a></td>
 </tr>
 <tr>
-<td>Dec 9</td>
-<td>PsychPlus</td>
-<td>Healthcare (psychiatric care)</td>
-<td>United States</td>
-<td>2027 Dataleaks</td>
+<td>Dec 10</td>
+<td>Pacific Capital</td>
+<td>Insurance / Financial</td>
+<td>Not stated</td>
+<td>Qilin</td>
 <td>Claimed</td>
-<td>The group says a patient-balance export covers 79,796 patient IDs, with names, addresses, birth dates and payment details, plus clinical documents. <a href="https://www.ransomware.live/id/UHN5Y2hQbHVzQDIwMjcgRGF0YWxlYWtz">ransomware.live</a></td>
+<td>Qilin listed the firm. <a href="https://ransomnews.com/ransomware-attacks-today/">Ransomnews</a></td>
 </tr>
 <tr>
-<td>Dec 9</td>
-<td>ASL 2 Savonese</td>
-<td>Healthcare</td>
-<td>Italy, Savona</td>
+<td>Dec 10</td>
+<td>Intmed</td>
+<td>Technology consulting</td>
+<td>Brazil</td>
 <td>Rhysida</td>
 <td>Claimed</td>
-<td>Rhysida says it holds medical-imaging archives that still contain patient names, birth dates, diagnoses and home addresses. <a href="https://www.ransomware.live/id/QVNMIDIgU2F2b25lc2VAcmh5c2lkYQ">ransomware.live</a></td>
-</tr>
-<tr>
-<td>Dec 9</td>
-<td>Village of Algonquin, Illinois</td>
-<td>Government</td>
-<td>United States, Algonquin, Illinois</td>
-<td>Booba Project</td>
-<td>Claimed</td>
-<td>Booba Project claims 127 GB of data from the village. <a href="https://www.ransomware.live/id/VmlsbGFnZSBvZiBBbGdvbnF1aW4sIElsbGlub2lzQEJvb2JhIFByb2plY3Q">ransomware.live</a></td>
-</tr>
-<tr>
-<td>Dec 9</td>
-<td>Enjo.ai</td>
-<td>Technology</td>
-<td>United States</td>
-<td>Azur</td>
-<td>Claimed</td>
-<td>Azur is offering 800 GB for sale, including customer records, password hashes and Slack, Google and Jira tokens. <a href="https://www.ransomware.live/id/RW5qby5haUBhenVy">ransomware.live</a></td>
-</tr>
-<tr>
-<td>Dec 9</td>
-<td>AllSaints Retail Limited</td>
-<td>Retail (fashion)</td>
-<td>United Kingdom</td>
-<td>N0n</td>
-<td>Claimed</td>
-<td>N0n listed AllSaints and describes staff identity records and storefront search and catalog data. <a href="https://www.ransomware.live/id/QWxsU2FpbnRzIFJldGFpbCBMaW1pdGVkQE4wbg">ransomware.live</a></td>
+<td>Rhysida listed the software consultancy. <a href="https://ransomnews.com/ransomware-attacks-today/">Ransomnews</a></td>
 </tr>
 </tbody>
 </table>
-<h2>3. Internet and network outages, security/network firms, cloud and SaaS, and EDI VAN providers</h2>
+<p>Leak-site volume is high: 143 victims in 24 hours (ransomware.live), led by N0N. All entries are unverified operator claims.</p>
+<h2>4. AI service outages</h2>
 <ul>
-<li>All clear: Cleo (no new incidents in the 7-day history scan; the two incidents found, 3skm4pty4w45 and 4dsfhs6fkcgj, were already reported), OCI (Normal Performance), Azure (no active events), Google Cloud, SPS Commerce, and OpenText. Cloudflare had only minor, resolved datacenter HTTP-error incidents in Los Angeles, USA and Karachi, Pakistan. Outlook.com has a consumer send-failure degradation for a subset of users, who may get a non-delivery report; Microsoft lists enterprise Microsoft 365 as operational. Federal agencies checked and clear of non-cyber outages (no FAA ground stop; the funding deadline is Dec 11, and there is no shutdown). BlueVoyant has no new threat-research posts in the past 24 hours.</li>
+<li>ChatGPT web and Codex Web had elevated errors (conversations, Projects, ChatGPT Work) starting about 5:03 AM ET (4:03 AM CST) Dec 10, Global; resolved after a fix, no API impact. <a href="https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/">BleepingComputer</a></li>
 </ul>
-<h2>4. Status changes</h2>
+<h2>5. Internet, cloud, SaaS and EDI VAN</h2>
 <ul>
-<li>LG Energy Solution (South Korea, plants in six countries): recovering, with 13 of 15 plants restarted as of the Dec 8 digest → all 15 global plants back online on Dec 9. The company is still investigating the attack. <a href="https://en.yna.co.kr/view/AEN20261209004551320">Yonhap</a></li>
-<li>TrueCommerce Home (ECU), an EDI VAN provider (location not stated): investigating → resolved at 4:56 AM CST Dec 9. TrueCommerce says processing speeds have returned to expected levels. <a href="https://status.truecommerce.com/">TrueCommerce Status</a></li>
-<li>Latitude.sh (parent Megaport: Australia): still ongoing, but newly disclosed after yesterday's digest that a back-office database containing limited customer information appears to have been accessed, and that 5 of 20 accessed physical servers were compromised. Its latest update (11:29 AM CST Dec 9) says APIs and the portal are back online with some functionality limitations. <a href="https://status.latitude.sh/">Latitude.sh Status</a></li>
+<li>Outlook / Microsoft 365 had email-sending problems starting 11:53 UTC (5:53 AM CST) Dec 10, Global (reports mostly U.S.); resolved after about 1.5 hours. <a href="https://www.androidauthority.com/microsoft-outlook-outage-dec-2026-3744739/">Android Authority</a></li>
+<li>All clear: OCI Normal Performance; Azure no active events; Cloudflare no outage (maintenance only); AWS/Google Cloud nothing confirmed; Cleo 7-day history only incident 4dsfhs6fkcgj (already reported, resolved); no EDI VAN issues found; no Fortinet/CrowdStrike/Zscaler/Akamai outages; BlueVoyant blog shows no new incident posts (latest is a WESP kernel-bypass research piece); federal agencies checked and clear apart from section 1 (FAA only routine airport delays).</li>
+</ul>
+<h2>6. Status changes</h2>
+<ul>
+<li>LG Energy Solution (South Korea / global plants): all 15 plants were back online per Dec 9 digest; no further change. Skipped.</li>
+<li>F5 BIG-IP APM CVE-2026-145717 (Global): reported Dec 9; Scout says still being exploited, with a second flaw (AI Guardrails CVE-2026-144435) now also exploited. <a href="https://www.helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed/">Help Net Security</a></li>
 </ul></article>
 <footer>Each item links to its original source. <a href="https://papagiglio.github.io/internet-status-digest/archive.html">All past digests</a> · <a href="https://papagiglio.github.io/internet-status-digest/feed.xml">RSS</a> · <a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></footer></body></html>
