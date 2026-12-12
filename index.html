@@ -11,48 +11,74 @@ footer{margin-top:2rem;border-top:1px solid #ddd;padding-top:.5rem;font-size:.85
 <header><h1><a href="https://papagiglio.github.io/internet-status-digest/">Internet &amp; Cloud Health Digest</a></h1>
 <p class="note">Major internet, cloud, AI and EDI VAN outages and cyber incidents from the past 24 hours. Published daily around noon Central (America/Chicago), with major incident alerts added as they happen.</p>
 <nav><a href="https://papagiglio.github.io/internet-status-digest/">Latest</a><a href="https://papagiglio.github.io/internet-status-digest/archive.html">Archive</a><a href="https://papagiglio.github.io/internet-status-digest/feed.xml">Subscribe (RSS)</a><a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></nav></header>
-<article><p class="note">Latest: Dec 11, 2026 · <a href="https://papagiglio.github.io/internet-status-digest/2026-12-11.html">permalink</a></p><h1>Internet &amp; Cloud Health Digest — Fri Dec 11, 2026 (noon CST)</h1>
-<p>Source: Scout run 2026-12-11-1034.md, plus direct checks (Cleo, OCI, Azure feed, FAA NAS, ransomware.live, BleepingComputer, BlueVoyant, news search)</p>
+<article><p class="note">Latest: Dec 12, 2026 · <a href="https://papagiglio.github.io/internet-status-digest/2026-12-12.html">permalink</a></p><h1>Internet &amp; Cloud Health Digest — Sat Dec 12, 2026 (noon CST)</h1>
+<p>Source: Scout run 2026-12-12-1030.md, plus direct checks (Cleo status, OCI status, ransomware.live/Ransomnews, BleepingComputer, BlueVoyant, FAA, news search)</p>
 <h2>1. Cyber incidents</h2>
-<p><strong>CGI (US state payroll/payment systems) — Confirmed/Investigating</strong></p>
+<p><strong>Apexx (payment provider) breach hitting Ryanair and Jet2 — Confirmed</strong></p>
 <ul>
-<li>Industry: Technology provider (payroll/IT services to governments)</li>
-<li>Country / Location: Canada (CGI HQ, Montreal); impact in the United States — Illinois, Iowa, Arizona, Colorado, Utah, Wyoming, Michigan</li>
+<li>Industry: Technology provider (payments) / Airlines, travel</li>
+<li>Country / Location: Apexx: Not stated; victims Ireland (Ryanair), United Kingdom (Jet2)</li>
 <li>Threat Actor: Unknown</li>
-<li>Date Reported: Dec 10–11, 2026</li>
-<li>Summary: CGI confirmed a cybersecurity incident affecting certain US state and local clients and took its payment-processing systems offline. Illinois shut down its statewide accounting system; Arizona is working around the outage with older payroll reports; the federal government is investigating. Illinois says it found no evidence of a leak and expects to resume operations soon.</li>
-<li>Supply chain / third-party risk: High. One vendor's outage is delaying state worker pay across multiple states; other CGI government clients may be affected.</li>
-<li>Source: <a href="https://tech.yahoo.com/cybersecurity/breaking-news/article/cyberattacks-knocked-state-payroll-systems-offline-heres-what-we-know-so-far-140221860.html">Yahoo Tech</a></li>
+<li>Date Reported: Dec 11–12, 2026</li>
+<li>Status: Confirmed</li>
+<li>Summary: A breach at third-party payment platform Apexx exposed names, contact details and booking references of about 500,000 Ryanair passengers and about 75,000 Jet2 customers (23 with payment details accessed). Wizz Air separately reported unauthorized access to customer account emails and password hashes.</li>
+<li>Supply chain / third-party risk: High. Other Apexx merchant customers may be affected.</li>
+<li>Sources: <a href="https://www.bleepingcomputer.com/">BleepingComputer</a>, <a href="https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/">Reuters</a>, <a href="https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks">The Guardian</a></li>
 </ul>
-<p><strong>Contracon ransomware campaign targeting Fortinet firewalls — Investigating (ongoing)</strong></p>
+<p><strong>UK immigration-system passport leak (public figures) — Investigating</strong></p>
 <ul>
-<li>Industry: Technology / network security (victims across industries)</li>
-<li>Country / Location: Not stated</li>
-<li>Threat Actor: Contracon ransomware</li>
+<li>Industry: Government</li>
+<li>Country / Location: United Kingdom</li>
+<li>Threat Actor: Unknown (an "ethical hacker" is claimed)</li>
 <li>Date Reported: Dec 11, 2026</li>
-<li>Summary: An exposed attacker server revealed a campaign using Contracon ransomware against Fortinet firewalls. This comes the day after FortiManager CVE-2026-147577 was reported exploited.</li>
-<li>Supply chain / third-party risk: Organizations running exposed Fortinet devices, including MSPs managing them, are at risk.</li>
-<li>Source: <a href="https://www.scworld.com/brief/exposed-server-reveals-campaign-targeting-fortinet-firewalls-with-contracon-ransomware">SC World</a></li>
+<li>Status: Investigating</li>
+<li>Summary: Passport details of figures including the Duke and Duchess of Sussex, Boris Johnson, Tony Blair and Emmanuel Macron appeared online after a reported hack on immigration systems. The UK government is urgently investigating.</li>
+<li>Supply chain / third-party risk: Not stated.</li>
+<li>Sources: <a href="https://www.theguardian.com/technology/2026/dec/11/uk-urgently-investigating-claims-passport-details-royals-world-leaders-exposed">The Guardian</a>, <a href="https://washingtonpost.com/world/2026/12/11/uk-investigates-alleged-breach-public-figures-passport-data/">Washington Post</a></li>
 </ul>
-<p><strong>Microsoft Windows / IIS / HTTP.sys (CVE-2026-105519, CVE-2026-145705) — Confirmed exploited (ongoing)</strong></p>
+<p><strong>Premier Inn (Whitbread) and Gumtree breaches — Investigating</strong></p>
 <ul>
-<li>Industry: Technology provider (software)</li>
-<li>Country / Location: Global (Microsoft, Redmond, Washington, United States)</li>
-<li>Threat Actor: Unknown</li>
-<li>Date Reported: Dec 10, 2026</li>
-<li>Summary: Both flaws are reported actively exploited. CISA also urged immediate patching of a critical ASP.NET / .NET Framework flaw.</li>
-<li>Supply chain / third-party risk: Any internet-facing Windows web server, including vendor-hosted portals, could be exposed until patched.</li>
-<li>Sources (per Scout): <a href="https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching">CISA</a></li>
-</ul>
-<p><strong>Rorze Corp. subsidiary RCS (semiconductor equipment) — Confirmed, systems restored</strong></p>
-<ul>
-<li>Industry: Manufacturing</li>
-<li>Country / Location: China (Rorze Createch Semiconductor Equipment Co.; parent in Japan)</li>
+<li>Industry: Hospitality / Online marketplace</li>
+<li>Country / Location: United Kingdom</li>
 <li>Threat Actor: Unknown</li>
 <li>Date Reported: Dec 11, 2026</li>
-<li>Summary: Ransomware hit RCS's internal servers on Dec 10. Devices were isolated and systems restored from backups the same day. Data integrity and any leak are still being investigated.</li>
-<li>Supply chain / third-party risk: No other group companies affected so far; customers of RCS should watch for delays.</li>
-<li>Source: <a href="https://www.rorze.com/en/news/2026/12/11/3228/">Rorze notice</a></li>
+<li>Status: Investigating</li>
+<li>Summary: Premier Inn is investigating unauthorized access to customer booking information (no payment data). Gumtree said contact details and protected account passwords were copied, with no financial data.</li>
+<li>Supply chain / third-party risk: Not stated.</li>
+<li>Source: <a href="https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks">The Guardian</a></li>
+</ul>
+<p><strong>Fenris Creations (EVE Online) data breach — Confirmed</strong></p>
+<ul>
+<li>Industry: Gaming / Technology</li>
+<li>Country / Location: Iceland</li>
+<li>Threat Actor: Unknown</li>
+<li>Date Reported: Dec 12, 2026</li>
+<li>Status: Confirmed</li>
+<li>Summary: Fenris Creations warned that a breach lets a threat actor link EVE Online players' characters to their real-world identities.</li>
+<li>Supply chain / third-party risk: Low.</li>
+<li>Source: <a href="https://www.bleepingcomputer.com/">BleepingComputer</a></li>
+</ul>
+<p><strong>Boots Online Doctor — Confirmed (reported Dec 11)</strong></p>
+<ul>
+<li>Industry: Healthcare</li>
+<li>Country / Location: United Kingdom</li>
+<li>Threat Actor: Unknown</li>
+<li>Date Reported: Dec 11, 2026</li>
+<li>Status: Confirmed</li>
+<li>Summary: Boots warned patients their health information, including prescribed medicines and consultation history, may have been accessed. Hargreaves Lansdown (UK investment platform) also reported a breach this week.</li>
+<li>Supply chain / third-party risk: Not stated.</li>
+<li>Source: <a href="https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks">The Guardian</a></li>
+</ul>
+<p><strong>Chaos ransomware (ex-BlackSuit/Royal) infrastructure seized — Resolved (law-enforcement action)</strong></p>
+<ul>
+<li>Industry: Cybercrime</li>
+<li>Country / Location: Germany (Lower Saxony police lead), with US, France, Poland, Ukraine, Europol</li>
+<li>Threat Actor: Chaos / BlackSuit / Royal</li>
+<li>Date Reported: Dec 11, 2026</li>
+<li>Status: Resolved</li>
+<li>Summary: German police seized Chaos's leak and extortion sites in November in "Operation Checkmate" and confirmed the group is the former BlackSuit/Royal; four suspects were arrested in Ukraine.</li>
+<li>Supply chain / third-party risk: Reduced threat; successor brands possible.</li>
+<li>Source: <a href="https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/">BleepingComputer</a></li>
 </ul>
 <h2>2. Notable Ransomware Victims</h2>
 <table>
@@ -69,106 +95,92 @@ footer{margin-top:2rem;border-top:1px solid #ddd;padding-top:.5rem;font-size:.85
 </thead>
 <tbody>
 <tr>
-<td>Dec 11</td>
-<td>AFC Industries</td>
-<td>Manufacturing</td>
-<td>United States, College Point, New York</td>
-<td>The Gentlemen</td>
+<td>Dec 12</td>
+<td>Donor Alliance</td>
+<td>Healthcare (organ/tissue procurement)</td>
+<td>United States (Colorado, Wyoming)</td>
+<td>Rhysida</td>
 <td>Claimed</td>
-<td>Leak-site claim against a ~95,000 sq ft manufacturing plant operator. <a href="https://www.ransomware.live/recent">ransomware.live</a></td>
+<td>Rhysida listed the organ and tissue procurement organization; claim unverified. <a href="https://ransomnews.com/ransomware-attacks-today/">Ransomnews</a></td>
 </tr>
 <tr>
-<td>Dec 11</td>
-<td>Eagle Creek Renewable Energy</td>
-<td>Energy</td>
-<td>United States, Bethesda, Maryland</td>
-<td>The Gentlemen</td>
-<td>Claimed</td>
-<td>Claim against a hydro/renewables operator with about $263M revenue. <a href="https://www.ransomware.live/recent">ransomware.live</a></td>
-</tr>
-<tr>
-<td>Dec 11</td>
-<td>Polat Yol Yapı</td>
-<td>Construction</td>
-<td>Türkiye, Istanbul</td>
-<td>The Gentlemen</td>
-<td>Claimed</td>
-<td>Claim against a construction firm with about $586M revenue. <a href="https://www.ransomware.live/recent">ransomware.live</a></td>
-</tr>
-<tr>
-<td>Dec 11</td>
-<td>TCC Group</td>
-<td>Conglomerate</td>
-<td>Thailand, Bangkok</td>
-<td>The Gentlemen</td>
-<td>Claimed</td>
-<td>Claim against Thai Charoen Corporation Group. <a href="https://www.ransomware.live/recent">ransomware.live</a></td>
-</tr>
-<tr>
-<td>Dec 11</td>
-<td>Chyuan Toong Logistics</td>
-<td>Logistics</td>
-<td>Taiwan</td>
-<td>The Gentlemen</td>
-<td>Claimed</td>
-<td>Claim against an express/logistics firm. <a href="https://www.ransomware.live/recent">ransomware.live</a></td>
-</tr>
-<tr>
-<td>Dec 11</td>
-<td>Langset Group AS</td>
-<td>Industrial holding</td>
-<td>Norway, Molde</td>
-<td>The Gentlemen</td>
-<td>Claimed</td>
-<td>Claim against an industrial holding company with about $104M revenue. <a href="https://www.ransomware.live/recent">ransomware.live</a></td>
-</tr>
-<tr>
-<td>Dec 11</td>
-<td>Right to Care NPC</td>
-<td>Healthcare (nonprofit)</td>
-<td>South Africa, Centurion</td>
-<td>The Gentlemen</td>
-<td>Claimed</td>
-<td>Claim against a health nonprofit. <a href="https://www.ransomware.live/recent">ransomware.live</a></td>
-</tr>
-<tr>
-<td>Dec 11</td>
-<td>PT Perta Life Insurance</td>
-<td>Insurance</td>
-<td>Indonesia</td>
-<td>Interlock</td>
-<td>Claimed</td>
-<td>Claim against a national life insurer. <a href="https://www.ransomware.live/recent">ransomware.live</a></td>
-</tr>
-<tr>
-<td>Dec 11</td>
-<td>"alltech", "finishline", "woodgrain", "wisintl" (names as listed)</td>
+<td>Dec 12</td>
+<td>Pizza Hut, LLC</td>
+<td>Food &amp; Restaurants</td>
 <td>Not stated</td>
-<td>Not stated</td>
-<td>Iah6477</td>
+<td>Inception</td>
 <td>Claimed</td>
-<td>Four large data-volume claims (78–847 GiB) listed within minutes; identities unverified. <a href="https://www.ransomware.live/recent">ransomware.live</a></td>
+<td>Group claims 79 GB including eight years of payroll records with bank details. <a href="https://ransomnews.com/ransomware-attacks-today/">Ransomnews</a></td>
 </tr>
 <tr>
-<td>Dec 11</td>
-<td>Wolfsdorf Rosenthal</td>
+<td>Dec 12</td>
+<td>Hunton Andrews Kurth</td>
 <td>Legal</td>
-<td>United States</td>
-<td>2027 Dataleaks</td>
+<td>Not stated</td>
+<td>Leakeddata</td>
 <td>Claimed</td>
-<td>Leak-site claim against a law firm. <a href="https://www.hookphish.com/blog/ransomware-group-2027-dataleaks-hits-wolfsdorf-rosenthal/">HookPhish</a></td>
+<td>Global law firm listed on a leak site. <a href="https://ransomnews.com/ransomware-attacks-today/">Ransomnews</a></td>
+</tr>
+<tr>
+<td>Dec 12</td>
+<td>Cegedim</td>
+<td>Healthcare software</td>
+<td>France</td>
+<td>Scarlettgroup</td>
+<td>Claimed</td>
+<td>French healthcare-software provider listed. <a href="https://ransomnews.com/ransomware-attacks-today/">Ransomnews</a></td>
+</tr>
+<tr>
+<td>Dec 12</td>
+<td>Tennsco</td>
+<td>Manufacturing</td>
+<td>United States</td>
+<td>Wallstreet</td>
+<td>Claimed</td>
+<td>Steel storage manufacturer listed. <a href="https://ransomnews.com/ransomware-attacks-today/">Ransomnews</a></td>
+</tr>
+<tr>
+<td>Dec 12</td>
+<td>American Global Logistics; Supply Chain Services International</td>
+<td>Logistics</td>
+<td>Not stated</td>
+<td>Shard</td>
+<td>Claimed</td>
+<td>Two logistics firms listed in Shard's batch of 10. <a href="https://ransomnews.com/ransomware-attacks-today/">Ransomnews</a></td>
+</tr>
+<tr>
+<td>Dec 12</td>
+<td>First Stop Health; Wellnite</td>
+<td>Healthcare</td>
+<td>United States</td>
+<td>Redwire</td>
+<td>Claimed</td>
+<td>Telehealth and mental-health providers; Wellnite 37 GB claimed. <a href="https://ransomnews.com/ransomware-attacks-today/">Ransomnews</a></td>
+</tr>
+<tr>
+<td>Dec 12</td>
+<td>Colorado Office of the State Public Defender</td>
+<td>Government</td>
+<td>United States (Colorado)</td>
+<td>Scarlettgroup</td>
+<td>Claimed</td>
+<td>State legal agency listed. <a href="https://ransomnews.com/ransomware-attacks-today/">Ransomnews</a></td>
+</tr>
+<tr>
+<td>Dec 12</td>
+<td>aafaq Islamic Finance</td>
+<td>Finance</td>
+<td>United Arab Emirates</td>
+<td>LockBit 5</td>
+<td>Claimed</td>
+<td>Finance firm listed. <a href="https://ransomnews.com/ransomware-attacks-today/">Ransomnews</a></td>
 </tr>
 </tbody>
 </table>
-<h2>5. Internet, network, cloud and SaaS outages</h2>
-<ul>
-<li>Global (SaaS): Sentry UI/API unavailable (from ~10:03 AM CST), Plaid RTP transfers disabled (~9:39 AM CST), Square instant transfers disrupted (~9:17 AM CST). Status: ongoing as of Scout's 10:34 AM CST sweep, from an outage tracker (unconfirmed by vendors). <a href="https://senser.tech/outages/">Senser</a></li>
-<li>AWS, Azure (no active events), Google Cloud, Oracle OCI (Normal Performance), Cloudflare (only scheduled maintenance Dec 16), Zscaler, CrowdStrike, Akamai, Microsoft 365: no new incidents found. Cleo: no new incidents in the 7-day scan (<a href="https://status.cleo.com/">status.cleo.com</a>). Other EDI VANs: nothing found. BlueVoyant: no new relevant posts. FAA/federal agencies checked and clear.</li>
-</ul>
 <h2>6. Status changes</h2>
 <ul>
-<li>Palo Alto PAN-OS CVE-2026-0342 (Global): exploited, no fix → fix released Dec 11; FortiManager CVE-2026-147577 still exploited. <a href="https://www.csoonline.com/article/4259711/palo-alto-networks-fixes-actively-exploited-flaw-in-pan-os-firewalls.html">CSO Online</a></li>
-<li>Australia coordinated cyberattacks (Woolworths, Bunnings, NAB; Australia): ongoing, now with the Attorney-General's Department confirmed affected per Scout. <a href="https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-everything-we-know-so-far-on-data-hacking-crisis">The Guardian</a></li>
-<li>US state unemployment systems (17+ states, AI-assisted attacks; United States): still investigating, now alongside the CGI payroll incident above. <a href="https://tech.yahoo.com/cybersecurity/breaking-news/article/cyberattacks-knocked-state-payroll-systems-offline-heres-what-we-know-so-far-140221860.html">Yahoo Tech</a></li>
-</ul></article>
+<li><strong>CGI state payroll/payment systems (US: IL, IA, AZ, CO, UT, WY, MI; HQ Canada)</strong>: investigating → restoring/restored. Illinois and Iowa report systems restored; Illinois still testing through the weekend; CGI says no data compromised. <a href="https://abc7chicago.com/post/illinois-payment-system-restored-cyber-threat-third-party-software-comptroller-susana-mendoza/20149663/">ABC7 Chicago</a>, <a href="https://www.kcrg.com/2026/12/11/iowa-payment-system-restored-payroll-processed-gov-reynolds-shares/">KCRG</a></li>
+<li><strong>Nestlé (Switzerland)</strong>: claimed/investigating → confirmed. Nestlé confirmed a breach of employee, consumer and partner data; one group demands $80M by Dec 26. <a href="https://www.malwarebytes.com/blog/data-breaches/2026/12/nestle-confirms-hackers-access-employee-consumer-and-partner-data">Malwarebytes</a></li>
+</ul>
+<p><strong>All clear:</strong> Oracle Cloud (OCI) normal; Cleo operational, no new incidents in 7-day scan; AWS, Azure, Google Cloud, Cloudflare, Microsoft 365 show nothing active; federal agencies checked and clear (only a San Diego runway-light ground stop, local); BlueVoyant had no new incident posts. Ongoing known: Fortinet FortiManager CVE-2026-147577 and PAN-OS CVE-2026-0342 exploitation (already reported).</p></article>
 <footer>Each item links to its original source. <a href="https://papagiglio.github.io/internet-status-digest/archive.html">All past digests</a> · <a href="https://papagiglio.github.io/internet-status-digest/feed.xml">RSS</a> · <a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></footer></body></html>
