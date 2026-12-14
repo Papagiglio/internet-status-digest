@@ -11,66 +11,54 @@ footer{margin-top:2rem;border-top:1px solid #ddd;padding-top:.5rem;font-size:.85
 <header><h1><a href="https://papagiglio.github.io/internet-status-digest/">Internet &amp; Cloud Health Digest</a></h1>
 <p class="note">Major internet, cloud, AI and EDI VAN outages and cyber incidents from the past 24 hours. Published daily around noon Central (America/Chicago), with major incident alerts added as they happen.</p>
 <nav><a href="https://papagiglio.github.io/internet-status-digest/">Latest</a><a href="https://papagiglio.github.io/internet-status-digest/archive.html">Archive</a><a href="https://papagiglio.github.io/internet-status-digest/feed.xml">Subscribe (RSS)</a><a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></nav></header>
-<section><h2>Alerts since this digest</h2><ul><li><a href="https://papagiglio.github.io/internet-status-digest/alerts/2026-12-14-1006-cleo-webedi-document-delivery-outage.html">Alert: Cleo WebEDI document delivery outage (Ongoing)</a> <span class="note">Dec 14 10:06 AM CST</span></li></ul></section><article><p class="note">Latest: Dec 13, 2026 · <a href="https://papagiglio.github.io/internet-status-digest/2026-12-13.html">permalink</a></p><h1>Internet &amp; Cloud Health Digest — Sun Dec 13, 2026 (noon CST)</h1>
-<p>Source: Scout run 2026-12-13-1035.md, plus direct checks (Cleo status, OCI status, Azure feed, Ransomnews leak-site tracker, Cyber Attack Tracker, news search)</p>
+<article><p class="note">Latest: Dec 14, 2026 · <a href="https://papagiglio.github.io/internet-status-digest/2026-12-14.html">permalink</a></p><h1>Internet &amp; Cloud Health Digest — Dec 14, 2026 (noon CST)</h1>
+<p>Source: Scout run 2026-12-14-1033.md, plus live web checks (Cleo status, news searches)</p>
 <h2>1. Cyber incidents</h2>
-<p><strong>US Cyber Command networks breached — Investigating (Pentagon has not confirmed)</strong></p>
-<ul>
-<li>Industry: Government / Defense</li>
-<li>Country / Location: United States</li>
-<li>Threat Actor: Unknown ("foreign adversary" per NBC's sources)</li>
-<li>Date Reported: Dec 10, 2026</li>
-<li>Status: Investigating</li>
-<li>Summary: NBC News, citing two sources, reports a foreign adversary hacked two US Cyber Command networks and tried to reach Pentagon software platforms. The Pentagon has not confirmed the intrusion.</li>
-<li>Supply chain / third-party risk: Possible exposure of defense software platforms and contractors; not detailed.</li>
-<li>Sources: <a href="https://www.reuters.com/world/foreign-adversary-hacked-two-us-cyber-command-networks-nbc-reports-2026-12-10/">Reuters</a>, <a href="https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/">Forbes</a></li>
-</ul>
-<p><strong>National Park Service (US Interior) active security incident — Investigating</strong></p>
+<p><strong>US federal agencies (NASA, Dept. of Energy, Patent Office, ~80 agencies) – AI-driven NemesIIS hacking wave</strong></p>
 <ul>
 <li>Industry: Government</li>
-<li>Country / Location: United States (nationwide)</li>
-<li>Threat Actor: Unknown</li>
-<li>Date Reported: Dec 11, 2026</li>
+<li>Country / Location: United States, Washington, DC (federal, state and local agencies)</li>
+<li>Threat Actor / Ransomware Group: Unknown (two hackers per Hudson Rock/SOCRadar; actor reportedly pivoting to ransomware)</li>
+<li>Date Reported: Dec 14, 2026</li>
 <li>Status: Investigating</li>
-<li>Summary: NPS ordered a reset of all employee passwords over an "active security incident"; a recent Microsoft vulnerability may have been used, per Nextgov's source.</li>
-<li>Supply chain / third-party risk: Not stated.</li>
-<li>Sources: <a href="https://www.nextgov.com/cybersecurity/2026/12/national-park-service-faces-active-security-incident-and-orders-password-reset/417751/">Nextgov/FCW</a>, <a href="https://www.scworld.com/brief/national-park-service-resets-employee-passwords-following-security-incident">SC Media</a></li>
+<li>Brief Summary: Reuters says nearly 80 US government agencies, including NASA, DOE and the Patent Office, were hit after a recent Microsoft IIS/ASP.NET flaw ("NemesIIS") was disclosed. More than 300 organizations globally are reported as victims; severity is not yet established.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Contractors and partners that connect to affected agencies or run unpatched IIS servers are exposed.</li>
+<li>Sources: <a href="https://www.reuters.com/legal/government/us-space-energy-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-2026-12-14/">Reuters</a>, <a href="https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/">TechCrunch</a>, <a href="https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/">SecurityWeek</a></li>
 </ul>
-<p><strong>Samsung Electronics internal files stolen via cloud contractor — Investigating</strong></p>
+<p><strong>AJ Bell</strong></p>
 <ul>
-<li>Industry: Technology / Manufacturing</li>
-<li>Country / Location: South Korea (Seoul)</li>
-<li>Threat Actor: Unknown</li>
-<li>Date Reported: Dec 11–13, 2026</li>
-<li>Status: Investigating (Samsung has not confirmed size or contractor)</li>
-<li>Summary: Hackers reportedly compromised a South Korean contractor that manages a Samsung cloud work system and used its access rights to take thousands of internal files, estimated at tens of GB. No customer data is indicated so far.</li>
-<li>Supply chain / third-party risk: Contractor-based access; other clients of the same contractor could be exposed (not stated).</li>
-<li>Sources: <a href="https://tech-ish.com/2026/12/13/samsung-internal-files-hacked-cloud-contractor/">tech-ish</a></li>
+<li>Industry: Financial services (investment platform)</li>
+<li>Country / Location: United Kingdom</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 14, 2026</li>
+<li>Status: Confirmed</li>
+<li>Brief Summary: AJ Bell says customer data was accessed by an unauthorised third party. A limited number of clients are affected and no money was stolen. It follows a hack at rival Hargreaves Lansdown days earlier.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Possible exposure for advisers and firms using its platform; the platform route of access is not detailed.</li>
+<li>Sources: <a href="https://www.bbc.co.uk/news/articles/c63rgez27zp9o">BBC</a>, <a href="https://www.reuters.com/world/uk/uks-aj-bell-hit-by-customer-data-breach-2026-12-14/">Reuters</a></li>
 </ul>
-<p><strong>SOCRadar: AI-assisted ransomware group tied to US federal agency intrusion — Reported</strong></p>
+<p><strong>238 compromised FortiGate firewalls on a ransomware staging server</strong></p>
 <ul>
-<li>Industry: Government / Energy cooperatives / Healthcare</li>
-<li>Country / Location: United States (14 of 17 organizations)</li>
-<li>Threat Actor: Russian-speaking group linked to MetaEncryptor/LostTrust and Eclipse</li>
-<li>Date Reported: Dec 12, 2026</li>
+<li>Industry: Technology / network security</li>
+<li>Country / Location: Not stated (global)</li>
+<li>Threat Actor / Ransomware Group: Unknown (linked to the Contracon ransomware staging server)</li>
+<li>Date Reported: Dec 14, 2026</li>
 <li>Status: Investigating</li>
-<li>Summary: Researchers found operator records on 17 victims, including a US federal agency (internal access, source code theft, API certificate and private key compromised), three energy cooperatives and a healthcare services provider. The group tests malware against Microsoft Defender before deployment.</li>
-<li>Supply chain / third-party risk: Compromised API certificate/key at a federal agency could affect connected systems.</li>
-<li>Sources: <a href="https://www.cybersecurity-insiders.com/socradar-links-losttrust-ransomware-revival-to-eclipse-and-uncovers-ai-assisted-attacks-targeting-us-organizations/">Cybersecurity Insiders</a></li>
+<li>Brief Summary: Researchers found access details for 238 compromised FortiGate firewalls on a ransomware staging server.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Organizations behind those firewalls are at risk of ransomware.</li>
+<li>Sources: <a href="https://tech-insider.org/fortigate-238-compromised-firewalls-contracon-ransomware-staging-server/">tech-insider</a></li>
 </ul>
-<p><strong>Czech eRecept (state e-prescription system) suspected cyberattack — Resolved (service restored)</strong></p>
+<p><strong>Fortinet FortiManager/FortiAnalyzer CVE-2026-147577 (actively exploited)</strong></p>
 <ul>
-<li>Industry: Healthcare / Government</li>
-<li>Country / Location: Czech Republic</li>
-<li>Threat Actor: Unknown</li>
-<li>Date Reported: Dec 11–12, 2026</li>
-<li>Status: Resolved (service back; investigation of the suspected attack continues)</li>
-<li>Summary: SÚKL shut down eRecept and related services overnight over a suspected cyberattack and advised paper prescriptions; the system is working again.</li>
-<li>Supply chain / third-party risk: Pharmacy dispensing was disrupted nationally.</li>
-<li>Sources: <a href="https://sukl.gov.cz/dulezite-informace/podezreni-na-kyberneticky-utok-na-system-erecept/">SÚKL</a>, <a href="https://ct24.ceskatelevize.cz/clanek/domaci/sukl-kvuli-podezreni-na-kyberutok-odstavil-erecept-a-dalsi-sluzby-380418">ČT24</a></li>
+<li>Industry: Technology Providers</li>
+<li>Country / Location: Global (vendor HQ: United States, Sunnyvale, California)</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 10–14, 2026</li>
+<li>Status: Confirmed (exploited, in CISA KEV)</li>
+<li>Brief Summary: An authentication bypass in FortiManager and FortiAnalyzer is being exploited and is listed in CISA's KEV catalog.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: These tools manage many customer firewalls, so one compromise can reach many networks.</li>
+<li>Sources: <a href="https://www.ad-hoc-news.de/boerse/news/corporate-news/fortinet-stock-fortinet-warns-of-exploited-fortimanager-flaw/70671512">Fortinet warning</a></li>
 </ul>
 <h2>2. Notable Ransomware Victims</h2>
-<p>All entries are operator claims, not verified incidents.</p>
 <table>
 <thead>
 <tr>
@@ -85,118 +73,38 @@ footer{margin-top:2rem;border-top:1px solid #ddd;padding-top:.5rem;font-size:.85
 </thead>
 <tbody>
 <tr>
-<td>Dec 12–13</td>
-<td>Carvana Co.</td>
-<td>Retail (auto)</td>
-<td>Not stated</td>
-<td>Inception</td>
-<td>Claimed</td>
-<td>Group claims 1.8 TB of data with a Dec 15 deadline. <a href="https://ransomnews.com/ransomware-attacks-today/">Ransomnews</a></td>
+<td>Dec 14</td>
+<td>Akira ransomware network</td>
+<td>Cybercrime</td>
+<td>Global (arrest in Romania)</td>
+<td>Akira</td>
+<td>Resolved (disruption)</td>
+<td>The FBI and partners seized hundreds of servers and over $3M in crypto and made one arrest, an action against a group blamed for 1,800+ US attacks. <a href="https://www.cnn.com/2026/12/14/politics/fbi-busts-cyberattacks-schools-hospitals-banks">CNN</a></td>
 </tr>
 <tr>
-<td>Dec 12–13</td>
-<td>Arthrex</td>
-<td>Healthcare (medical devices)</td>
-<td>Not stated</td>
-<td>Inception</td>
+<td>Dec 14</td>
+<td>(27 victims listed today)</td>
+<td>Various</td>
+<td>Various</td>
+<td>Various</td>
 <td>Claimed</td>
-<td>Group claims 731 GB including patient and SSN-format data, deadline Dec 15. <a href="https://ransomnews.com/ransomware-attacks-today/">Ransomnews</a></td>
-</tr>
-<tr>
-<td>Dec 13</td>
-<td>Sasol</td>
-<td>Energy / Chemicals</td>
-<td>South Africa</td>
-<td>Scarlettgroup</td>
-<td>Claimed</td>
-<td>Listed on the group's leak site. <a href="https://ransomnews.com/ransomware-attacks-today/">Ransomnews</a></td>
-</tr>
-<tr>
-<td>Dec 13</td>
-<td>Yanfeng</td>
-<td>Automotive supplier</td>
-<td>China (Shanghai)</td>
-<td>Scarlettgroup</td>
-<td>Claimed</td>
-<td>Listed on the group's leak site. <a href="https://ransomnews.com/ransomware-attacks-today/">Ransomnews</a></td>
-</tr>
-<tr>
-<td>Dec 13</td>
-<td>Valmet Oyj</td>
-<td>Manufacturing</td>
-<td>Finland</td>
-<td>Falcon</td>
-<td>Claimed</td>
-<td>Listed on the group's leak site. <a href="https://ransomnews.com/ransomware-attacks-today/">Ransomnews</a></td>
-</tr>
-<tr>
-<td>Dec 13</td>
-<td>Mississippi Department of Transportation</td>
-<td>Government</td>
-<td>United States</td>
-<td>Pear</td>
-<td>Claimed</td>
-<td>Listed on the group's leak site. <a href="https://ransomnews.com/ransomware-attacks-today/">Ransomnews</a></td>
-</tr>
-<tr>
-<td>Dec 13</td>
-<td>Prophac</td>
-<td>Pharma wholesale</td>
-<td>Luxembourg</td>
-<td>M3rx</td>
-<td>Claimed</td>
-<td>Listed on the group's leak site. <a href="https://ransomnews.com/ransomware-attacks-today/">Ransomnews</a></td>
-</tr>
-<tr>
-<td>Dec 13</td>
-<td>Philippine grocery/food producer (unnamed)</td>
-<td>Food &amp; Agriculture</td>
-<td>Philippines</td>
-<td>Soul</td>
-<td>Claimed</td>
-<td>Deadline Dec 15. <a href="https://ransomnews.com/ransomware-attacks-today/">Ransomnews</a></td>
-</tr>
-<tr>
-<td>Dec 13</td>
-<td>Hampden-Sydney College</td>
-<td>Education</td>
-<td>Not stated</td>
-<td>Qilin</td>
-<td>Claimed</td>
-<td>Listed on the group's leak site. <a href="https://ransomnews.com/ransomware-attacks-today/">Ransomnews</a></td>
-</tr>
-<tr>
-<td>Dec 13</td>
-<td>Physician Billing Solutions</td>
-<td>Healthcare services</td>
-<td>Not stated</td>
-<td>Pear</td>
-<td>Claimed</td>
-<td>Listed on the group's leak site. <a href="https://ransomnews.com/ransomware-attacks-today/">Ransomnews</a></td>
-</tr>
-<tr>
-<td>Dec 12</td>
-<td>Charlie Crane Paris</td>
-<td>Retail</td>
-<td>France</td>
-<td>Alduin</td>
-<td>Claimed</td>
-<td>8.9 GB claimed. <a href="https://ransomnews.com/ransomware-attacks-today/">Ransomnews</a></td>
+<td>Named victims were not individually verified this run; see the leak-site tracker. <a href="https://ransomnews.com/ransomware-attacks-today/">Ransomnews</a></td>
 </tr>
 </tbody>
 </table>
 <h2>3. US federal agencies</h2>
+<p>Cyber incidents are in section 1. No non-cyber federal outages (FAA, IRS, SSA, VA etc.) were found in the sources checked.</p>
+<h2>5. Internet, cloud, SaaS and EDI</h2>
 <ul>
-<li>National Park Service and US Cyber Command incidents are in section 1 (cyber).</li>
-</ul>
-<h2>5. Internet and network outages, security/network firms, cloud and SaaS</h2>
-<ul>
-<li>Cloudflare — Global/Belgium: announced it will stop offering the 1.1.1.1 DNS resolver in Belgium on Jan 2, 2027 because of a Brussels court order; planned, upcoming. <a href="https://blog.cloudflare.com/1111-withdrawal-from-belgium/">Cloudflare Blog</a></li>
-<li>Cloudflare — Global: Dec 12 Workers/Queues degradation, resolved/unconfirmed; only scheduled colo maintenance Dec 16–18 shown. <a href="https://www.cloudflarestatus.com/history">Cloudflare Status</a></li>
-<li>Cleo (EDI VAN) — no new incidents in 7-day history; OCI status Normal Performance; Azure feed shows no active events; no large national internet outage found. Federal agencies checked: no ground stop or non-cyber outage found.</li>
+<li><strong>Microsoft Azure DNS</strong> – Global: intermittent DNS failures and connectivity problems for dependent services since about 8:33 AM CST. Microsoft saw signs of recovery at 9:46 AM CST. Status: ongoing (recovering). <a href="https://azure.status.microsoft/en-us/status/">Azure status</a>, <a href="https://www.gizmotimes.com/news/december-14-internet-outages-meta-azure/59905">GizmoTimes</a></li>
+<li><strong>Microsoft 365 (Europe)</strong> – Europe: unconfirmed X reports of M365 failures from about 7:20 AM CST. Status: ongoing (unverified). <a href="https://x.com/i/status/2132512285239210465">X</a></li>
+<li><strong>Cleo WebEDI (EDI VAN)</strong> – Global/US customers: partial outage affecting inbound and outbound document delivery, started 8:19 AM CST, which John was alerted to earlier. Cleo's latest updates say the transmission issue has been resolved and is being monitored, though the WebEDI component still showed partial outage at last check. Status: ongoing (monitoring). <a href="https://status.cleo.com/">Cleo status</a></li>
+<li><strong>Palau and Kiribati</strong> – partial national internet outages, about 11–12% of routed networks, since Dec 13. Status: ongoing. <a href="https://warnpoint.com/internet-outages">IODA via WARNPOINT</a></li>
+<li>Oracle Cloud (OCI), Google Cloud, Cloudflare (maintenance only) and Akamai: no issues found. AWS official feed could not be parsed; no AWS incident surfaced. Federal agencies checked and clear for non-cyber outages.</li>
 </ul>
 <h2>6. Status changes</h2>
 <ul>
-<li>Fortinet FortiManager/FortiAnalyzer CVE-2026-147577 and PAN-OS CVE-2026-0342 (Global): still actively exploited; CISA KEV federal deadlines Dec 13 and Dec 24 — ongoing, no change in status. <a href="https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog">CISA</a></li>
+<li><strong>Microsoft Azure Storage multi-region outage (Dec 13, Global)</strong>: ongoing → resolved, restored about 10:30 PM CST. <a href="https://www.geekwire.com/2026/microsoft-restores-azure-storage-after-outage-disrupts-flights-school-software-and-business-apps/">GeekWire</a></li>
+<li><strong>Meta (Facebook/Instagram/WhatsApp, Global)</strong>: ongoing → resolved per BBC. <a href="https://www.bbc.co.uk/news/articles/ckedq7xpxql7o">BBC</a></li>
 </ul></article>
 <footer>Each item links to its original source. <a href="https://papagiglio.github.io/internet-status-digest/archive.html">All past digests</a> · <a href="https://papagiglio.github.io/internet-status-digest/feed.xml">RSS</a> · <a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></footer></body></html>
