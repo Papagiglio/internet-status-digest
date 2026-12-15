@@ -1,7 +1,240 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>Internet &amp; Cloud Health Digest</title><link>https://papagiglio.github.io/internet-status-digest/</link><description>Daily digest of major internet, cloud, AI and EDI VAN outages and cyber incidents. Published around noon Central, plus major incident alerts as they happen.</description>
-<language>en-us</language><lastBuildDate>Mon, 14 Dec 2026 12:00:00 -0600</lastBuildDate><atom:link href="https://papagiglio.github.io/internet-status-digest/feed.xml" rel="self" type="application/rss+xml"/>
+<language>en-us</language><lastBuildDate>Tue, 15 Dec 2026 12:00:00 -0600</lastBuildDate><atom:link href="https://papagiglio.github.io/internet-status-digest/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Internet &amp; Cloud Health Digest — Dec 15, 2026</title><link>https://papagiglio.github.io/internet-status-digest/2026-12-15.html</link><guid isPermaLink="true">https://papagiglio.github.io/internet-status-digest/2026-12-15.html</guid>
+<pubDate>Tue, 15 Dec 2026 12:00:00 -0600</pubDate><description>Principal Financial Group (401(k) and retirement plans) – multi-day outage after cyber incident; RadNet / DeepHealth (diagnostic imaging); Atlas Copco Group; Trend Micro – NemesIIS data breach; CISA KEV additions: VMware vCenter Server CVE-2026-123903 and ONLYOFFICE Workspace CVE-2026-142119…</description><content:encoded><![CDATA[<h1>Internet &amp; Cloud Health Digest — Dec 15, 2026 (noon CST)</h1>
+<p>Source: Scout run 2026-12-15-1045.md, plus live checks (Cleo, OCI, Azure, vendor status pages, CISA KEV, ransomware.live, BleepingComputer, The Record, SecurityWeek, BlueVoyant, news searches)</p>
+<h2>1. Cyber incidents</h2>
+<p><strong>Principal Financial Group (401(k) and retirement plans) – multi-day outage after cyber incident</strong></p>
+<ul>
+<li>Industry: Financial services (retirement plan recordkeeper, large B2B footprint)</li>
+<li>Country / Location: United States</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 10–15, 2026 (suspicious activity found late Dec 2)</li>
+<li>Status: Investigating</li>
+<li>Brief Summary: Principal took its customer-facing systems offline on Dec 3 and many retirement-plan participants still cannot log in, move investments or request loans or distributions. Principal says savings are secure and has not said whether personal data was involved; TechCrunch says access is still disrupted today.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Employers that use Principal for their 401(k) plans have had to tell workers about blackout periods and disrupted payroll-linked retirement services.</li>
+<li>Sources: <a href="https://www.reuters.com/business/principal-financial-outage-disrupts-retirement-plan-access-several-companies-2026-12-10/">Reuters</a>, <a href="https://www.cnn.com/2026/12/11/investing/millions-of-customers-locked-out-of-their-savings-after-service-disruption-at-401-k-investment-firm">CNN</a>, <a href="https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/">TechCrunch</a></li>
+</ul>
+<p><strong>RadNet / DeepHealth (diagnostic imaging)</strong></p>
+<ul>
+<li>Industry: Healthcare</li>
+<li>Country / Location: United States (Chicago-based; DeepHealth operates in about 50 countries)</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 15, 2026 (SEC filing)</li>
+<li>Status: Investigating</li>
+<li>Brief Summary: RadNet disclosed three intrusions (October, November and December) that it says likely exposed patient data, including an eRAD software flaw and a third-party integration server. The December attack on DeepHealth's cloud environment forced services offline and interrupted some clinical and workflow operations at RadNet centers and for a limited set of DeepHealth customers.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: DeepHealth customers and hospitals that use eRAD data exchange are exposed; patient counts were not disclosed.</li>
+<li>Sources: <a href="https://therecord.media/radnet-radiology-company-reports-cyberattacks">The Record</a></li>
+</ul>
+<p><strong>Atlas Copco Group</strong></p>
+<ul>
+<li>Industry: Manufacturing (industrial equipment)</li>
+<li>Country / Location: Sweden (Nacka, group headquarters)</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 14, 2026 (about 12:00 AM CST)</li>
+<li>Status: Investigating (ongoing)</li>
+<li>Brief Summary: Atlas Copco detected an ongoing cyber incident and temporarily disconnected its internet-facing applications while it remediates. It has not said what was affected, whether data was taken, or when applications return.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Customers and distributors that rely on its online ordering and parts applications may see delays; no OT or production impact has been stated.</li>
+<li>Sources: <a href="https://news.cision.com/atlas-copco/r/cyber-security-incident-remediation-actions-have-been-activated,c4436325">Atlas Copco press release</a>, <a href="https://www.ervik.as/news/akira-takedown-uk-fsb-center-16-woolworths-atlas-copco-apexx-airlines-nemesiis-2026-12-15">ervik.as</a></li>
+</ul>
+<p><strong>Trend Micro – NemesIIS data breach</strong></p>
+<ul>
+<li>Industry: Technology Providers (cybersecurity vendor)</li>
+<li>Country / Location: Not stated (notice published on its Japanese site; global company)</li>
+<li>Threat Actor / Ransomware Group: Unknown (exploited the Microsoft IIS "NemesIIS" flaw, CVE-2026-142748)</li>
+<li>Date Reported: Dec 15, 2026</li>
+<li>Status: Confirmed</li>
+<li>Brief Summary: Trend Micro says attackers used the NemesIIS flaw to steal partner-portal data from one IIS server, including names, company names, emails, usernames and portal passwords. It reset the passwords, has seen no unauthorized logins and is notifying customers.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Trend Micro partners and resellers face phishing and credential-reuse risk; the number of people affected was not stated.</li>
+<li>Sources: <a href="https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/">BleepingComputer</a></li>
+</ul>
+<p><strong>CISA KEV additions: VMware vCenter Server CVE-2026-123903 and ONLYOFFICE Workspace CVE-2026-142119 (actively exploited)</strong></p>
+<ul>
+<li>Industry: Technology Providers</li>
+<li>Country / Location: Global</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 15, 2026</li>
+<li>Status: Confirmed (exploited, added to CISA KEV)</li>
+<li>Brief Summary: CISA added a vCenter authentication bypass in the vmdir service, which can let an unauthenticated attacker create admin accounts, and an ONLYOFFICE Workspace ViewState flaw that allows remote command execution on Linux/Mono deployments. Both are listed as exploited in the wild.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: vCenter controls whole virtualization estates, and hosting or managed-service providers running either product could expose many customers.</li>
+<li>Sources: <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV catalog</a></li>
+</ul>
+<p><strong>MetLife (and Athene) – customer data stolen</strong></p>
+<ul>
+<li>Industry: Financial services (insurance and employee benefits)</li>
+<li>Country / Location: United States</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 15, 2026 (attack Nov 18)</li>
+<li>Status: Confirmed</li>
+<li>Brief Summary: MetLife told the SEC that hackers exposed information in its U.S. group benefits portal during a Nov 18 cyberattack; the data types and number of people are not stated. TechCrunch also notes insurer Athene said Monday that hackers stole personal data of a "substantial number" of people using AI hacking tools.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Employers that offer MetLife group benefits may see employee data exposed.</li>
+<li>Sources: <a href="https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/">TechCrunch</a></li>
+</ul>
+<p><strong>Deloitte (US firm) – employee payroll records</strong></p>
+<ul>
+<li>Industry: Professional services (audit and consulting)</li>
+<li>Country / Location: United States</li>
+<li>Threat Actor / Ransomware Group: Unknown (no group has claimed it)</li>
+<li>Date Reported: Dec 11–14, 2026 (incident Sept 21)</li>
+<li>Status: Confirmed</li>
+<li>Brief Summary: Deloitte notified US staff that an unauthorized party accessed payroll records with names, Social Security numbers, birth dates, bank account details and pay data. The firm says no client systems were affected and it has found no sign the data was leaked.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Deloitte serves about 90% of the Fortune 500, but it says only internal personnel data was involved.</li>
+<li>Sources: <a href="https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/">BleepingComputer</a></li>
+</ul>
+<p><strong>Barnes &amp; Noble – via reviews vendor Yotpo</strong></p>
+<ul>
+<li>Industry: Retail</li>
+<li>Country / Location: United States</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 14, 2026</li>
+<li>Status: Confirmed</li>
+<li>Brief Summary: Barnes &amp; Noble warned customers that Yotpo, the vendor behind reviews on bn.com and papersource.com, suffered a breach exposing names, email addresses and in some cases phone and order details. Payment data was not included, and it took its Barnes &amp; Noble Press site offline.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Other retailers that use Yotpo could be affected; the number of customers was not stated.</li>
+<li>Sources: <a href="https://cyberexperts.com/2026-12-15-big-names-one-bad-week-trezor-deloitte-travelodge-aj-bell-medcom/">CyberExperts</a></li>
+</ul>
+<p><strong>UK energy company – attributed to Russia's FSB Center 16</strong></p>
+<ul>
+<li>Industry: Energy</li>
+<li>Country / Location: United Kingdom (company not named)</li>
+<li>Threat Actor / Ransomware Group: Russia's FSB Center 16 (UK government attribution; Kremlin denies)</li>
+<li>Date Reported: Dec 14, 2026</li>
+<li>Status: Confirmed (attribution)</li>
+<li>Brief Summary: The UK says the FSB unit was "almost certainly" behind a June cyberattack on a British energy company and sanctioned it. The government says UK energy supply was never threatened.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Energy operators and their remote-access and vendor paths are named as continuing targets.</li>
+<li>Sources: <a href="https://www.ervik.as/news/akira-takedown-uk-fsb-center-16-woolworths-atlas-copco-apexx-airlines-nemesiis-2026-12-15">ervik.as</a>, <a href="https://cyberexperts.com/2026-12-15/">CyberExperts</a></li>
+</ul>
+<h2>2. Notable Ransomware Victims</h2>
+<p>All entries are leak-site claims and are unverified unless noted.</p>
+<table>
+<thead>
+<tr>
+<th>Day</th>
+<th>Organization</th>
+<th>Industry</th>
+<th>Country / Location</th>
+<th>Group</th>
+<th>Status</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dec 14</td>
+<td>Gucci, Prada Group, Loro Piana, Brunello Cucinelli, Fannie Mae</td>
+<td>Retail / Financial services</td>
+<td>Italy; United States</td>
+<td>Emperador</td>
+<td>Claimed</td>
+<td>Emperador listed all five (about 20 MB of web-app data, $1.825M total demanded) and none of the companies has responded. <a href="https://ransomnews.com/gucci-prada-fannie-mae-emperador-claims-2026/">Ransomnews</a></td>
+</tr>
+<tr>
+<td>Dec 15</td>
+<td>State of Alberta</td>
+<td>Government</td>
+<td>Canada (Alberta)</td>
+<td>Azur</td>
+<td>Claimed (government says no evidence of breach)</td>
+<td>Hackers threatened to release data, and Alberta says it has found no evidence of a breach. <a href="https://www.westernstandard.news/alberta/alberta-government-says-no-evidence-of-breach-after-hackers-threaten-data-release/79561">Western Standard</a></td>
+</tr>
+<tr>
+<td>Dec 15</td>
+<td>Fives Group</td>
+<td>Manufacturing</td>
+<td>France</td>
+<td>Takahashi</td>
+<td>Claimed</td>
+<td>The industrial engineering group was listed on the leak site early Dec 15. <a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 15</td>
+<td>Brillio</td>
+<td>Technology (IT services)</td>
+<td>United States</td>
+<td>Takahashi</td>
+<td>Claimed</td>
+<td>The IT services firm was listed alongside Fives Group on Dec 15. <a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 14</td>
+<td>FusionConnect; William Blair &amp; Company</td>
+<td>Technology / Financial services</td>
+<td>United States</td>
+<td>Handsome Boy Hacking Club</td>
+<td>Claimed</td>
+<td>Both were listed within a minute of each other late on Dec 14. <a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 14</td>
+<td>Mortenson</td>
+<td>Construction</td>
+<td>United States</td>
+<td>iah6477</td>
+<td>Claimed</td>
+<td>The construction contractor was listed on Dec 14. <a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 14</td>
+<td>World Freight Company</td>
+<td>Logistics &amp; Transportation</td>
+<td>Not stated</td>
+<td>Qilin</td>
+<td>Claimed</td>
+<td>A freight company was added to Qilin's leak site on Dec 14. <a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 14</td>
+<td>360 Behavioral Health</td>
+<td>Healthcare</td>
+<td>United States</td>
+<td>Sub-Rosa</td>
+<td>Claimed</td>
+<td>A behavioral health provider was listed on Dec 14. <a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 14</td>
+<td>Synlab</td>
+<td>Healthcare (diagnostic labs)</td>
+<td>Germany</td>
+<td>2027 Dataleaks</td>
+<td>Claimed</td>
+<td>The lab group was among a batch of professional-services and healthcare victims listed by this group. <a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 14</td>
+<td>Hanssak, ICOMER Technology, Shinwoo Eng, Doowon, KCC Information &amp; Communication</td>
+<td>Manufacturing / Technology</td>
+<td>South Korea</td>
+<td>MetaEncryptor</td>
+<td>Claimed</td>
+<td>Five South Korean manufacturers and IT firms were listed together on Dec 14. <a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 14</td>
+<td>Nelson Mullins Riley &amp; Scarborough</td>
+<td>Legal services</td>
+<td>United States</td>
+<td>Syntax</td>
+<td>Claimed</td>
+<td>The large law firm was listed on Dec 14. <a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+</tbody>
+</table>
+<h2>3. Internet, cloud, SaaS and EDI</h2>
+<ul>
+<li><strong>Akamai Bot Manager Premier</strong> – Global: telemetry issues after a deployment that Akamai rolled back around 10:48 AM CST Dec 14; service is resuming normally. Status: ongoing (monitoring). <a href="https://stspg.io/bmw9f2n87vp9">Akamai status</a></li>
+<li><strong>Cloudflare AI Gateway</strong> – Global: requests to Meta models through unified billing return 503 errors since about 10:23 AM CST today. Status: ongoing (investigating, minor). <a href="https://www.cloudflarestatus.com/incidents/v7x1svm4k0n6">Cloudflare status</a></li>
+<li><strong>Eritrea and Guinea-Bissau</strong> – national: partial internet outages with about 13% and 11% of routed networks down since about 3:00 PM CST Dec 13 (Palau and Kiribati, reported yesterday, continue). Status: ongoing. <a href="https://warnpoint.com/internet-outages">IODA via WARNPOINT</a></li>
+<li>All clear: OCI (Normal Performance), Google Cloud (nothing active), Azure (RSS empty), Anthropic, GitHub, Mistral, Perplexity, TrueCommerce and SPS Commerce operational; OpenText shows only its long-running Middle East ME22 outage. No AWS incident found. Federal agencies checked and clear: no nationwide FAA ground stop and no shutdown, since a funding extension was signed Dec 11. BlueVoyant had no new dated posts. Not reachable this run: xAI, Zscaler, CrowdStrike, DiCentral and Descartes status pages.</li>
+</ul>
+<h2>4. Status changes</h2>
+<ul>
+<li><strong>Cleo WebEDI partial outage (incident hxdfgj2xlhzy; Global/US customers)</strong>: ongoing (monitoring) → resolved, marked resolved at 7:01 AM CST Dec 15. <a href="https://status.cleo.com/">Cleo status</a></li>
+<li><strong>Microsoft Azure DNS (West Europe, Dec 14)</strong>: ongoing → mitigated; Azure says resolvers failed intermittently between about 4:55 and 10:00 AM CST, mainly in West Europe. <a href="https://azure.status.microsoft/en-us/status/history/">Azure status history</a></li>
+<li><strong>Microsoft 365 Europe (Dec 14, incident MO1591835)</strong>: unverified X reports → confirmed and resolved at 11:37 AM CST Dec 14, caused by the same Azure DNS issue; Teams, SharePoint, OneDrive and Office for the web were affected. <a href="https://appdevelopermagazine.com/microsoft-365-outage-hits-west-europe/">App Developer Magazine</a>, <a href="https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/">TechCrunch</a></li>
+<li><strong>NemesIIS attacks on US government servers (United States)</strong>: investigating → still investigating, with Infrawatch reporting an AI agent planted web shells on 81 US government servers in under 13 hours and gained full control of 31; Trend Micro is now a confirmed victim (section 1). <a href="https://cyberexperts.com/2026-12-15/">CyberExperts</a></li>
+</ul>]]></content:encoded></item>
 <item><title>Internet &amp; Cloud Health Digest — Dec 14, 2026</title><link>https://papagiglio.github.io/internet-status-digest/2026-12-14.html</link><guid isPermaLink="true">https://papagiglio.github.io/internet-status-digest/2026-12-14.html</guid>
 <pubDate>Mon, 14 Dec 2026 12:00:00 -0600</pubDate><description>US federal agencies (NASA, Dept. of Energy, Patent Office, ~80 agencies) – AI-driven NemesIIS hacking wave; AJ Bell; 238 compromised FortiGate firewalls on a ransomware staging server; Fortinet FortiManager/FortiAnalyzer CVE-2026-147577 (actively exploited); Microsoft Azure DNS – Global:…</description><content:encoded><![CDATA[<h1>Internet &amp; Cloud Health Digest — Dec 14, 2026 (noon CST)</h1>
 <p>Source: Scout run 2026-12-14-1033.md, plus live web checks (Cleo status, news searches)</p>
@@ -4854,6 +5087,4 @@ Past 24 hours (approx. noon Nov 7 → noon Nov 8 CST)</p>
 <li>University Hospitals Cleveland went from websites and MyChart down (Oct 29 alert; incident detected Oct 22) to MyChart restored on Nov 7. Some portal features remain limited, and new test results may be delayed while data is reconciled. <a href="https://www.cleveland19.com/2026/11/07/mychart-back-online-university-hospitals-after-cybersecurity-incident/">Cleveland19</a>, <a href="https://www.wkyc.com/article/news/health/mychart-back-online-university-hospitals-patients-cybersecurity-incident/95-6af8caac-1641-4090-807c-640fb2112aae">WKYC</a></li>
 <li>Chainalysis went from a phased restore of KYT and Address Screening (Nov 6 digest; Reactor still offline) to Reactor, KYT (UI and API), and Address Screening back online as of about 12:50 p.m. CST Saturday, with customers asked to reconnect through trusted-IP allowlists. <a href="https://www.chainalysis.com/blog/security-incident-october-30/">Chainalysis update</a></li>
 </ul>]]></content:encoded></item>
-<item><title>Alert: Iris Ohyama: Iris Plaza cloud breach exposes data of up to 7.7M customers (Ongoing)</title><link>https://papagiglio.github.io/internet-status-digest/alerts/2026-11-08-1000-iris-ohyama-iris-plaza-cloud-breach-exposes-data-o.html</link><guid isPermaLink="true">https://papagiglio.github.io/internet-status-digest/alerts/2026-11-08-1000-iris-ohyama-iris-plaza-cloud-breach-exposes-data-o.html</guid>
-<pubDate>Sun, 08 Nov 2026 10:00:37 -0600</pubDate><description>Japanese household-goods manufacturer Iris Ohyama says unauthorized access to a third-party cloud service behind its Iris Plaza online store may have exposed names, addresses, phone numbers, emails, birth dates and encrypted passwords for up to 7.7 million people. Status: Ongoing.</description><content:encoded><![CDATA[<p><strong>Iris Ohyama: Iris Plaza cloud breach exposes data of up to 7.7M customers</strong></p><p>Japanese household-goods manufacturer Iris Ohyama says unauthorized access to a third-party cloud service behind its Iris Plaza online store may have exposed names, addresses, phone numbers, emails, birth dates and encrypted passwords for up to 7.7 million people.</p><ul><li>Status: Ongoing</li><li>Source: <a href="https://www.bleepingcomputer.com/news/security/iris-ohyama-data-cloud-breach-exposes-info-of-77-million-customers/">BleepingComputer</a></li><li>Alert time: Nov 8, 2026 10:00 AM CST</li></ul>]]></content:encoded></item>
 </channel></rss>
