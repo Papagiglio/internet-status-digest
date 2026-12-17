@@ -1,7 +1,291 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>Internet &amp; Cloud Health Digest</title><link>https://papagiglio.github.io/internet-status-digest/</link><description>Daily digest of major internet, cloud, AI and EDI VAN outages and cyber incidents. Published around noon Central, plus major incident alerts as they happen.</description>
-<language>en-us</language><lastBuildDate>Wed, 16 Dec 2026 12:00:00 -0600</lastBuildDate><atom:link href="https://papagiglio.github.io/internet-status-digest/feed.xml" rel="self" type="application/rss+xml"/>
+<language>en-us</language><lastBuildDate>Thu, 17 Dec 2026 12:00:00 -0600</lastBuildDate><atom:link href="https://papagiglio.github.io/internet-status-digest/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Internet &amp; Cloud Health Digest — Dec 17, 2026</title><link>https://papagiglio.github.io/internet-status-digest/2026-12-17.html</link><guid isPermaLink="true">https://papagiglio.github.io/internet-status-digest/2026-12-17.html</guid>
+<pubDate>Thu, 17 Dec 2026 12:00:00 -0600</pubDate><description>Cisco Secure Firewall ASA/FTD CVE-2026-131524 – CVSS 10.0 VPN flaw exploited in the wild; Barracuda Email Security Gateway CVE-2026-151754 – exploited to take root and erase logs; Mercor – AI training-data supplier hit by cyberattack; Anthropic suspends work with it; Julia programming language – CI…</description><content:encoded><![CDATA[<h1>Internet &amp; Cloud Health Digest — Dec 17, 2026 (noon CST)</h1>
+<p>Source: Scout run 2026-12-17-1030.md, plus live checks (Cleo, OCI, Azure, Microsoft 365, cloud and EDI status pages, CISA KEV, ransomware.live, The Record, The Hacker News, BlueVoyant, news searches)</p>
+<h2>1. Cyber incidents</h2>
+<p><strong>Cisco Secure Firewall ASA/FTD CVE-2026-131524 – CVSS 10.0 VPN flaw exploited in the wild</strong></p>
+<ul>
+<li>Industry: Technology Providers (network security)</li>
+<li>Country / Location: Global (Cisco HQ: United States, San Jose, California)</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 16, 2026</li>
+<li>Status: Confirmed (exploited; in CISA KEV, federal deadline Dec 19)</li>
+<li>Brief Summary: Cisco disclosed that this heap buffer overflow in the VPN web server of ASA and FTD firewalls, which lets a remote attacker with no login run code as root or crash the device, has been exploited in attacks Cisco learned of in November. The fix shipped in September hardening releases, but four other VPN flaws disclosed at the same time need the newer updates.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: ASA/FTD firewalls terminate remote-access VPNs for many enterprises, so a compromised device can expose internal networks.</li>
+<li>Sources: <a href="https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html">The Hacker News</a>, <a href="https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV">Cisco advisory</a></li>
+</ul>
+<p><strong>Barracuda Email Security Gateway CVE-2026-151754 – exploited to take root and erase logs</strong></p>
+<ul>
+<li>Industry: Technology Providers (email security)</li>
+<li>Country / Location: Global (Barracuda HQ: United States, Campbell, California)</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 16–17, 2026</li>
+<li>Status: Confirmed (exploited; CISA added it to KEV Dec 17, federal deadline Dec 20)</li>
+<li>Brief Summary: Barracuda says attackers exploited this unauthenticated command-injection flaw (CVSS 9.2) on a "limited number" of ESG appliances to gain root, install persistent files and remove log entries. A patch (BNSF-40690) was pushed automatically to appliances with auto-patching; Barracuda has not said whether email or credentials were reached.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: ESG appliances filter organizations' inbound and outbound email, so a compromised gateway could expose mail traffic.</li>
+<li>Sources: <a href="https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html">The Hacker News</a>, <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV</a></li>
+</ul>
+<p><strong>Mercor – AI training-data supplier hit by cyberattack; Anthropic suspends work with it</strong></p>
+<ul>
+<li>Industry: Technology Providers (AI training data)</li>
+<li>Country / Location: United States</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 16, 2026</li>
+<li>Status: Investigating</li>
+<li>Brief Summary: Forbes reports Mercor, which supplies expert data used to train AI models, was hit by a major cyberattack in late November that potentially affected customers including OpenAI and Google, and that Anthropic has now suspended work with Mercor. Anthropic says it has no evidence its models or customer data were accessed, and the nature of the attack is unknown.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: High. Mercor works with major AI labs, and Google had already paused its work with the startup; this would be Mercor's second reported breach this year.</li>
+<li>Sources: <a href="https://www.channelnewsasia.com/business/anthropic-halts-work-ai-data-startup-mercor-after-cyberattack-forbes-reports-6722026">Reuters via CNA</a></li>
+</ul>
+<p><strong>Julia programming language – CI secrets stolen, including AWS keys and PyPI tokens</strong></p>
+<ul>
+<li>Industry: Technology Providers (open-source software supply chain)</li>
+<li>Country / Location: Not stated</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 16, 2026</li>
+<li>Status: Confirmed (access mitigated)</li>
+<li>Brief Summary: Attackers stole live secrets from the CI systems that build and ship Julia, including four AWS access keys and two PyPI publishing tokens, after a CI sealing key compromised in May was reused and leaked again. Maintainers say the access is mitigated, they found no tampered artifacts or malicious releases, and users do not need to act, though gaps in logging mean some theft cannot be ruled out.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Julia reports more than 100 million downloads, so compromise of its build or publishing credentials could have reached downstream users; this is the project's second CI secrets compromise this year.</li>
+<li>Sources: <a href="https://thehackernews.com/2026/12/hackers-breach-julia-programming.html">The Hacker News</a></li>
+</ul>
+<p><strong>Drupal core JSON:API CVE-2026-154269 – exploited to expose restricted site data</strong></p>
+<ul>
+<li>Industry: Technology Providers (web content management)</li>
+<li>Country / Location: Global</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 16, 2026</li>
+<li>Status: Confirmed (exploited; CISA added it to KEV Dec 17, federal deadline Dec 20)</li>
+<li>Brief Summary: Drupal says attackers are exploiting insufficient access checks in its core JSON:API module to read some data that should not be public, without logging in. Fixes are out for supported branches and, as a one-off, for end-of-life Drupal 10; Drupal has not said how many sites were attacked or what data was taken.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Drupal runs many government, university and business websites, so exposed restricted content could include non-public records.</li>
+<li>Sources: <a href="https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html">The Hacker News</a>, <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV</a></li>
+</ul>
+<p><strong>Frontier Airlines – 742,000 booking records, some with full card data, found on exposed attacker server</strong></p>
+<ul>
+<li>Industry: Logistics &amp; Transportation (airline)</li>
+<li>Country / Location: United States</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 16, 2026</li>
+<li>Status: Claimed (researcher findings; Frontier has not confirmed)</li>
+<li>Brief Summary: Cybernews researchers found an exposed attacker server holding more than 742,000 Frontier booking records from 2018 to September 2026, some with passenger names, contact details, travel routes and full payment-card information. They linked the attacker's methods to weaknesses in an older version of Frontier's Umbraco CMS and disclosed the findings to Frontier on Oct 2.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Exposed card and travel data raises fraud and targeted-scam risk for passengers.</li>
+<li>Sources: <a href="https://cybernews.com/security/frontier-airlines-booking-records-payment-card-exposure/">Cybernews</a></li>
+</ul>
+<p><strong>Get Covered Illinois (via vendor Vimo) – 63,126 residents' data exposed in marketplace attack</strong></p>
+<ul>
+<li>Industry: Healthcare (health insurance marketplace) / Government (state)</li>
+<li>Country / Location: United States, Illinois</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 16, 2026</li>
+<li>Status: Confirmed</li>
+<li>Brief Summary: Get Covered Illinois says the personal information of 63,126 residents was potentially exposed in the Dec 10 cyberattack on the state's Affordable Care Act marketplace, whose enrollment vendor Vimo saw the issue across multiple states and shut the platform down. Affected people were notified and offered free credit monitoring.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: The breach came through a software vendor used by marketplaces in multiple states, pointing to shared vendor risk.</li>
+<li>Sources: <a href="https://chicago.suntimes.com/crime/2026/12/16/personal-information-of-63k-illinois-residents-exposed-in-health-insurance-marketplace-cyberattack">Chicago Sun-Times</a>, <a href="https://getcovered.illinois.gov/latest-news/release-1216202611.html">Get Covered Illinois</a></li>
+</ul>
+<p><strong>Resy (American Express) – reservation platform taken offline after "suspicious activity"</strong></p>
+<ul>
+<li>Industry: Technology Providers (restaurant reservations and hospitality software)</li>
+<li>Country / Location: United States</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 16, 2026</li>
+<li>Status: Confirmed (service restored Dec 17)</li>
+<li>Brief Summary: Resy took its app, website and restaurant software offline early Dec 16 after detecting suspicious activity, leaving restaurants to manage bookings on paper for about a day. Resy says services have been restored, with restaurants back on ResyOS and diners able to book again, but has not given details of the incident.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Restaurants that rely on Resy lost access to reservations and floor plans during the outage.</li>
+<li>Sources: <a href="https://blog.resy.com/newsroom/resy-service-update/">Resy service update</a>, <a href="https://www.eater.com/news/1010292/resy-is-back-after-major-service-outage">Eater</a></li>
+</ul>
+<p><strong>OMEGA – customer order data accessed through a third-party payment module</strong></p>
+<ul>
+<li>Industry: Retail (luxury goods)</li>
+<li>Country / Location: Switzerland</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 16, 2026</li>
+<li>Status: Confirmed</li>
+<li>Brief Summary: OMEGA says attackers exploited a vulnerability in a third-party module connecting its online store to payment providers and accessed data on orders placed between 2017 and 2021, including names, emails, phone numbers and purchase amounts. No card details, bank information or passwords were compromised, and OMEGA shut its online store while fixing the flaw.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Another breach traced to a third-party component; exposed contact data raises phishing risk for customers.</li>
+<li>Sources: <a href="https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/">BleepingComputer</a></li>
+</ul>
+<p><strong>Hostelworld – guest booking data exposed in Dec 10 breach</strong></p>
+<ul>
+<li>Industry: Logistics &amp; Transportation (travel booking)</li>
+<li>Country / Location: Ireland, Dublin</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 16, 2026</li>
+<li>Status: Confirmed</li>
+<li>Brief Summary: Hostelworld is notifying guests that a Dec 10 breach exposed booking information such as names, emails, phone numbers, booking dates and properties, but no passwords or payment details. Since Dec 12, users have reported scam WhatsApp messages about upcoming trips that ask for payment information.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Exposed booking details are already being used for phishing aimed at travelers.</li>
+<li>Sources: <a href="https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/">BleepingComputer</a></li>
+</ul>
+<h2>2. Notable Ransomware Victims</h2>
+<p>All entries are leak-site claims and are unverified unless noted.</p>
+<table>
+<thead>
+<tr>
+<th>Day</th>
+<th>Organization</th>
+<th>Industry</th>
+<th>Country / Location</th>
+<th>Group</th>
+<th>Status</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dec 17</td>
+<td>Stanley Black &amp; Decker</td>
+<td>Manufacturing (tools)</td>
+<td>United States</td>
+<td>Redwire</td>
+<td>Claimed</td>
+<td>Redwire listed the toolmaker and reportedly claims 9.2 million customer records. <a href="https://www.ransomware.live/id/U3RhbmxleSBCbGFjayAmIERlY2tlckBSZWR3aXJl">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 17</td>
+<td>Intel</td>
+<td>Technology (semiconductors)</td>
+<td>United States</td>
+<td>The Gentlemen</td>
+<td>Claimed</td>
+<td>Intel was among 26 organizations The Gentlemen added to its leak site. <a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 17</td>
+<td>Vale</td>
+<td>Mining / Manufacturing</td>
+<td>Brazil</td>
+<td>The Gentlemen</td>
+<td>Claimed</td>
+<td>The group claims 1.1 TB of data from the mining giant. <a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 17</td>
+<td>SAS Institute</td>
+<td>Technology (analytics software)</td>
+<td>United States</td>
+<td>The Gentlemen</td>
+<td>Claimed</td>
+<td>The group claims 662 GB from the analytics software maker. <a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 17</td>
+<td>Digital Realty</td>
+<td>Technology (data centers)</td>
+<td>United States</td>
+<td>The Gentlemen</td>
+<td>Claimed</td>
+<td>The group claims 1.1 TB from the data-center operator. <a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 17</td>
+<td>Cemex</td>
+<td>Manufacturing (cement, building materials)</td>
+<td>Mexico</td>
+<td>The Gentlemen</td>
+<td>Claimed</td>
+<td>The group claims 3.9 million files from the cement multinational. <a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 17</td>
+<td>Coca-Cola Beverages Florida</td>
+<td>Food &amp; Beverage (bottler)</td>
+<td>United States, Florida</td>
+<td>The Gentlemen</td>
+<td>Claimed</td>
+<td>The listing names Coca-Cola but points to the independent bottler's site, and the group claims 375 GB. <a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 17</td>
+<td>Advantech</td>
+<td>Technology / Manufacturing (industrial IoT)</td>
+<td>Taiwan</td>
+<td>The Gentlemen</td>
+<td>Claimed</td>
+<td>The group claims 1 TB from the industrial computing maker. <a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 17</td>
+<td>Bahri (National Shipping Company of Saudi Arabia)</td>
+<td>Logistics &amp; Transportation (shipping)</td>
+<td>Saudi Arabia</td>
+<td>The Gentlemen</td>
+<td>Claimed</td>
+<td>The group claims 1.1 TB from the state-owned shipping company. <a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 17</td>
+<td>ABIOMED</td>
+<td>Healthcare (medical devices)</td>
+<td>United States</td>
+<td>The Gentlemen</td>
+<td>Claimed</td>
+<td>The group claims 516 GB from the heart-pump maker. <a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 17</td>
+<td>Grifols</td>
+<td>Healthcare (plasma / biopharma)</td>
+<td>Spain</td>
+<td>Vortex</td>
+<td>Claimed</td>
+<td>Vortex listed the plasma and biopharma company with a Dec 20 deadline. <a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 17</td>
+<td>Aspire Lifestyles</td>
+<td>Technology / consumer services (concierge and loyalty)</td>
+<td>United States</td>
+<td>N0n</td>
+<td>Claimed</td>
+<td>N0n claims about 85.8 million member records with names and home addresses. <a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 17</td>
+<td>ASSA ABLOY Level</td>
+<td>Manufacturing (locks and access hardware)</td>
+<td>Sweden</td>
+<td>MedusaLocker</td>
+<td>Claimed</td>
+<td>The lock maker's entry says the data is being prepared for publication. <a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 17</td>
+<td>Digitec Galaxus</td>
+<td>Retail (online electronics)</td>
+<td>Switzerland</td>
+<td>Syntax</td>
+<td>Claimed</td>
+<td>The group claims more than 450,000 records from the Swiss online retailer. <a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 16</td>
+<td>Maryland Attorney General</td>
+<td>Government (state)</td>
+<td>United States, Maryland</td>
+<td>2027 Dataleaks</td>
+<td>Claimed</td>
+<td>The leak site posted an archive it says includes thousands of claim records. <a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+</tbody>
+</table>
+<h2>3. Internet, cloud, SaaS and EDI</h2>
+<ul>
+<li><strong>Cloudflare "Increased HTTP Response Times"</strong> – Global (multiple data centers): from 11:15 AM CST today, some HTTP requests are slower and visitors may see intermittent slow loading. Status: ongoing (investigating, minor). <a href="https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5">Cloudflare status</a></li>
+<li><strong>Cloudflare "Network Performance Issues in Asia Pacific"</strong> – Asia Pacific: network performance degradation from 6:29 AM CST today; a fix was implemented at 6:52 AM CST. Status: ongoing (monitoring, minor). <a href="https://www.cloudflarestatus.com/incidents/yjleq6nkou95">Cloudflare status</a></li>
+<li><strong>Microsoft 365 sign-in issue (MO1596765)</strong> – Global, including Europe: from 2:18 AM CST today, some users hit repeated login prompts or HTTP 503 errors. Status: resolved; Microsoft said service was fully restored at 7:31 AM CST. <a href="https://x.com/MSFT365Status/status/2133555761158508612">Microsoft 365 Status on X</a></li>
+<li><strong>Akamai "CPS Issues for DV certificates"</strong> – Global: customers could not provision, deploy or validate DV certificates from about 10:15 AM CST Dec 16. Status: resolved; Akamai marked it resolved at 9:30 AM CST today. <a href="https://www.akamaistatus.com/incidents/xnw2thqvw520">Akamai status</a></li>
+<li><strong>T-Mobile outage</strong> – United States, Washington, D.C., Maryland and Northern Virginia: phones were stuck on SOS and Mint, Metro and T-Mobile Home Internet users were also affected from about 11:07 PM CST Dec 16; T-Mobile gave no cause. Status: resolved by about 1:01 AM CST Dec 17. <a href="https://rollingout.com/2026/12/17/t-mobile-outage-dc-sos-phones-credit/">Rolling Out</a></li>
+<li><strong>Charles Schwab thinkorswim desktop</strong> – United States: offline since the morning of Dec 16; Schwab says it took the desktop app offline after security monitoring "identified activity that warranted further review" and expects to begin restoring access today. Status: ongoing. <a href="https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html">CNBC</a></li>
+<li>All clear: no major ISP, DNS or BGP outage; AWS, Azure (no active events), Google Cloud and Oracle Cloud (Normal Performance) show nothing new. Cleo is all operational, and its 7-day history scan found only incident hxdfgj2xlhzy, which was already reported; SPS Commerce, TrueCommerce and DiCentral are operational, and OpenText shows only its long-running Middle East ME22 outage. AI providers: no notable outages (a minor OpenAI issue where some ChatGPT responses end early is being monitored). Federal agencies checked and clear: no nationwide FAA ground stop or system failure, only weather delays at Miami and Fort Lauderdale. BlueVoyant had no new posts in the past 24 hours (latest blog post Dec 14).</li>
+</ul>
+<h2>4. Status changes</h2>
+<ul>
+<li><strong>State of Alberta (Canada, Alberta)</strong>: claimed by Azur, with the province saying it found no evidence of a breach → confirmed; Alberta warned more than five million residents Wednesday evening that a cyberattack exposed some personal information. <a href="https://therecord.media/canada-alberta-cyberattack-data">The Record</a></li>
+<li><strong>Brunello Cucinelli and Loro Piana (Italy)</strong>: claimed by Emperador → Brunello Cucinelli confirmed evidence of a cyberattack on the server hosting its investor relations website, with no disruption to operations; Loro Piana says it has found no indication that sensitive information was compromised. <a href="https://therecord.media/italy-fashion-ransomware-cyberattacks">The Record</a></li>
+<li><strong>SAP NetWeaver CVE-2026-120017 (Global)</strong>: exploited, not yet in CISA KEV → added to CISA KEV on Dec 16 (federal deadline Dec 19). <a href="https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog">CISA</a></li>
+<li><strong>Fortinet FortiWeb CVE-2026-142383 (Global)</strong>: exploited → added to CISA KEV on Dec 16 (federal deadline Dec 19). <a href="https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog">CISA</a></li>
+<li><strong>Cloudflare Magic Transit packet loss in São Paulo (Brazil)</strong>: monitoring → resolved at 12:12 PM CST Dec 16. <a href="https://www.cloudflarestatus.com/incidents/228mnyxy3xlo">Cloudflare status</a></li>
+</ul>]]></content:encoded></item>
 <item><title>Internet &amp; Cloud Health Digest — Dec 16, 2026</title><link>https://papagiglio.github.io/internet-status-digest/2026-12-16.html</link><guid isPermaLink="true">https://papagiglio.github.io/internet-status-digest/2026-12-16.html</guid>
 <pubDate>Wed, 16 Dec 2026 12:00:00 -0600</pubDate><description>DEUTZ AG – SerDia diagnostic software update channel hijacked (supply-chain attack); Fortinet FortiWeb CVE-2026-142383 – now exploited in the wild; SAP NetWeaver CVE-2026-120017 – max-severity SAML flaw exploited; Redis – two engineers&#x27; GitHub accounts hijacked to dump build secrets; Redsys –…</description><content:encoded><![CDATA[<h1>Internet &amp; Cloud Health Digest — Dec 16, 2026 (noon CST)</h1>
 <p>Source: Scout run 2026-12-16-1030.md, plus live checks (Cleo, OCI, Azure, Microsoft 365, cloud and EDI status pages, CISA KEV, ransomware.live, BleepingComputer, The Record, SecurityWeek, BlueVoyant, news searches)</p>
@@ -5308,16 +5592,4 @@ Source: Scout run 2026-11-10-1030.md, plus direct checks of Cleo, OCI and Azure.
 <pubDate>Tue, 10 Nov 2026 05:58:53 -0600</pubDate><description>BYOD gang claims theft of 1M+ SSNs from Vanderbilt University, which ordered devices and Wi-Fi shut down. Status: Ongoing.</description><content:encoded><![CDATA[<p><strong>Vanderbilt University hit by BYOD ransomware</strong></p><p>BYOD gang claims theft of 1M+ SSNs from Vanderbilt University, which ordered devices and Wi-Fi shut down.</p><ul><li>Status: Ongoing</li><li>Source: <a href="https://www.bleepingcomputer.com/news/security/vanderbilt-university-hit-in-byod-ransomware-attack-data-theft-claimed/">BleepingComputer</a></li><li>Alert time: Nov 10, 2026 5:58 AM CST</li></ul>]]></content:encoded></item>
 <item><title>Alert: N-able takes hosted N-central offline after 33 zero-days disclosed (Ongoing)</title><link>https://papagiglio.github.io/internet-status-digest/alerts/2026-11-09-1605-n-able-takes-hosted-n-central-offline-after-33-zer.html</link><guid isPermaLink="true">https://papagiglio.github.io/internet-status-digest/alerts/2026-11-09-1605-n-able-takes-hosted-n-central-offline-after-33-zer.html</guid>
 <pubDate>Mon, 09 Nov 2026 16:05:06 -0600</pubDate><description>N-able took its hosted N-central RMM platform offline across regions after a researcher published 33 zero-days with proof-of-concept exploits, and told on-premises customers to shut their servers down; no active exploitation seen yet. Status: Ongoing.</description><content:encoded><![CDATA[<p><strong>N-able takes hosted N-central offline after 33 zero-days disclosed</strong></p><p>N-able took its hosted N-central RMM platform offline across regions after a researcher published 33 zero-days with proof-of-concept exploits, and told on-premises customers to shut their servers down; no active exploitation seen yet.</p><ul><li>Status: Ongoing</li><li>Source: <a href="https://www.bleepingcomputer.com/news/security/n-able-takes-cloud-platform-offline-after-30-plus-zero-days-published/">BleepingComputer</a></li><li>Alert time: Nov 9, 2026 4:05 PM CST</li></ul>]]></content:encoded></item>
-<item><title>Internet &amp; Cloud Health Digest — Nov 9, 2026</title><link>https://papagiglio.github.io/internet-status-digest/2026-11-09.html</link><guid isPermaLink="true">https://papagiglio.github.io/internet-status-digest/2026-11-09.html</guid>
-<pubDate>Mon, 09 Nov 2026 12:00:00 -0600</pubDate><description>Internet &amp; Cloud Health Digest, Mon Nov 9, 2026 (past 24 hours); WP Duplicate WordPress plugin (v1.1.11 and earlier); Cleo, Oracle Cloud, Azure, Google Cloud, and the other EDI VAN providers checked showed no new incidents</description><content:encoded><![CDATA[<p><strong>Internet &amp; Cloud Health Digest, Mon Nov 9, 2026 (past 24 hours)</strong>
-Source: Scout run 2026-11-09-0600.md, plus direct checks of Cleo, OCI, Azure and EDI VAN status pages</p>
-<p><strong>1. Cyber incidents</strong></p>
-<ul>
-<li><strong>WP Duplicate WordPress plugin (v1.1.11 and earlier)</strong>. Industry: Technology Providers / web hosting. Threat actor: Unknown. Date reported: Nov 9. Status: Investigating (exploitation reported, no fix yet). WPScan says an unauthenticated file-upload flaw (CVE-2026-123751) leading to code execution is being exploited. Supply chain risk: any site running the plugin, including agencies and hosts managing many client sites, is exposed until it is removed. Source: <a href="https://whatgotpwned.com/">WhatGotPwned</a></li>
-</ul>
-<p><strong>3. Network, cloud and EDI VAN status</strong></p>
-<ul>
-<li>Cleo, Oracle Cloud, Azure, Google Cloud, and the other EDI VAN providers checked showed no new incidents. Status: clear.</li>
-</ul>
-<p>Nothing else new in the past 24 hours.</p>]]></content:encoded></item>
 </channel></rss>
