@@ -1,7 +1,265 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>Internet &amp; Cloud Health Digest</title><link>https://papagiglio.github.io/internet-status-digest/</link><description>Daily digest of major internet, cloud, AI and EDI VAN outages and cyber incidents. Published around noon Central, plus major incident alerts as they happen.</description>
-<language>en-us</language><lastBuildDate>Thu, 17 Dec 2026 12:00:00 -0600</lastBuildDate><atom:link href="https://papagiglio.github.io/internet-status-digest/feed.xml" rel="self" type="application/rss+xml"/>
+<language>en-us</language><lastBuildDate>Fri, 18 Dec 2026 12:00:00 -0600</lastBuildDate><atom:link href="https://papagiglio.github.io/internet-status-digest/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Internet &amp; Cloud Health Digest — Dec 18, 2026</title><link>https://papagiglio.github.io/internet-status-digest/2026-12-18.html</link><guid isPermaLink="true">https://papagiglio.github.io/internet-status-digest/2026-12-18.html</guid>
+<pubDate>Fri, 18 Dec 2026 12:00:00 -0600</pubDate><description>CSG Forte – security incident degrades bill pay and card processing used by major cable and satellite providers; Orlen and Tauron – cyberattacks disrupt fuel retail across several European countries; OhioHealth – personal information, including Social Security numbers, copied in July incident; U.S.…</description><content:encoded><![CDATA[<h1>Internet &amp; Cloud Health Digest — Dec 18, 2026 (noon CST)</h1>
+<p>Source: Scout run 2026-12-18-1030.md, plus live checks (Cleo, OCI, Azure, Microsoft 365, cloud and EDI status pages, CISA KEV, ransomware.live, The Record, The Hacker News, BlueVoyant, news searches)</p>
+<h2>1. Cyber incidents</h2>
+<p><strong>CSG Forte – security incident degrades bill pay and card processing used by major cable and satellite providers</strong></p>
+<ul>
+<li>Industry: Technology Providers (payments and billing)</li>
+<li>Country / Location: Not stated</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 17, 2026 (status incident opened 12:25 AM CST)</li>
+<li>Status: Investigating (ongoing)</li>
+<li>Brief Summary: CSG Forte says it is responding to a security incident that has degraded online bill pay, card terminals, ACH processing, card authorizations, checkout, settlement and related APIs. Cord Cutters News reports the platform is used by providers including Comcast, Spectrum, DISH and DIRECTV. As of 10:26 AM CST Dec 18, Forte said teams and third-party cybersecurity experts were still investigating and gave no estimate for full restoration, which it says will be phased after security checks.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: High. A payments vendor outage can interrupt billing and payment collection for multiple large cable and satellite operators.</li>
+<li>Sources: <a href="https://status.forte.net/incidents/wzjdg4q11kvh">CSG Forte status</a>, <a href="https://cordcuttersnews.com/a-massive-hack-impacts-services-at-comcast-spectrum-dish-directv-more-after-a-3rd-party-payment-vendor-is-targeted/">Cord Cutters News</a></li>
+</ul>
+<p><strong>Orlen and Tauron – cyberattacks disrupt fuel retail across several European countries</strong></p>
+<ul>
+<li>Industry: Energy (fuel retail, refining and utilities)</li>
+<li>Country / Location: Poland; Orlen operations also affected in Lithuania, Slovakia and the Czech Republic</li>
+<li>Threat Actor / Ransomware Group: Unknown (Poland's digital affairs minister said ransomware was used against Orlen)</li>
+<li>Date Reported: Dec 17–18, 2026</li>
+<li>Status: Confirmed (Orlen recovering; Tauron investigating possible data theft)</li>
+<li>Brief Summary: Orlen said a major cyberattack disrupted card payments at gas stations, forced it to suspend gas trading on the Polish Power Exchange, and affected operations in Poland, Lithuania, Slovakia and the Czech Republic, while refineries and power plants kept running. Tauron said hackers may have stolen customer data from systems used by two subsidiaries. Officials said they had no information that the two incidents were connected, and on Friday said Orlen's situation was much improved, though some disruptions may remain.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: High for fuel retail and wholesale deliveries, including reported delays in aircraft refueling at Warsaw Chopin Airport and temporary closures of Orlen stations in Lithuania and Slovakia.</li>
+<li>Sources: <a href="https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions">The Record</a></li>
+</ul>
+<p><strong>OhioHealth – personal information, including Social Security numbers, copied in July incident</strong></p>
+<ul>
+<li>Industry: Healthcare</li>
+<li>Country / Location: United States, Ohio</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 18, 2026 (incident detected July 22, 2026)</li>
+<li>Status: Confirmed</li>
+<li>Brief Summary: OhioHealth says an unauthorized person accessed its systems and those of one business associate between July 20 and July 24, 2026, and copied some information, which may have included names, dates of birth, Social Security numbers, medical record numbers and treatment information. Local news reports say about 3 million people may be affected; OhioHealth says patient care was not interrupted and it has no indication the information has been misused, and it is offering credit monitoring.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: The intrusion also involved a business associate, indicating third-party exposure alongside the health system's own systems.</li>
+<li>Sources: <a href="https://www.ohiohealth.com/notice">OhioHealth notice</a>, <a href="https://www.nbc4i.com/news/local-news/ohiohealth-data-breach-names-social-security-numbers-of-3-million-possibly-accessed/">NBC4i</a></li>
+</ul>
+<p><strong>U.S. State Department – some systems taken offline after a "potential security incident"</strong></p>
+<ul>
+<li>Industry: Government (federal)</li>
+<li>Country / Location: United States, Washington, D.C.</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 17, 2026</li>
+<li>Status: Investigating</li>
+<li>Brief Summary: Reuters, citing an internal memo, reported that the State Department took some systems offline after a potential security incident, and ABC News reported an official said the incident had not majorly disrupted operations and that it appears no data was inappropriately accessed. The department said it had patched aggressively after the NemesIIS disclosure; it is not clear which systems were affected or when they will be restored.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Limited so far, based on the official's statement that disruption was not major and data access appears not to have occurred; the investigation is ongoing.</li>
+<li>Sources: <a href="https://www.reuters.com/world/us/us-state-department-takes-some-systems-offline-following-potential-security-2026-12-17/">Reuters</a>, <a href="https://abcnews.com/Politics/multiple-systems-offline-state-department-amid-cybersecurity-concerns/story?id=139020113">ABC News</a></li>
+</ul>
+<p><strong>HM Revenue &amp; Customs – watchdog reprimands UK tax agency over breach that exposed 8.5 million people's data</strong></p>
+<ul>
+<li>Industry: Government (tax)</li>
+<li>Country / Location: United Kingdom</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 18, 2026 (breach in 2023)</li>
+<li>Status: Confirmed</li>
+<li>Brief Summary: Britain's Information Commission reprimanded HMRC for failing to patch CVE-2017-10271, an Oracle WebLogic flaw, after judging the risk acceptable ahead of a data-center migration that slipped. Hackers later used the flaw to steal names and addresses of 8.5 million people, and The Record reports those people still have not been told.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Exposed names and addresses raise fraud and phishing risk for millions of taxpayers.</li>
+<li>Sources: <a href="https://therecord.media/british-tax-agency-hacked-and-never-told-victims">The Record</a></li>
+</ul>
+<p><strong>ServiceNow AI Platform CVE-2026-138442 – critical sandbox escape with limited exploitation</strong></p>
+<ul>
+<li>Industry: Technology Providers (enterprise workflow software)</li>
+<li>Country / Location: Global</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 17, 2026</li>
+<li>Status: Confirmed (limited exploitation; updates deployed)</li>
+<li>Brief Summary: ServiceNow fixed CVE-2026-138442 (CVSS 9.3), an unauthenticated sandbox escape that can allow arbitrary code execution on an affected instance. The company detected limited exploitation before remediation and notified affected customers, but did not say how many organizations were hit. It is not in CISA's KEV catalog.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: ServiceNow instances often hold enterprise workflow and operational data, so a successful exploit could expose customer environments.</li>
+<li>Sources: <a href="https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html">The Hacker News</a></li>
+</ul>
+<p><strong>Mitel MiCollab and MiVoice – eight vulnerabilities exploited, including critical remote code execution bugs</strong></p>
+<ul>
+<li>Industry: Technology Providers (business communications)</li>
+<li>Country / Location: Global</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 17–18, 2026</li>
+<li>Status: Confirmed (exploited)</li>
+<li>Brief Summary: Mitel confirmed on Thursday that attackers are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance, days after it released an updated hardening script. The flaws include CVE-2026-146888 (CVSS 9.0) command injection and CVE-2026-146868 (CVSS 9.9) arbitrary file upload.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: MiCollab is used for business voice and conferencing, so compromised systems could expose calling and collaboration environments.</li>
+<li>Sources: <a href="https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html">The Hacker News</a></li>
+</ul>
+<p><strong>SonicWall SMA 1000 CVE-2026-152654 – critical authentication bypass with suspected exploitation attempts</strong></p>
+<ul>
+<li>Industry: Technology Providers (remote access)</li>
+<li>Country / Location: Global</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 18, 2026</li>
+<li>Status: Investigating (suspected exploitation attempts; customer compromise unconfirmed)</li>
+<li>Brief Summary: SonicWall warned that attackers are targeting CVE-2026-152654, a critical authentication bypass in the SMA 1000 management console REST API that can let an unauthenticated remote attacker hijack the operating system if SSH and the management interface are reachable. SonicWall says suspected exploitation attempts have been seen, but exploitation affecting customer systems remains unconfirmed. The flaw is not in CISA KEV; Shadowserver tracks nearly 400 SMA 1000 appliances exposed online.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: SMA 1000 appliances provide VPN access for government agencies, large companies and managed service providers.</li>
+<li>Sources: <a href="https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/">BleepingComputer</a></li>
+</ul>
+<h2>2. Notable Ransomware Victims</h2>
+<p>All entries are leak-site claims and are unverified unless noted.</p>
+<table>
+<thead>
+<tr>
+<th>Day</th>
+<th>Organization</th>
+<th>Industry</th>
+<th>Country / Location</th>
+<th>Group</th>
+<th>Status</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dec 18</td>
+<td>IQVIA</td>
+<td>Healthcare (clinical research and health data)</td>
+<td>United States</td>
+<td>2027 Dataleaks</td>
+<td>Claimed</td>
+<td>The group claims workforce, clinical and commercial records, including an employee export with more than 55,000 employee IDs. <a href="https://www.ransomware.live/id/aXF2aWEuY29tQDIwMjcgRGF0YWxlYWtz">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 18</td>
+<td>City and County of Honolulu</td>
+<td>Government (local)</td>
+<td>United States, Honolulu, Hawaii</td>
+<td>Shiba</td>
+<td>Claimed</td>
+<td>Shiba listed the consolidated city and county government on its leak site. <a href="https://www.ransomware.live/id/Q2l0eSBBbmQgQ291bnR5IE9mIEhvbm9sdWx1QFNoaWJh">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 17</td>
+<td>eToro</td>
+<td>Financial Services (trading platform)</td>
+<td>Cyprus (platform described as Israeli)</td>
+<td>Emperador</td>
+<td>Claimed</td>
+<td>Emperador claims 486,064 named accounts, including usernames, names, countries and verification status. <a href="https://www.ransomware.live/id/ZVRvcm9AZW1wZXJhZG9y">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 17</td>
+<td>Blackstone</td>
+<td>Financial Services (asset management)</td>
+<td>United States</td>
+<td>Emperador</td>
+<td>Claimed</td>
+<td>The group claims 1,156 submissions pulled from behind a document gate. <a href="https://www.ransomware.live/id/QmxhY2tzdG9uZUBlbXBlcmFkb3I=">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 17</td>
+<td>Bain Capital</td>
+<td>Financial Services (private markets)</td>
+<td>United States, Boston</td>
+<td>Emperador</td>
+<td>Claimed</td>
+<td>The group claims CRM contact and email tables and a WordPress community user base. <a href="https://www.ransomware.live/id/QmFpbiBDYXBpdGFsQGVtcGVyYWRvcg==">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 18</td>
+<td>VAST Data</td>
+<td>Technology (AI data infrastructure)</td>
+<td>Not stated</td>
+<td>Handsome Boy Hacking Club</td>
+<td>Claimed</td>
+<td>The group describes a small leak of about 316,916 lines of personal information. <a href="https://www.ransomware.live/id/VkFTVCBEYXRhQEhhbmRzb21lIEJveSBIYWNraW5nIENsdWI=">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 18</td>
+<td>Pepsi-Cola Products Philippines</td>
+<td>Food &amp; Beverage / Manufacturing</td>
+<td>Philippines, Muntinlupa City</td>
+<td>SoulGroup</td>
+<td>Claimed</td>
+<td>SoulGroup listed the Philippine Pepsi bottler and distributor. <a href="https://www.ransomware.live/id/UGVwc2ktQ29sYSBQcm9kdWN0cyBQaGlsaXBwaW5lcywgSW5jLiAoUENQUEkpQFNvdWxHcm91cA==">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 18</td>
+<td>Ibercaja Banco</td>
+<td>Financial Services (banking)</td>
+<td>Spain</td>
+<td>MedusaLocker</td>
+<td>Claimed</td>
+<td>MedusaLocker listed the Spanish retail bank and described an archive that includes transfers and financial statements. <a href="https://www.ransomware.live/id/SWJlcmNhamEgQmFuY28gUy5BQG1lZHVzYWxvY2tlcg==">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 18</td>
+<td>Shelby County, Indiana</td>
+<td>Government (local)</td>
+<td>United States, Shelby County, Indiana</td>
+<td>Rhysida</td>
+<td>Claimed</td>
+<td>Rhysida claims 837,489 files totaling 978 GB from the county. <a href="https://www.ransomware.live/id/U2hlbGJ5IENvdW50eSwgSW5kaWFuYUByaHlzaWRh">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 17</td>
+<td>Goods and Services Tax Network (GSTN)</td>
+<td>Government (tax technology)</td>
+<td>India</td>
+<td>MedusaLocker</td>
+<td>Claimed</td>
+<td>MedusaLocker listed GSTN and said the data is being prepared for publication. <a href="https://www.ransomware.live/id/R29vZHMgQW5kIFNlcnZpY2VzIE5ldHdvcmsgR3N0bkBtZWR1c2Fsb2NrZXI=">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 18</td>
+<td>Spanish Agency for International Development Cooperation (AECID), El Salvador office</td>
+<td>Government</td>
+<td>Spain (listing refers to the El Salvador office)</td>
+<td>HYFLOCK</td>
+<td>Claimed</td>
+<td>HYFLOCK listed organizational documents, including Spanish Cooperation Fund records. <a href="https://www.ransomware.live/id/QUVDSUQgPSBTcGFuaXNoIEFnZW5jeSBmb3IgSW50ZXJuYXRpb25hbCBEZXZlbG9wbWVudCBDb29wZXJhdGlvbiAoQUVDSUQpIEVsIFNhbHZhZG9yIE9mZmljLi4uQEhZRkxPQ0s=">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 17</td>
+<td>Hallcon</td>
+<td>Logistics &amp; Transportation</td>
+<td>United States</td>
+<td>Qilin</td>
+<td>Claimed</td>
+<td>Qilin listed the transportation company with no further detail. <a href="https://www.ransomware.live/id/SGFsbGNvbkBxaWxpbg==">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 17</td>
+<td>eGain</td>
+<td>Technology (customer engagement software)</td>
+<td>United States</td>
+<td>Play</td>
+<td>Claimed</td>
+<td>Play listed the customer-engagement software company. <a href="https://www.ransomware.live/id/ZUdhaW5AcGxheQ==">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 17</td>
+<td>Chainstack</td>
+<td>Technology (blockchain infrastructure)</td>
+<td>Singapore</td>
+<td>Emperador</td>
+<td>Claimed</td>
+<td>Emperador posted API keys it says no longer work. <a href="https://www.ransomware.live/id/Q2hhaW5zdGFja0BlbXBlcmFkb3I=">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 18</td>
+<td>Knights plc</td>
+<td>Financial / Professional Services (law)</td>
+<td>United Kingdom</td>
+<td>2027 Dataleaks</td>
+<td>Claimed</td>
+<td>The group says the archive includes the firm's operations and confidential client work. <a href="https://www.ransomware.live/id/a25pZ2h0c3BsYy5jb21AMjAyNyBEYXRhbGVha3M=">ransomware.live</a></td>
+</tr>
+</tbody>
+</table>
+<h2>3. AI service outages</h2>
+<ul>
+<li><strong>OpenAI ChatGPT</strong> – Global: from 10:21 AM CST today, OpenAI is investigating elevated errors across ChatGPT Plus, Pro, Business and Team plans. Status: ongoing (investigating, minor). <a href="https://status.openai.com/">OpenAI status</a></li>
+</ul>
+<h2>4. Internet, cloud, SaaS and EDI</h2>
+<ul>
+<li><strong>Oracle Cloud GoldenGate</strong> – Oracle Database@Azure and Oracle Database@Google Cloud regions: from 9:51 PM CST Dec 16, customers could not create or start GoldenGate instances, while running instances were unaffected. Status: resolved; Oracle says the issue ended at 5:30 PM CST Dec 17. <a href="https://ocistatus.oraclecloud.com/">OCI status</a></li>
+<li>Federal agencies checked and clear of non-cyber outages or system failures. Cleo's 7-day history scan found only incident hxdfgj2xlhzy, already reported. AWS, Azure, Google Cloud, Microsoft 365, OpenText and TrueCommerce showed no new incidents. BlueVoyant had no new threat posts in the past 24 hours.</li>
+</ul>
+<h2>5. Status changes</h2>
+<ul>
+<li><strong>Cloudflare "Increased HTTP Response Times" (Global)</strong>: investigating → resolved at 11:12 AM CST Dec 18. <a href="https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5">Cloudflare status</a></li>
+<li><strong>Cloudflare "Network Performance Issues in Asia Pacific" (Asia Pacific)</strong>: monitoring → resolved at 11:26 PM CST Dec 17. <a href="https://www.cloudflarestatus.com/incidents/yjleq6nkou95">Cloudflare status</a></li>
+</ul>]]></content:encoded></item>
 <item><title>Internet &amp; Cloud Health Digest — Dec 17, 2026</title><link>https://papagiglio.github.io/internet-status-digest/2026-12-17.html</link><guid isPermaLink="true">https://papagiglio.github.io/internet-status-digest/2026-12-17.html</guid>
 <pubDate>Thu, 17 Dec 2026 12:00:00 -0600</pubDate><description>Cisco Secure Firewall ASA/FTD CVE-2026-131524 – CVSS 10.0 VPN flaw exploited in the wild; Barracuda Email Security Gateway CVE-2026-151754 – exploited to take root and erase logs; Mercor – AI training-data supplier hit by cyberattack; Anthropic suspends work with it; Julia programming language – CI…</description><content:encoded><![CDATA[<h1>Internet &amp; Cloud Health Digest — Dec 17, 2026 (noon CST)</h1>
 <p>Source: Scout run 2026-12-17-1030.md, plus live checks (Cleo, OCI, Azure, Microsoft 365, cloud and EDI status pages, CISA KEV, ransomware.live, The Record, The Hacker News, BlueVoyant, news searches)</p>
@@ -5590,6 +5848,4 @@ Source: Scout run 2026-11-10-1030.md, plus direct checks of Cleo, OCI and Azure.
 <pubDate>Tue, 10 Nov 2026 05:59:00 -0600</pubDate><description>CISA added actively exploited OpenSSH CVE-2026-123158 (sshd on musl-libc Linux such as Alpine) to its KEV catalog; patch 10.6p2, federal due date Nov 12. Status: Ongoing.</description><content:encoded><![CDATA[<p><strong>OpenSSH SSHole auth bypass added to CISA KEV</strong></p><p>CISA added actively exploited OpenSSH CVE-2026-123158 (sshd on musl-libc Linux such as Alpine) to its KEV catalog; patch 10.6p2, federal due date Nov 12.</p><ul><li>Status: Ongoing</li><li>Source: <a href="https://www.cisa.gov/news-events/alerts/2026/11/09/cisa-adds-four-known-exploited-vulnerabilities-catalog">CISA</a></li><li>Alert time: Nov 10, 2026 5:59 AM CST</li></ul>]]></content:encoded></item>
 <item><title>Alert: Vanderbilt University hit by BYOD ransomware (Ongoing)</title><link>https://papagiglio.github.io/internet-status-digest/alerts/2026-11-10-0558-vanderbilt-university-hit-by-byod-ransomware.html</link><guid isPermaLink="true">https://papagiglio.github.io/internet-status-digest/alerts/2026-11-10-0558-vanderbilt-university-hit-by-byod-ransomware.html</guid>
 <pubDate>Tue, 10 Nov 2026 05:58:53 -0600</pubDate><description>BYOD gang claims theft of 1M+ SSNs from Vanderbilt University, which ordered devices and Wi-Fi shut down. Status: Ongoing.</description><content:encoded><![CDATA[<p><strong>Vanderbilt University hit by BYOD ransomware</strong></p><p>BYOD gang claims theft of 1M+ SSNs from Vanderbilt University, which ordered devices and Wi-Fi shut down.</p><ul><li>Status: Ongoing</li><li>Source: <a href="https://www.bleepingcomputer.com/news/security/vanderbilt-university-hit-in-byod-ransomware-attack-data-theft-claimed/">BleepingComputer</a></li><li>Alert time: Nov 10, 2026 5:58 AM CST</li></ul>]]></content:encoded></item>
-<item><title>Alert: N-able takes hosted N-central offline after 33 zero-days disclosed (Ongoing)</title><link>https://papagiglio.github.io/internet-status-digest/alerts/2026-11-09-1605-n-able-takes-hosted-n-central-offline-after-33-zer.html</link><guid isPermaLink="true">https://papagiglio.github.io/internet-status-digest/alerts/2026-11-09-1605-n-able-takes-hosted-n-central-offline-after-33-zer.html</guid>
-<pubDate>Mon, 09 Nov 2026 16:05:06 -0600</pubDate><description>N-able took its hosted N-central RMM platform offline across regions after a researcher published 33 zero-days with proof-of-concept exploits, and told on-premises customers to shut their servers down; no active exploitation seen yet. Status: Ongoing.</description><content:encoded><![CDATA[<p><strong>N-able takes hosted N-central offline after 33 zero-days disclosed</strong></p><p>N-able took its hosted N-central RMM platform offline across regions after a researcher published 33 zero-days with proof-of-concept exploits, and told on-premises customers to shut their servers down; no active exploitation seen yet.</p><ul><li>Status: Ongoing</li><li>Source: <a href="https://www.bleepingcomputer.com/news/security/n-able-takes-cloud-platform-offline-after-30-plus-zero-days-published/">BleepingComputer</a></li><li>Alert time: Nov 9, 2026 4:05 PM CST</li></ul>]]></content:encoded></item>
 </channel></rss>
