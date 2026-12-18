@@ -1,0 +1,1580 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Executive cyber briefing: Dec 11 – Dec 18, 2026</title>
+<link rel="alternate" type="application/rss+xml" title="Internet &amp; Cloud Health Digest (RSS)" href="https://papagiglio.github.io/internet-status-digest/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="Internet &amp; Cloud Health Digest (Atom)" href="https://papagiglio.github.io/internet-status-digest/atom.xml">
+<link rel="canonical" href="https://papagiglio.github.io/internet-status-digest/briefings/executive-briefing-2026-12-18.html"><style>body{font:16px/1.6 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:min(94vw,1360px);margin:0 auto;padding:1rem 1.25rem;color:#1d1d1f;background:#fff}header{border-bottom:2px solid #0b5cad;margin-bottom:1rem;padding-bottom:.5rem}header h1{margin:.2rem 0;font-size:1.5rem}header h1 a{color:inherit;text-decoration:none}nav a,.sub a{margin-right:1rem}a{color:#0b5cad}ul{padding-left:1.2rem}li{margin:.2rem 0}.note{color:#555;font-size:.9rem}article p strong:only-child{display:block;margin-top:1.2rem;font-size:1.05rem}code{background:#f2f2f2;padding:0 .2rem;border-radius:3px}footer{margin-top:2rem;border-top:1px solid #ddd;padding-top:.5rem;font-size:.85rem;color:#666}.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0 1.4rem}table{border-collapse:collapse;width:100%;min-width:720px;font-size:.93rem;line-height:1.45}th,td{border:1px solid #d6d9dd;padding:.45rem .6rem;vertical-align:top;text-align:left;overflow-wrap:break-word;word-break:normal;hyphens:manual}th{background:#eef3f9;font-weight:600}tbody tr:nth-child(even) td{background:#fafbfc}td a{overflow-wrap:anywhere}th.col-wide,td.col-wide{min-width:360px;width:42%}th.col-medium,td.col-medium{min-width:150px}th.col-compact,td.col-compact{min-width:5.5rem}th.col-source,td.col-source{min-width:6rem;max-width:13rem}@media (max-width:700px){body{padding:.75rem}th.col-wide,td.col-wide{min-width:300px}}@media (prefers-color-scheme:dark){body{background:#111;color:#e6e6e6}a{color:#6cb4ff}code{background:#222}.note,footer{color:#aaa}th,td{border-color:#3a3a3a}th{background:#1c2530}tbody tr:nth-child(even) td{background:#171717}}</style></head><body>
+<header><h1><a href="https://papagiglio.github.io/internet-status-digest/">Internet &amp; Cloud Health Digest</a></h1>
+<p class="note">Major internet, cloud, AI and EDI VAN outages and cyber incidents from the past 24 hours. Published daily around noon Central (America/Chicago), with major incident alerts added as they happen.</p>
+<nav><a href="https://papagiglio.github.io/internet-status-digest/">Latest</a><a href="https://papagiglio.github.io/internet-status-digest/archive.html">Archive</a><a href="https://papagiglio.github.io/internet-status-digest/feed.xml">Subscribe (RSS)</a><a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></nav></header>
+<article><p class="note">Executive briefing · <a href="https://papagiglio.github.io/internet-status-digest/">latest digest</a></p>
+<h1>Executive cyber briefing: Dec 11 – Dec 18, 2026</h1>
+<p>Generated Dec 18, 2026, CST.</p>
+<p>Prepared for John Barbagallo. CISA added 28 vulnerabilities to its Known Exploited Vulnerabilities catalog this week — including a single-day surge of 22 on Dec 16 led by CVSS 10.0 flaws in Cisco ASA/FTD and SAP NetWeaver, plus Fortinet FortiWeb and Barracuda ESG. Closer to home, Omaha and Douglas County confirmed their ongoing five-day government outage was caused by the NemesIIS Microsoft flaw, and Waverly Health Center in Iowa was listed by a ransomware group. The window runs from Dec 11 at 8:00 AM CST to Dec 18 at about 8:15 AM CST, and all times are Central (CST).</p>
+<h2>Executive summary</h2>
+<p><strong>Emergency patching weekend: CISA added 28 CVEs to KEV in seven days, with 18 due tomorrow (Dec 19) and 3 due Sunday (Dec 20).</strong> Federal deadlines hit today (Dec 18) for <strong>Broadcom VMware vCenter Server (CVE-2026-123903)</strong> and <strong>ONLYOFFICE Workspace (CVE-2026-142119)</strong>. On Dec 16, CISA added 22 exploited flaws at once, including <strong>Cisco Secure Firewall ASA/FTD (CVE-2026-131524, CVSS 10.0)</strong>, <strong>SAP NetWeaver (CVE-2026-120017, CVSS 10.0)</strong>, <strong>Fortinet FortiWeb (CVE-2026-142383, CVSS 9.8)</strong>, <strong>Microsoft Windows (CVE-2026-145705)</strong>, <strong>F5 BIG-IP (CVE-2026-41225)</strong>, two <strong>Veeam Service Provider Console</strong> flaws, and <strong>Vercel Next.js (CVE-2025-29927)</strong>. On Dec 17, CISA added <strong>Barracuda Email Security Gateway (CVE-2026-151754, CVSS 9.2)</strong>, <strong>Ping Identity PingAM (CVE-2026-133146)</strong>, and <strong>Drupal Core (CVE-2026-154269)</strong> (due Dec 20). Outside KEV, <strong>ServiceNow AI Platform (CVE-2026-138442, CVSS 9.3)</strong>, <strong>SonicWall SMA 1000 (CVE-2026-152654, CVSS 9.8)</strong>, and two <strong>Acronis Backup for cPanel/WHM</strong> flaws disclosed active or suspected exploitation overnight.</p>
+<p><strong>NemesIIS (CVE-2026-142748) continues to hit government and enterprise targets.</strong> The <strong>City of Omaha and Douglas County (DOTComm)</strong> confirmed on Dec 17 that attackers used NemesIIS to enter their shared IT network on Dec 13, linking the outage to an AI-assisted campaign against more than 80 federal, state and local governments. Some Omaha services (the mayor's hotline and online vehicle registrations) are returning, but full recovery could take weeks and payment, property, court, health and tax records may have been accessed. Separately, Reuters reported on Dec 17 that the <strong>US State Department</strong> took some systems offline after a "potential security incident" following aggressive patching of the Microsoft flaw. <strong>Trend Micro</strong> also confirmed a partner-portal breach via NemesIIS, while ESET and Microsoft warned that the self-spreading <strong>NemesIIS Autohunt</strong> worm leaves persistence that patching alone does not remove.</p>
+<p><strong>Major breaches, supply-chain compromises and outages spanned finance, retail and tech.</strong> <strong>Principal Financial Group (Des Moines)</strong> restored full functionality on Dec 15 after 12 days and disclosed signs that AI was used in the attack. <strong>Allstate</strong>, <strong>MetLife</strong> and <strong>Athene</strong> disclosed separate intrusions, and <strong>Charles Schwab</strong> is restoring <strong>thinkorswim Desktop</strong> in phases after taking it offline Dec 16 for additional security measures. <strong>Canada's Province of Alberta</strong> reversed an earlier denial and confirmed citizen data was stolen after the Azur group claimed 523 GB. In the UK, at least <strong>22 retail and travel brands</strong> (including TM Lewin, CDS Superstores/The Range/Wilko/Homebase, Lakeland, Sainsbury's, New Look, Ryanair, Jet2 and Virgin Atlantic) have disclosed breaches in 10 days, many tied to third-party suppliers <strong>Yotpo</strong> and <strong>Apexx</strong>. <strong>1Password</strong> revealed its November customer-data theft started with a fake LinkedIn job interview, <strong>Mercor</strong> suffered a cyberattack that prompted Anthropic to suspend work, and attackers stole CI secrets from <strong>Julia</strong> and hijacked two <strong>Redis</strong> engineers' GitHub accounts. <strong>Woolworths</strong> said online shopping will stay offline until 2027 and warned ~2.5 million New Zealand customers may be affected.</p>
+<p><strong>Ransomware leak sites listed 688 victims on ransomware.live in the seven-day window</strong>, a sharp jump driven largely by a bulk dump of generic archive entries from <strong>MedusaLocker (162)</strong> and <strong>2027 Dataleaks (84)</strong>, followed by <strong>The Gentlemen (50)</strong> and <strong>N0n (50)</strong>. Notable new unverified claims include <strong>Waverly Health Center (Iowa)</strong> by RunSomeWares, <strong>Shelby County, Indiana</strong> (978 GB) by Rhysida, <strong>Mayo Clinic (Rochester, Minnesota)</strong> blood-donor records by Tempest, and <strong>Blackstone, Bain Capital, eToro, Fannie Mae, Gucci and Prada</strong> by Emperador. <strong>N0n's Dec 6 claim against Oracle remains stale</strong> (still listed as claimed with no leak and no Oracle statement, while N0n posted 50 other victims through Dec 17) and is dropped from the ongoing-events table.</p>
+<blockquote>
+<p><strong>What needs a decision this week:</strong> Treat this weekend as an emergency patch window for <strong>Cisco ASA/FTD (CVE-2026-131524)</strong>, <strong>SAP NetWeaver (CVE-2026-120017)</strong>, <strong>FortiWeb (CVE-2026-142383)</strong>, <strong>Barracuda ESG (CVE-2026-151754)</strong>, <strong>VMware vCenter (CVE-2026-123903)</strong>, <strong>PingAM (CVE-2026-133146)</strong>, <strong>ServiceNow AI Platform (CVE-2026-138442)</strong> and <strong>SonicWall SMA 1000 (CVE-2026-152654)</strong>, and hunt for pre-patch persistence on IIS, FortiWeb, Cisco and Barracuda appliances.</p>
+</blockquote>
+<h2>Seven-day major cyber incident overview</h2>
+<p>Earliest to latest. Ongoing means still under investigation or still affecting service; resolved means contained. Rows marked "as of" a date were not re-checked in this run.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th class="col-compact">Date</th>
+<th class="col-medium">Incident</th>
+<th class="col-wide">Summary</th>
+<th class="col-medium">Location</th>
+<th class="col-compact">Status</th>
+<th class="col-source">Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="col-compact">Dec 8–18</td>
+<td class="col-medium">NemesIIS mass exploitation (CVE-2026-142748) and Autohunt worm</td>
+<td class="col-wide">ESET identified the self-spreading "NemesIIS Autohunt" worm targeting unpatched IIS servers across 34 preferred countries including the US, and Microsoft confirmed on Dec 15 that patching does not remove existing persistence. Sophos tracked activity on 1,600+ servers at 1,200+ customers (Dec 8–13); on Dec 17 Omaha officials tied their city-county attack to NemesIIS and a wider campaign against 80+ government entities.</td>
+<td class="col-medium">Global (US government heavily hit)</td>
+<td class="col-compact">Ongoing</td>
+<td class="col-source"><a href="https://therecord.media/nemesiis-autohunt">The Record</a>, <a href="https://nebraskaexaminer.com/2026/12/17/omaha-cyberattack-linked-to-others-targeting-state-and-local-governments/">Nebraska Examiner</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 8–18</td>
+<td class="col-medium">Woolworths Group (second intrusion)</td>
+<td class="col-wide">Online shopping for Woolworths, Big W and Milkrun remains offline and will not return until early 2027 (lost sales ~A$180M); Inghams withdrew FY27 guidance on Dec 15. On Dec 17–18 Woolworths warned that personal data for about 2.5 million New Zealand customers may also have been exposed.</td>
+<td class="col-medium">Australia and New Zealand</td>
+<td class="col-compact">Ongoing</td>
+<td class="col-source"><a href="https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest">The Guardian</a>, <a href="https://www.rnz.co.nz/news/business/3267819/new-zealand-customer-data-may-be-exposed-in-woolworths-hack-after-all">RNZ</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 11</td>
+<td class="col-medium">National Park Service</td>
+<td class="col-wide">Reported cyber incident affecting agency systems; investigation underway.</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Investigating (as of Dec 13)</td>
+<td class="col-source"><a href="https://www.securityweek.com/">SecurityWeek</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 11–18</td>
+<td class="col-medium">Britain's Christmas retail and travel breach wave (Yotpo, Apexx and others)</td>
+<td class="col-wide">At least 22 brands operating in Britain disclosed customer-data incidents in 10 days, led by shared-supplier compromises at payment platform Apexx (~575,000 Ryanair, Jet2 and Virgin Atlantic passengers) and marketing platform Yotpo (TM Lewin, Liverpool FC, Wimbledon shop, Ann Summers; also Barnes &amp; Noble in the US). UK ICO is also assessing breach reports from Sainsbury's, CDS Superstores (The Range, Wilko, Homebase), New Look and Lakeland.</td>
+<td class="col-medium">United Kingdom; Ireland; United States</td>
+<td class="col-compact">Ongoing / investigating</td>
+<td class="col-source"><a href="https://therecord.media/british-brands-report-wave-of-christmas-breaches">The Record</a>, <a href="https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident">The Guardian</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 11–13</td>
+<td class="col-medium">Samsung Electronics (cloud contractor)</td>
+<td class="col-wide">Investigated data exposure tied to a cloud contractor.</td>
+<td class="col-medium">South Korea</td>
+<td class="col-compact">Investigating (as of Dec 13)</td>
+<td class="col-source"><a href="https://www.bleepingcomputer.com/">BleepingComputer</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 12</td>
+<td class="col-medium">KAZU ransomware disrupted</td>
+<td class="col-wide">International law enforcement disrupted KAZU ransomware operations.</td>
+<td class="col-medium">Morocco; New Zealand; United States</td>
+<td class="col-compact">Law-enforcement action</td>
+<td class="col-source"><a href="https://therecord.media/">The Record</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 12</td>
+<td class="col-medium">Social Security Administration cuts state links</td>
+<td class="col-wide">SSA suspended certain state data links amid wave of state-system cyberattacks.</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Ongoing</td>
+<td class="col-source"><a href="https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/">SecurityWeek</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 13 (11:20 AM – 10:30 PM CST)</td>
+<td class="col-medium">Microsoft Azure Storage outage (not a cyberattack)</td>
+<td class="col-wide">Global Azure Storage service disruption lasting over 11 hours; mitigated by Microsoft.</td>
+<td class="col-medium">Global</td>
+<td class="col-compact">Mitigated</td>
+<td class="col-source"><a href="https://azure.status.microsoft/en-us/status/history/">Azure Status</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 13–14</td>
+<td class="col-medium">Meta (Facebook, Instagram, WhatsApp) outage</td>
+<td class="col-wide">Widespread global service outage across Meta platforms; resolved.</td>
+<td class="col-medium">Global</td>
+<td class="col-compact">Resolved</td>
+<td class="col-source"><a href="https://www.bleepingcomputer.com/">BleepingComputer</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 13–18</td>
+<td class="col-medium"><strong>City of Omaha and Douglas County (DOTComm)</strong></td>
+<td class="col-wide">Attackers exploited Microsoft's NemesIIS flaw early Sunday, Dec 13, shutting down phone, internet and IT systems across 70 city-county agencies. Some services (mayor's hotline, online vehicle registrations) are returning, but recovery could take weeks and payment, property, court, health and tax records may have been accessed. FBI and Nebraska State Patrol are investigating.</td>
+<td class="col-medium">United States (Omaha, Nebraska)</td>
+<td class="col-compact">Ongoing</td>
+<td class="col-source"><a href="https://nebraskaexaminer.com/2026/12/17/omaha-cyberattack-linked-to-others-targeting-state-and-local-governments/">Nebraska Examiner</a>, <a href="https://omaha.com/news/local/government-politics/article_e699c092-856f-4749-b1f7-64b4478d60fa.html">Omaha World-Herald</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 13–16</td>
+<td class="col-medium">NSW Police Force (third-party provider)</td>
+<td class="col-wide">Took more than a dozen public portals offline following a breach at a third-party service provider.</td>
+<td class="col-medium">Australia (New South Wales)</td>
+<td class="col-compact">Investigating</td>
+<td class="col-source"><a href="https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-everything-we-know-so-far-on-data-hacking-crisis">The Guardian</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 14</td>
+<td class="col-medium">Atlas Copco Group</td>
+<td class="col-wide">Industrial equipment maker disclosed an active cyber incident affecting operations.</td>
+<td class="col-medium">Sweden (operations global)</td>
+<td class="col-compact">Ongoing</td>
+<td class="col-source"><a href="https://www.securityweek.com/">SecurityWeek</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 14</td>
+<td class="col-medium">Akira ransomware takedown</td>
+<td class="col-wide">Coordinated law-enforcement action disrupted Akira ransomware infrastructure.</td>
+<td class="col-medium">Global</td>
+<td class="col-compact">Law-enforcement action</td>
+<td class="col-source"><a href="https://therecord.media/">The Record</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 14 (4:55–10:00 AM CST)</td>
+<td class="col-medium">Azure DNS (West Europe) and Microsoft 365 Europe</td>
+<td class="col-wide">Regional DNS and Microsoft 365 service outage in Europe; mitigated.</td>
+<td class="col-medium">Europe</td>
+<td class="col-compact">Mitigated</td>
+<td class="col-source"><a href="https://azure.status.microsoft/en-us/status/history/">Azure Status</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 14 (8:19 AM) – Dec 15 (7:01 AM CST)</td>
+<td class="col-medium">Cleo WebEDI outage</td>
+<td class="col-wide">Nearly 23-hour service disruption affecting Cleo WebEDI users; resolved.</td>
+<td class="col-medium">Global (US customers)</td>
+<td class="col-compact">Resolved</td>
+<td class="col-source"><a href="https://status.cleo.com/">Cleo Status</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 15</td>
+<td class="col-medium">Trend Micro (via NemesIIS)</td>
+<td class="col-wide">Disclosed that attackers exploited NemesIIS on one IIS server to steal partner-portal names, emails, usernames and passwords.</td>
+<td class="col-medium">Japan (global company)</td>
+<td class="col-compact">Confirmed</td>
+<td class="col-source"><a href="https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/">Help Net Security</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 15</td>
+<td class="col-medium">Allstate and MetLife</td>
+<td class="col-wide">Allstate told the SEC "AI-driven cyberattacks" starting Nov 18 forced applications offline (some still down); MetLife confirmed its US group-benefits portals were breached Nov 18.</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Investigating</td>
+<td class="col-source"><a href="https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/">SecurityWeek</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 15–17</td>
+<td class="col-medium"><strong>Principal Financial Group</strong> restored, cites AI indicators</td>
+<td class="col-wide">Restored full functionality at 6:55 AM CST Dec 15 after a 12-day outage; on Dec 16–17 Principal said there are signs AI was used in the cyberattack. Backlogs and data-scope investigation continue.</td>
+<td class="col-medium">United States (Des Moines, Iowa)</td>
+<td class="col-compact">Restored; investigation ongoing</td>
+<td class="col-source"><a href="https://www.kcci.com/article/principal-says-ai-cyberattack-caused-outage-affecting-millions/74736076">KCCI</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 15</td>
+<td class="col-medium">Redsys payment gateway breach</td>
+<td class="col-wide">Spain's main payment processor confirmed attackers breached part of its online payment gateway (detected Nov 30); Spanish media report ~500,000 payment cards may be exposed.</td>
+<td class="col-medium">Spain</td>
+<td class="col-compact">Contained</td>
+<td class="col-source"><a href="https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/">BleepingComputer</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 15</td>
+<td class="col-medium">DEUTZ SerDia update hijack (supply chain)</td>
+<td class="col-wide">Attackers using an ARTEX-style agentic AI framework hijacked DEUTZ's SerDia engine-diagnostic update channel, pushing an infostealer to 1,000+ devices at hundreds of enterprises.</td>
+<td class="col-medium">Germany (customers global)</td>
+<td class="col-compact">Investigating</td>
+<td class="col-source"><a href="https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/">BleepingComputer</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 15</td>
+<td class="col-medium">Hostile Harbor phishing kit</td>
+<td class="col-wide">Automated adversary-in-the-middle phishing kit hijacked more than 2,800 Microsoft 365 accounts across 265 organizations.</td>
+<td class="col-medium">Global</td>
+<td class="col-compact">Ongoing</td>
+<td class="col-source"><a href="https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/">BleepingComputer</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 15</td>
+<td class="col-medium">Missouri and Virginia state cyber actions</td>
+<td class="col-wide">Missouri declared a cyber state of emergency over attacks on unemployment systems; Virginia disclosed a separate breach of eight state systems.</td>
+<td class="col-medium">United States (Missouri, Virginia)</td>
+<td class="col-compact">Ongoing</td>
+<td class="col-source"><a href="https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/">SecurityWeek</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 16</td>
+<td class="col-medium">Redis GitHub account hijacks</td>
+<td class="col-wide">Attackers used two Redis engineers' GitHub accounts to push 26 secret-dumping workflows across nine repositories, potentially exposing AWS, GitHub App and Linux package-signing keys. No tampered release found.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-compact">Investigating</td>
+<td class="col-source"><a href="https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html">The Hacker News</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 16</td>
+<td class="col-medium">Julia programming language CI compromise</td>
+<td class="col-wide">Attackers stole live CI secrets used to build and publish Julia, including four AWS access keys and two PyPI publishing tokens; access mitigated and no tampered user downloads reported.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-compact">Confirmed (mitigated)</td>
+<td class="col-source"><a href="https://discourse.julialang.org/t/security-advisory-no-user-action-required-wide-scale-compromise-of-ci-secrets/143871">Julia Community Advisory</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 16</td>
+<td class="col-medium">Mercor cyberattack; Anthropic suspends work</td>
+<td class="col-wide">Forbes reported AI training-data supplier Mercor suffered a major late-November cyberattack potentially affecting OpenAI and Google; Anthropic suspended work with Mercor (no evidence its models or customer data were accessed).</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Investigating</td>
+<td class="col-source"><a href="https://www.channelnewsasia.com/business/anthropic-halts-work-ai-data-startup-mercor-after-cyberattack-forbes-reports-6722026">Reuters via CNA</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 16</td>
+<td class="col-medium">Brunello Cucinelli and Loro Piana</td>
+<td class="col-wide">Following Emperador leak-site claims, Brunello Cucinelli confirmed a cyberattack on its investor-relations web server (no operational disruption); Loro Piana said it found no evidence sensitive data was compromised.</td>
+<td class="col-medium">Italy</td>
+<td class="col-compact">Confirmed (Brunello Cucinelli); investigating</td>
+<td class="col-source"><a href="https://therecord.media/italy-fashion-ransomware-cyberattacks">The Record</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 16–18</td>
+<td class="col-medium">Charles Schwab thinkorswim Desktop outage</td>
+<td class="col-wide">Desktop trading platform went down ~3:29 AM CST Dec 16; Schwab is restoring access in phases while implementing "additional security measures." Mobile, web and Schwab.com remain available.</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Restoration in progress</td>
+<td class="col-source"><a href="https://www.aboutschwab.com/update-on-thinkorswim-desktop">Charles Schwab</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 16–17</td>
+<td class="col-medium">Province of Alberta cyberattack</td>
+<td class="col-wide">After initially denying an incident, Alberta warned 5+ million residents that a cyberattack accessed citizen personal information; the Azur group claims 523 GB of provincial data.</td>
+<td class="col-medium">Canada (Alberta)</td>
+<td class="col-compact">Confirmed; investigating</td>
+<td class="col-source"><a href="https://therecord.media/canada-alberta-cyberattack-data">The Record</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 17</td>
+<td class="col-medium">US State Department "potential security incident"</td>
+<td class="col-wide">Reuters reported an internal memo showing the State Department took some systems offline after a potential security incident; the department said it patched aggressively after the Microsoft flaw disclosure and did not confirm a breach.</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Investigating (ongoing)</td>
+<td class="col-source"><a href="https://www.reuters.com/world/us/us-state-department-takes-some-systems-offline-following-potential-security-2026-12-17/">Reuters</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 17–18</td>
+<td class="col-medium">1Password breach postmortem</td>
+<td class="col-wide">1Password detailed how its November customer-account data theft began with a fake LinkedIn job interview and malicious coding test on a developer's personal computer, pivoting via SSH to steal an internal GitHub token. Encrypted vaults and keys were not accessed.</td>
+<td class="col-medium">Canada (global customers)</td>
+<td class="col-compact">Contained; postmortem published</td>
+<td class="col-source"><a href="https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html">The Hacker News</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3>Ongoing events</h3>
+<p>These incidents started on or after Dec 4, 2026 (past 14 days), are still open as of Dec 18, 2026, and are not in the seven-day overview above. Earliest start first. Rows marked "as of" a date were not re-checked in this run. Unverified claims are marked.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th class="col-medium">Victim</th>
+<th class="col-compact">Started</th>
+<th class="col-wide">Summary</th>
+<th class="col-compact">Status</th>
+<th class="col-medium">Location</th>
+<th class="col-source">Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="col-medium">Korea Development Bank</td>
+<td class="col-compact">Dec 4</td>
+<td class="col-wide">Signs of hacking were found in its pension and banking systems.</td>
+<td class="col-compact">Investigating (as of Dec 9)</td>
+<td class="col-medium">South Korea</td>
+<td class="col-source"><a href="https://en.yna.co.kr/view/AEN20261204009000320">Yonhap</a></td>
+</tr>
+<tr>
+<td class="col-medium">NRG Energy</td>
+<td class="col-compact">Dec 4</td>
+<td class="col-wide">A third party obtained some customers' names, addresses and birth dates.</td>
+<td class="col-compact">Scope being assessed (as of Dec 9)</td>
+<td class="col-medium">United States and Canada</td>
+<td class="col-source"><a href="https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/">BleepingComputer</a></td>
+</tr>
+<tr>
+<td class="col-medium">State unemployment systems</td>
+<td class="col-compact">About Dec 4</td>
+<td class="col-wide">AI-assisted account takeovers and fraudulent claims took portals offline in at least 17 states (Maryland declared an emergency Dec 11; Missouri Dec 15; Kansas unable to take new claims since Dec 8).</td>
+<td class="col-compact">Ongoing (at least 7 states with functions unavailable as of Dec 15)</td>
+<td class="col-medium">United States</td>
+<td class="col-source"><a href="https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/">SecurityWeek</a></td>
+</tr>
+<tr>
+<td class="col-medium">Liberty Mutual (vendor)</td>
+<td class="col-compact">Dec 4–6</td>
+<td class="col-wide">Redwire emailed customers claiming 165,000 records; Liberty Mutual is investigating a vendor breach.</td>
+<td class="col-compact">Ongoing (as of Dec 9)</td>
+<td class="col-medium">United States</td>
+<td class="col-source"><a href="https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/">BleepingComputer</a></td>
+</tr>
+<tr>
+<td class="col-medium">Microsoft Exchange OWA zero-day (CVE-2026-145693)</td>
+<td class="col-compact">Dec 6</td>
+<td class="col-wide">A crafted email runs script in an OWA session; emergency mitigation was the only protection and the Dec 10 KEV deadline has passed.</td>
+<td class="col-compact">No security update (as of Dec 14)</td>
+<td class="col-medium">Global</td>
+<td class="col-source"><a href="https://portal.msrc.microsoft.com/security-guidance/advisory/CVE-2026-145693">Microsoft MSRC</a></td>
+</tr>
+<tr>
+<td class="col-medium">Nestlé</td>
+<td class="col-compact">Dec 6</td>
+<td class="col-wide">Confirmed employee, consumer and partner data was accessed; several groups claim it, with one demanding $80M by Dec 26.</td>
+<td class="col-compact">Confirmed; investigating (as of Dec 14)</td>
+<td class="col-medium">Switzerland</td>
+<td class="col-source"><a href="https://www.malwarebytes.com/blog/data-breaches/2026/12/nestle-confirms-hackers-access-employee-consumer-and-partner-data">Malwarebytes</a></td>
+</tr>
+<tr>
+<td class="col-medium">Munich Re Group (Munich Re, ERGO, MEAG)</td>
+<td class="col-compact">Dec 7</td>
+<td class="col-wide">Reinsurance and MEAG are restored, while ERGO and DKV online services remain limited; no data theft confirmed.</td>
+<td class="col-compact">Ongoing (phased restoration, as of Dec 15)</td>
+<td class="col-medium">Germany (operations worldwide)</td>
+<td class="col-source"><a href="https://www.boersen-zeitung.de/ticker/nach-hackerangriffen-munich-re-und-toechter-fahren-systeme-weiter-hoch-2">Börsen-Zeitung (dpa-AFX)</a></td>
+</tr>
+<tr>
+<td class="col-medium">Latitude.sh (Megaport)</td>
+<td class="col-compact">Dec 7</td>
+<td class="col-wide">Small number of servers compromised; automation platform is being rebuilt on new infrastructure while active bare-metal servers keep running.</td>
+<td class="col-compact">Ongoing (rebuilding, as of Dec 16)</td>
+<td class="col-medium">Global</td>
+<td class="col-source"><a href="https://status.latitude.sh/">Latitude.sh status</a></td>
+</tr>
+<tr>
+<td class="col-medium">US State Department (SHIFTS)</td>
+<td class="col-compact">Dec 7–8</td>
+<td class="col-wide">Embassy vendor-payment system shut down after a breach; workaround in place (separate from the Dec 17 Reuters report).</td>
+<td class="col-compact">Ongoing (as of Dec 9)</td>
+<td class="col-medium">United States (embassies worldwide)</td>
+<td class="col-source"><a href="https://therecord.media/state-department-confirms-cyberattack-on-diplomat-payment-system">The Record</a></td>
+</tr>
+<tr>
+<td class="col-medium">Fortra (Cobalt Strike)</td>
+<td class="col-compact">Dec 8</td>
+<td class="col-wide">Every license key was revoked after an "AI-driven cybersecurity event."</td>
+<td class="col-compact">Investigating (as of Dec 9)</td>
+<td class="col-medium">Global</td>
+<td class="col-source"><a href="https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack">Dark Reading</a></td>
+</tr>
+<tr>
+<td class="col-medium">AGCO (PTx unit)</td>
+<td class="col-compact">Dec 8</td>
+<td class="col-wide">Intrusion left some PTx precision-agriculture facilities unavailable and delayed orders.</td>
+<td class="col-compact">Ongoing (as of Dec 9)</td>
+<td class="col-medium">United States (operations global)</td>
+<td class="col-source"><a href="https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/">BleepingComputer</a></td>
+</tr>
+<tr>
+<td class="col-medium">CGI Advantage (state ERP and payment platform)</td>
+<td class="col-compact">Dec 8</td>
+<td class="col-wide">Hosted Advantage environments were taken offline after suspicious Phoenix database access across at least 9 states; Iowa restored Dec 11 and Illinois Dec 12, while Colorado CORE remained down into Dec 14.</td>
+<td class="col-compact">Partially restored; investigation ongoing (as of Dec 16)</td>
+<td class="col-medium">United States (at least 9 states, including Iowa)</td>
+<td class="col-source"><a href="https://www.klzradio.com/for-freedom-and-truth/colorado/2026/12/14/colorado-state-financial-system-core-cybersecurity-outage/">KLZ</a></td>
+</tr>
+<tr>
+<td class="col-medium">Athene (Apollo)</td>
+<td class="col-compact">Dec 9 (disclosed Dec 14)</td>
+<td class="col-wide">Unauthorized activity detected in customer and producer portals; expects a "substantial number" of individuals' personal data was accessed.</td>
+<td class="col-compact">Investigating</td>
+<td class="col-medium">United States</td>
+<td class="col-source"><a href="https://www.athene.com/facts">Athene</a>, <a href="https://www.reuters.com/technology/apollos-athene-reveals-data-breach-ai-fuelled-hacks-surge-2026-12-14/">Reuters</a></td>
+</tr>
+<tr>
+<td class="col-medium">French Treasury (Direction générale du Trésor)</td>
+<td class="col-compact">Dec 9–10 (disclosed Dec 12)</td>
+<td class="col-wide">Confirmed cyber intrusion under investigation.</td>
+<td class="col-compact">Ongoing (as of Dec 15)</td>
+<td class="col-medium">France</td>
+<td class="col-source"><a href="https://therecord.media/">The Record</a></td>
+</tr>
+<tr>
+<td class="col-medium">US Cyber Command (unconfirmed)</td>
+<td class="col-compact">Dec 10 (reported)</td>
+<td class="col-wide">Reported incident; unconfirmed publicly.</td>
+<td class="col-compact">Unconfirmed (as of Dec 14)</td>
+<td class="col-medium">United States</td>
+<td class="col-source"><a href="https://www.reuters.com/">Reuters</a></td>
+</tr>
+<tr>
+<td class="col-medium">UK Atomic Energy Authority</td>
+<td class="col-compact">Dec 10</td>
+<td class="col-wide">Contained cyber incident; systems recovering.</td>
+<td class="col-compact">Contained; recovering (as of Dec 14)</td>
+<td class="col-medium">United Kingdom</td>
+<td class="col-source"><a href="https://therecord.media/">The Record</a></td>
+</tr>
+<tr>
+<td class="col-medium">Vimo state health-insurance marketplaces</td>
+<td class="col-compact">Dec 10–15</td>
+<td class="col-wide">State ACA marketplace disruption across 9 states; platforms restored while investigation continues.</td>
+<td class="col-compact">Restored; investigation ongoing (as of Dec 16)</td>
+<td class="col-medium">United States (9 states)</td>
+<td class="col-source"><a href="https://www.securityweek.com/">SecurityWeek</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2>Critical events</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th class="col-compact">Date</th>
+<th class="col-medium">Event</th>
+<th class="col-wide">Why it ranks here</th>
+<th class="col-source">Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="col-compact">Dec 16–18</td>
+<td class="col-medium">28 CISA KEV additions in 7 days (Cisco ASA/FTD, SAP NetWeaver, FortiWeb, Barracuda ESG, vCenter) plus ServiceNow &amp; SonicWall</td>
+<td class="col-wide">Edge firewalls, VPNs, email gateways, ERP and virtualization management are all under active attack with federal patch deadlines hitting Dec 18–20.</td>
+<td class="col-source"><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV</a>, <a href="https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html">The Hacker News</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 13–18</td>
+<td class="col-medium">Omaha and Douglas County government outage linked to NemesIIS</td>
+<td class="col-wide">Regional government just south of Sioux City; 70 agencies disrupted since Dec 13 with weeks of recovery ahead and potential exposure of payment, tax, health and court records.</td>
+<td class="col-source"><a href="https://nebraskaexaminer.com/2026/12/17/omaha-cyberattack-linked-to-others-targeting-state-and-local-governments/">Nebraska Examiner</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 14–18</td>
+<td class="col-medium">NemesIIS Autohunt worm, Trend Micro breach and State Department offline systems</td>
+<td class="col-wide">Unpatched IIS servers are now compromised automatically without operator action, and patching alone does not remove persistence.</td>
+<td class="col-source"><a href="https://therecord.media/nemesiis-autohunt">The Record</a>, <a href="https://www.reuters.com/world/us/us-state-department-takes-some-systems-offline-following-potential-security-2026-12-17/">Reuters</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 14–18</td>
+<td class="col-medium">US financial-services wave (Allstate, MetLife, Athene, Principal, Schwab thinkorswim)</td>
+<td class="col-wide">Four major insurers/retirement providers hit by AI-assisted or portal intrusions, plus a multi-day phased security restoration on Schwab's desktop trading platform.</td>
+<td class="col-source"><a href="https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/">SecurityWeek</a>, <a href="https://www.aboutschwab.com/update-on-thinkorswim-desktop">Charles Schwab</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 11–18</td>
+<td class="col-medium">Britain's 22-brand Christmas breach wave via shared suppliers (Yotpo, Apexx)</td>
+<td class="col-wide">Demonstrates cascading third-party SaaS and payment-platform risk across retail, travel and healthcare ahead of holiday shopping.</td>
+<td class="col-source"><a href="https://therecord.media/british-brands-report-wave-of-christmas-breaches">The Record</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2>Ransomware victims</h2>
+<p>Earliest to latest by date listed or disclosed in the Dec 11 – Dec 18 window. Leak-site listings are unverified unless independently confirmed.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th class="col-compact">Date</th>
+<th class="col-medium">Victim</th>
+<th class="col-compact">Group</th>
+<th class="col-medium">Location</th>
+<th class="col-compact">Status</th>
+<th class="col-wide">Notes</th>
+<th class="col-source">Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="col-compact">Dec 11</td>
+<td class="col-medium">Arup Group</td>
+<td class="col-compact">N0n</td>
+<td class="col-medium">United Kingdom</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">Group claims 6.69 TB of offshore-wind engineering data.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/QXJ1cCBHcm91cCBMdGRATjBu">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 11</td>
+<td class="col-medium">Cegedim; Colorado Office of the State Public Defender</td>
+<td class="col-compact">Scarlettgroup</td>
+<td class="col-medium">France; United States (Colorado)</td>
+<td class="col-compact">Cegedim confirmed Ivanti ITSM theft; listings unverified</td>
+<td class="col-wide">Healthcare-software provider and state legal agency listed.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/Y2VnZWRpbS5jb21AU2NhcmxldHRncm91cA">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 11</td>
+<td class="col-medium">Pizza Hut, LLC</td>
+<td class="col-compact">Inception</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">Group claims 79 GB, including eight years of payroll records.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/UGl6emEgSHV0LCBMTENASW5jZXB0aW9u">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 11</td>
+<td class="col-medium">Anchor Glass Container</td>
+<td class="col-compact">SilentVault</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">Glass-packaging manufacturer listed.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/QW5jaG9yIEdsYXNzIENvbnRhaW5lciBDb3Jwb3JhdGlvbkBTaWxlbnRWYXVsdA">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 12</td>
+<td class="col-medium">City of Moraine (Ohio), Santa Clara Pueblo, Brazosport College and 7 others</td>
+<td class="col-compact">Shard</td>
+<td class="col-medium">United States; Canada</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">10 listings posted in about six minutes.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/Q2l0eSBvZiBNb3JhaW5lQFNoYXJk">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 12</td>
+<td class="col-medium">Donor Alliance</td>
+<td class="col-compact">Rhysida</td>
+<td class="col-medium">United States (Colorado, Wyoming)</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">Organ and tissue procurement organization listed.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/RG9ub3IgQWxsaWFuY2VAcmh5c2lkYQ">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 12</td>
+<td class="col-medium">Carvana Co.; Arthrex</td>
+<td class="col-compact">Inception</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">Group claims 1.8 TB from Carvana and 731 GB from Arthrex.</td>
+<td class="col-source"><a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 15</td>
+<td class="col-medium">Fannie Mae; Gucci; Prada Group</td>
+<td class="col-compact">Emperador</td>
+<td class="col-medium">United States; Italy</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">Claims Tableau PII master (40,967 rows) from Fannie Mae, plus e-commerce/brand data from Gucci and Prada.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/RmFubmllIE1hZUBlbXBlcmFkb3I">ransomware.live (Fannie Mae)</a>, <a href="https://www.ransomware.live/id/R3VjY2lAZW1wZXJhZG9y">ransomware.live (Gucci)</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 16</td>
+<td class="col-medium"><strong>Mayo Clinic (Rochester)</strong></td>
+<td class="col-compact">Tempest</td>
+<td class="col-medium">United States (Rochester, Minnesota)</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">New group claims 27-year blood-donor registry export (97,019 donor profiles).</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/TUFZTyBDTElOSUMgKFJPQ0hFU1RFUilAVGVtcGVzdA">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 16</td>
+<td class="col-medium"><strong>Waverly Health Center</strong></td>
+<td class="col-compact">RunSomeWares</td>
+<td class="col-medium">United States (Waverly, Iowa)</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">Iowa critical-access hospital listed on leak site.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/V2F2ZXJseSBIZWFsdGggQ2VudGVyQFJ1blNvbWVXYXJlcw">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 16</td>
+<td class="col-medium">Accountor.fi; CNY Fertility</td>
+<td class="col-compact">2027 Dataleaks</td>
+<td class="col-medium">Finland; United States</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">Claims 8,655 accounting/payroll files (Accountor) and 3,499 surgical-scheduling records (CNY Fertility).</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/QWNjb3VudG9yLmZpQDIwMjcgRGF0YWxlYWtz">ransomware.live (Accountor)</a>, <a href="https://www.ransomware.live/id/Q05ZIEZlcnRpbGl0eUAyMDI3IERhdGFsZWFrcw">ransomware.live (CNY)</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 16</td>
+<td class="col-medium">Bureau of Meteorology (bom.gov.au)</td>
+<td class="col-compact">Memory Hole</td>
+<td class="col-medium">Australia</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">Australia's national weather and climate agency listed.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/Ym9tLmdvdi5hdUBNZW1vcnkgSG9sZQ">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 16–17</td>
+<td class="col-medium">Province of Alberta</td>
+<td class="col-compact">Azur</td>
+<td class="col-medium">Canada (Alberta)</td>
+<td class="col-compact">Confirmed breach; 523 GB claim unverified</td>
+<td class="col-wide">Alberta confirmed citizen personal data was accessed after initially denying the claim.</td>
+<td class="col-source"><a href="https://therecord.media/canada-alberta-cyberattack-data">The Record</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 17</td>
+<td class="col-medium">Total</td>
+<td class="col-compact">MedusaLocker</td>
+<td class="col-medium">France</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">French energy company listed as "Data is being prepared for publication."</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/VG90YWxAbWVkdXNhbG9ja2Vy">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 17</td>
+<td class="col-medium">Steptoe &amp; Johnson PLLC</td>
+<td class="col-compact">MetaEncryptor</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">National US law firm listed.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/U3RlcHRvZSAmIEpvaG5zb24gUExMQ0BtZXRhZW5jcnlwdG9y">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 17</td>
+<td class="col-medium">Marshall Municipal Utilities</td>
+<td class="col-compact">Qilin</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">Municipal utility listed on Qilin leak site.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/TWFyc2hhbGwgTXVuaWNpcGFsIFV0aWxpdGllc0BxaWxpbg">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 17</td>
+<td class="col-medium">Digitec Galaxus</td>
+<td class="col-compact">Syntax</td>
+<td class="col-medium">Switzerland</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">Swiss online retailer; group claims 450,000+ records.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/RGlnaXRlYyBHYWxheHVzQFN5bnRheA">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 17</td>
+<td class="col-medium">Prima Assicurazioni</td>
+<td class="col-compact">N0n</td>
+<td class="col-medium">Italy</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">Italian direct insurer listed as leaked/unpaid.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/UHJpbWEgQXNzaWN1cmF6aW9uaUBOMG4">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 17</td>
+<td class="col-medium">Gateway Medical Associates; Union Gap School District</td>
+<td class="col-compact">Booba Project; Aoqin</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">Claims 31 GB from Pennsylvania physician group; Washington school district listed.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/R2F0ZXdheSBNZWRpY2FsIEFzc29jaWF0ZXNAQm9vYmEgUHJvamVjdA">ransomware.live (Gateway)</a>, <a href="https://www.ransomware.live/id/VW5pb24gR2FwIFNjaG9vbCBEaXN0cmljdEBBb3Fpbg">ransomware.live (Union Gap)</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 17</td>
+<td class="col-medium">eGain</td>
+<td class="col-compact">Play</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">US enterprise software/AI customer-engagement vendor listed.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/ZUdhaW5AcGxheQ">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 17</td>
+<td class="col-medium">Blackstone; Bain Capital; eToro; Chainstack</td>
+<td class="col-compact">Emperador</td>
+<td class="col-medium">United States; Cyprus; Singapore</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">Claims document-gate submissions (Blackstone), CRM files (Bain Capital), 486,064 user accounts (eToro), and revoked API keys (Chainstack).</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/QmxhY2tzdG9uZUBlbXBlcmFkb3I">ransomware.live (Blackstone)</a>, <a href="https://www.ransomware.live/id/QmFpbiBDYXBpdGFsQGVtcGVyYWRvcg">ransomware.live (Bain)</a>, <a href="https://www.ransomware.live/id/ZVRvcm9AZW1wZXJhZG9y">ransomware.live (eToro)</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 18</td>
+<td class="col-medium">Pepsi-Cola Products Philippines (PCPPI)</td>
+<td class="col-compact">SoulGroup</td>
+<td class="col-medium">Philippines</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">Major beverage manufacturer and distributor listed.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/UGVwc2ktQ29sYSBQcm9kdWN0cyBQaGlsaXBwaW5lcywgSW5jLiAoUENQUEkpQFNvdWxHcm91cA">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 18</td>
+<td class="col-medium">AECID (Spanish Development Cooperation, El Salvador office)</td>
+<td class="col-compact">HYFLOCK</td>
+<td class="col-medium">Spain; El Salvador</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">Claims 7,724 FCAS fund items and 2,857 SharePoint documents.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/QUVDSUQgPSBTcGFuaXNoIEFnZW5jeSBmb3IgSW50ZXJuYXRpb25hbCBEZXZlbG9wbWVudCBDb29wZXJhdGlvbiAoQUVDSUQpIEVsIFNhbHZhZG9yIE9mZmljLi4uQEhZRkxPQ0s">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 18</td>
+<td class="col-medium">Kreiskrankenhaus Greiz</td>
+<td class="col-compact">INC Ransom</td>
+<td class="col-medium">Germany</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">German municipal hospital group listed.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/a3JlaXNrcmFua2VuaGF1cy1ncmVpei5kZUBpbmNyYW5zb20">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 18</td>
+<td class="col-medium"><strong>Shelby County, Indiana</strong></td>
+<td class="col-compact">Rhysida</td>
+<td class="col-medium">United States (Indiana)</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">Claims 978 GB (837,489 files) from county servers, including Circuit Court records.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/U2hlbGJ5IENvdW50eSwgSW5kaWFuYUByaHlzaWRh">ransomware.live</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2>Actively exploited vulnerabilities</h2>
+<h3>Added to the CISA KEV catalog, Dec 11 – Dec 18</h3>
+<p>CISA added <strong>28 CVEs</strong> in this window (catalog version <code>2026.12.17</code>, 1,853 total entries). CISA also removed two Ping Identity PingIDM entries (CVE-2026-80325 and CVE-2026-80326) after finding insufficient evidence of exploitation.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th class="col-compact">Date added</th>
+<th class="col-compact">CVE</th>
+<th class="col-medium">Vendor and product</th>
+<th class="col-wide">Vulnerability</th>
+<th class="col-medium">Federal deadline</th>
+<th class="col-source">Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="col-compact">Dec 11</td>
+<td class="col-compact">CVE-2026-140097</td>
+<td class="col-medium">Vite</td>
+<td class="col-wide">Improper encoding or escaping of output</td>
+<td class="col-medium">Dec 14 (passed)</td>
+<td class="col-source"><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 15</td>
+<td class="col-compact">CVE-2026-123903</td>
+<td class="col-medium">Broadcom VMware vCenter Server</td>
+<td class="col-wide">Improper authentication (AI-assisted SSO dump in 69s reported)</td>
+<td class="col-medium">Dec 18 (today)</td>
+<td class="col-source"><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV</a>, <a href="https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/">SecurityWeek</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 15</td>
+<td class="col-compact">CVE-2026-142119</td>
+<td class="col-medium">ONLYOFFICE Workspace</td>
+<td class="col-wide">Insufficient verification of data authenticity</td>
+<td class="col-medium">Dec 18 (today)</td>
+<td class="col-source"><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 16</td>
+<td class="col-compact"><strong>CVE-2026-131524</strong></td>
+<td class="col-medium">Cisco Secure Firewall ASA &amp; FTD</td>
+<td class="col-wide">Heap-based buffer overflow in VPN web server (CVSS 10.0, root RCE)</td>
+<td class="col-medium">Dec 19</td>
+<td class="col-source"><a href="https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV">Cisco</a>, <a href="https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html">The Hacker News</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 16</td>
+<td class="col-compact"><strong>CVE-2026-120017</strong></td>
+<td class="col-medium">SAP NetWeaver AS ABAP / ABAP Platform</td>
+<td class="col-wide">Missing authentication / SAML signature bypass (CVSS 10.0)</td>
+<td class="col-medium">Dec 19</td>
+<td class="col-source"><a href="https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/">SecurityWeek</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 16</td>
+<td class="col-compact"><strong>CVE-2026-142383</strong></td>
+<td class="col-medium">Fortinet FortiWeb</td>
+<td class="col-wide">Unauthenticated path traversal (CVSS 9.8; attackers plant admin accounts)</td>
+<td class="col-medium">Dec 19</td>
+<td class="col-source"><a href="https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/">SecurityWeek</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 16</td>
+<td class="col-compact">CVE-2026-145705</td>
+<td class="col-medium">Microsoft Windows</td>
+<td class="col-wide">Out-of-bounds read vulnerability</td>
+<td class="col-medium">Dec 19</td>
+<td class="col-source"><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 16</td>
+<td class="col-compact">CVE-2026-41225</td>
+<td class="col-medium">F5 BIG-IP</td>
+<td class="col-wide">Incorrect use of privileged APIs</td>
+<td class="col-medium">Dec 19</td>
+<td class="col-source"><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 16</td>
+<td class="col-compact">CVE-2026-58072 &amp; CVE-2026-58073</td>
+<td class="col-medium">Veeam Service Provider Console</td>
+<td class="col-wide">Path traversal and alternate-path authentication bypass</td>
+<td class="col-medium">Dec 19</td>
+<td class="col-source"><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 16</td>
+<td class="col-compact">CVE-2026-86934</td>
+<td class="col-medium">Claris FileMaker Server</td>
+<td class="col-wide">Authorization bypass through user-controlled key</td>
+<td class="col-medium">Dec 19</td>
+<td class="col-source"><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 16</td>
+<td class="col-compact">CVE-2025-29927</td>
+<td class="col-medium">Vercel Next.js</td>
+<td class="col-wide">Improper authorization (middleware bypass)</td>
+<td class="col-medium">Dec 19</td>
+<td class="col-source"><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 16</td>
+<td class="col-compact">CVE-2024-37152</td>
+<td class="col-medium">Argo Project Argo CD</td>
+<td class="col-wide">Improper authentication</td>
+<td class="col-medium">Dec 19</td>
+<td class="col-source"><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 16</td>
+<td class="col-compact">CVE-2024-38474 &amp; CVE-2023-45648</td>
+<td class="col-medium">Apache HTTP Server &amp; Apache Tomcat</td>
+<td class="col-wide">Output escaping (HTTP Server) and input validation (Tomcat)</td>
+<td class="col-medium">Dec 19</td>
+<td class="col-source"><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 16</td>
+<td class="col-compact">CVE-2022-0342</td>
+<td class="col-medium">Zyxel Multiple Firewalls</td>
+<td class="col-wide">Improper authentication</td>
+<td class="col-medium">Dec 19</td>
+<td class="col-source"><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 16</td>
+<td class="col-compact">CVE-2022-26771 &amp; CVE-2022-32793</td>
+<td class="col-medium">Apple Multiple Products</td>
+<td class="col-wide">Out-of-bounds write (two vulnerabilities)</td>
+<td class="col-medium">Dec 19</td>
+<td class="col-source"><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 16</td>
+<td class="col-compact">CVE-2025-46337</td>
+<td class="col-medium">ADOdb</td>
+<td class="col-wide">SQL injection</td>
+<td class="col-medium">Dec 19</td>
+<td class="col-source"><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 16</td>
+<td class="col-compact">CVE-2025-4388, CVE-2025-4576 &amp; CVE-2024-25608</td>
+<td class="col-medium">Liferay Portal and DXP</td>
+<td class="col-wide">Cross-site scripting (two, due Dec 19) and open redirect (due Dec 30)</td>
+<td class="col-medium">Dec 19 / Dec 30</td>
+<td class="col-source"><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 16</td>
+<td class="col-compact">CVE-2025-54249</td>
+<td class="col-medium">Adobe Experience Manager</td>
+<td class="col-wide">Server-side request forgery (SSRF)</td>
+<td class="col-medium">Dec 30</td>
+<td class="col-source"><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 16</td>
+<td class="col-compact">CVE-2025-4123</td>
+<td class="col-medium">Grafana</td>
+<td class="col-wide">Cross-site scripting and open redirect</td>
+<td class="col-medium">Dec 30</td>
+<td class="col-source"><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 16</td>
+<td class="col-compact">CVE-2024-3157</td>
+<td class="col-medium">Google Chromium</td>
+<td class="col-wide">Out-of-bounds write</td>
+<td class="col-medium">Dec 30</td>
+<td class="col-source"><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 17</td>
+<td class="col-compact"><strong>CVE-2026-151754</strong></td>
+<td class="col-medium">Barracuda Email Security Gateway (ESG)</td>
+<td class="col-wide">Unauthenticated OS command injection (CVSS 9.2; root + log wiping)</td>
+<td class="col-medium">Dec 20</td>
+<td class="col-source"><a href="https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html">The Hacker News</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 17</td>
+<td class="col-compact">CVE-2026-133146</td>
+<td class="col-medium">Ping Identity PingAM</td>
+<td class="col-wide">Incomplete list of disallowed inputs</td>
+<td class="col-medium">Dec 20</td>
+<td class="col-source"><a href="https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html">The Hacker News</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 17</td>
+<td class="col-compact">CVE-2026-154269</td>
+<td class="col-medium">Drupal Core</td>
+<td class="col-wide">Missing authorization</td>
+<td class="col-medium">Dec 20</td>
+<td class="col-source"><a href="https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html">The Hacker News</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3>Exploited this week but not newly added to KEV</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th class="col-compact">CVE</th>
+<th class="col-medium">Vendor and product</th>
+<th class="col-wide">Details</th>
+<th class="col-medium">Patch status</th>
+<th class="col-source">Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="col-compact">CVE-2026-142748</td>
+<td class="col-medium">Microsoft IIS (NemesIIS)</td>
+<td class="col-wide">Added to KEV Dec 8, now spreading automatically via the "NemesIIS Autohunt" worm; used in Omaha/Douglas County and Trend Micro breaches.</td>
+<td class="col-medium">Patched Dec 8 (does not remove existing persistence)</td>
+<td class="col-source"><a href="https://therecord.media/nemesiis-autohunt">The Record</a></td>
+</tr>
+<tr>
+<td class="col-compact">CVE-2026-138442</td>
+<td class="col-medium">ServiceNow AI Platform</td>
+<td class="col-wide">Unauthenticated script sandbox escape allowing arbitrary code execution (CVSS 9.3); ServiceNow detected limited exploitation before remediation.</td>
+<td class="col-medium">Patched (hosted updated; self-hosted fixes available)</td>
+<td class="col-source"><a href="https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html">The Hacker News</a></td>
+</tr>
+<tr>
+<td class="col-compact">CVE-2026-152654</td>
+<td class="col-medium">SonicWall SMA 1000 Series</td>
+<td class="col-wide">Management REST API authentication bypass (CVSS 9.8); SonicWall warns of suspected exploitation attempts (~400 appliances exposed online).</td>
+<td class="col-medium">Patched (12.4.3-04052 platform-hotfix)</td>
+<td class="col-source"><a href="https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html">The Hacker News</a></td>
+</tr>
+<tr>
+<td class="col-compact">CVE-2026-152070 &amp; CVE-2026-152079</td>
+<td class="col-medium">Acronis Backup plugin for cPanel &amp; WHM</td>
+<td class="col-wide">Two high-severity privilege-escalation flaws (CVSS 8.8) exploited in limited, targeted attacks on Linux hosting servers.</td>
+<td class="col-medium">Patched (build 1.9.3.1039)</td>
+<td class="col-source"><a href="https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html">The Hacker News</a></td>
+</tr>
+<tr>
+<td class="col-compact">CVE-2026-141110</td>
+<td class="col-medium">Citrix NetScaler SVM</td>
+<td class="col-wide">Actively exploited in the wild alongside ARTEX-style agentic attacks; not yet in KEV.</td>
+<td class="col-medium">Patched</td>
+<td class="col-source"><a href="https://www.securityweek.com/">SecurityWeek</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2>Affected companies watchlist</h2>
+<p>Alphabetized. Location is "Global" where worldwide and "Not stated" where unknown.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th class="col-medium">Company / organization</th>
+<th class="col-wide">Incident type</th>
+<th class="col-medium">Location</th>
+<th class="col-compact">Status</th>
+<th class="col-source">Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="col-medium">1Password</td>
+<td class="col-wide">Social-engineering / GitHub token breach</td>
+<td class="col-medium">Canada (global customers)</td>
+<td class="col-compact">Contained; postmortem published</td>
+<td class="col-source"><a href="https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html">The Hacker News</a></td>
+</tr>
+<tr>
+<td class="col-medium">Accountor.fi</td>
+<td class="col-wide">Ransomware / data-leak claim</td>
+<td class="col-medium">Finland</td>
+<td class="col-compact">Claimed, unverified</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/QWNjb3VudG9yLmZpQDIwMjcgRGF0YWxlYWtz">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">AGCO (PTx unit)</td>
+<td class="col-wide">Cyberattack / manufacturing disruption</td>
+<td class="col-medium">United States (operations global)</td>
+<td class="col-compact">Ongoing (as of Dec 9)</td>
+<td class="col-source"><a href="https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/">BleepingComputer</a></td>
+</tr>
+<tr>
+<td class="col-medium">Alberta (Province of)</td>
+<td class="col-wide">Government cyberattack / data theft</td>
+<td class="col-medium">Canada (Alberta)</td>
+<td class="col-compact">Confirmed; investigating</td>
+<td class="col-source"><a href="https://therecord.media/canada-alberta-cyberattack-data">The Record</a></td>
+</tr>
+<tr>
+<td class="col-medium">Allstate</td>
+<td class="col-wide">AI-driven cyberattack / app outage</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Investigating</td>
+<td class="col-source"><a href="https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/">SecurityWeek</a></td>
+</tr>
+<tr>
+<td class="col-medium">Apexx Global (Ryanair, Jet2, Virgin Atlantic)</td>
+<td class="col-wide">Third-party payment platform breach</td>
+<td class="col-medium">United Kingdom; Ireland</td>
+<td class="col-compact">Contained; investigating</td>
+<td class="col-source"><a href="https://therecord.media/british-brands-report-wave-of-christmas-breaches">The Record</a></td>
+</tr>
+<tr>
+<td class="col-medium">Arup Group</td>
+<td class="col-wide">Ransomware / data-leak claim</td>
+<td class="col-medium">United Kingdom</td>
+<td class="col-compact">Claimed, unverified</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/QXJ1cCBHcm91cCBMdGRATjBu">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Athene (Apollo)</td>
+<td class="col-wide">Portal intrusion / data breach</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Investigating</td>
+<td class="col-source"><a href="https://www.athene.com/facts">Athene</a></td>
+</tr>
+<tr>
+<td class="col-medium">Atlas Copco Group</td>
+<td class="col-wide">Cyber incident</td>
+<td class="col-medium">Sweden (operations global)</td>
+<td class="col-compact">Ongoing</td>
+<td class="col-source"><a href="https://www.securityweek.com/">SecurityWeek</a></td>
+</tr>
+<tr>
+<td class="col-medium">Bain Capital</td>
+<td class="col-wide">Ransomware / data-leak claim (Emperador)</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Claimed, unverified</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/QmFpbiBDYXBpdGFsQGVtcGVyYWRvcg">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Barnes &amp; Noble (via Yotpo)</td>
+<td class="col-wide">Third-party supplier breach</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Confirmed</td>
+<td class="col-source"><a href="https://therecord.media/british-brands-report-wave-of-christmas-breaches">The Record</a></td>
+</tr>
+<tr>
+<td class="col-medium">Blackstone</td>
+<td class="col-wide">Ransomware / data-leak claim (Emperador)</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Claimed, unverified</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/QmxhY2tzdG9uZUBlbXBlcmFkb3I">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Brunello Cucinelli</td>
+<td class="col-wide">Web-server cyberattack</td>
+<td class="col-medium">Italy</td>
+<td class="col-compact">Confirmed (no ops impact)</td>
+<td class="col-source"><a href="https://therecord.media/italy-fashion-ransomware-cyberattacks">The Record</a></td>
+</tr>
+<tr>
+<td class="col-medium">Bureau of Meteorology (bom.gov.au)</td>
+<td class="col-wide">Ransomware / data-leak claim</td>
+<td class="col-medium">Australia</td>
+<td class="col-compact">Claimed, unverified</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/Ym9tLmdvdi5hdUBNZW1vcnkgSG9sZQ">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">CDS Superstores (The Range, Wilko, Homebase)</td>
+<td class="col-wide">Retail customer data breach</td>
+<td class="col-medium">United Kingdom</td>
+<td class="col-compact">Confirmed</td>
+<td class="col-source"><a href="https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident">The Guardian</a></td>
+</tr>
+<tr>
+<td class="col-medium">CGI Advantage</td>
+<td class="col-wide">Hosted ERP / state payment outage</td>
+<td class="col-medium">United States (9+ states, incl. Iowa)</td>
+<td class="col-compact">Partially restored; investigating</td>
+<td class="col-source"><a href="https://www.klzradio.com/for-freedom-and-truth/colorado/2026/12/14/colorado-state-financial-system-core-cybersecurity-outage/">KLZ</a></td>
+</tr>
+<tr>
+<td class="col-medium">Charles Schwab (thinkorswim Desktop)</td>
+<td class="col-wide">Platform outage / security restoration</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Phased restoration in progress</td>
+<td class="col-source"><a href="https://www.aboutschwab.com/update-on-thinkorswim-desktop">Charles Schwab</a></td>
+</tr>
+<tr>
+<td class="col-medium">City of Omaha and Douglas County (DOTComm)</td>
+<td class="col-wide">Municipal cyberattack (NemesIIS)</td>
+<td class="col-medium">United States (Omaha, Nebraska)</td>
+<td class="col-compact">Ongoing</td>
+<td class="col-source"><a href="https://nebraskaexaminer.com/2026/12/17/omaha-cyberattack-linked-to-others-targeting-state-and-local-governments/">Nebraska Examiner</a></td>
+</tr>
+<tr>
+<td class="col-medium">Cleo (WebEDI)</td>
+<td class="col-wide">Service outage</td>
+<td class="col-medium">Global (US customers)</td>
+<td class="col-compact">Resolved (Dec 15)</td>
+<td class="col-source"><a href="https://status.cleo.com/">Cleo Status</a></td>
+</tr>
+<tr>
+<td class="col-medium">CNY Fertility</td>
+<td class="col-wide">Ransomware / data-leak claim</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Claimed, unverified</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/Q05ZIEZlcnRpbGl0eUAyMDI3IERhdGFsZWFrcw">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">DEUTZ AG (SerDia)</td>
+<td class="col-wide">Software supply-chain update hijack</td>
+<td class="col-medium">Germany (customers global)</td>
+<td class="col-compact">Investigating</td>
+<td class="col-source"><a href="https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/">BleepingComputer</a></td>
+</tr>
+<tr>
+<td class="col-medium">Digitec Galaxus</td>
+<td class="col-wide">Ransomware / data-leak claim</td>
+<td class="col-medium">Switzerland</td>
+<td class="col-compact">Claimed, unverified</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/RGlnaXRlYyBHYWxheHVzQFN5bnRheA">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">eGain</td>
+<td class="col-wide">Ransomware / data-leak claim</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Claimed, unverified</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/ZUdhaW5AcGxheQ">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">eToro</td>
+<td class="col-wide">Ransomware / data-leak claim (Emperador)</td>
+<td class="col-medium">Cyprus</td>
+<td class="col-compact">Claimed, unverified</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/ZVRvcm9AZW1wZXJhZG9y">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Fannie Mae</td>
+<td class="col-wide">Ransomware / data-leak claim (Emperador)</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Claimed, unverified</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/RmFubmllIE1hZUBlbXBlcmFkb3I">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Fortra (Cobalt Strike)</td>
+<td class="col-wide">AI-driven cyber incident / key revocation</td>
+<td class="col-medium">Global</td>
+<td class="col-compact">Investigating (as of Dec 9)</td>
+<td class="col-source"><a href="https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack">Dark Reading</a></td>
+</tr>
+<tr>
+<td class="col-medium">Gucci</td>
+<td class="col-wide">Ransomware / data-leak claim (Emperador)</td>
+<td class="col-medium">Italy</td>
+<td class="col-compact">Claimed, unverified</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/R3VjY2lAZW1wZXJhZG9y">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Julia (programming language)</td>
+<td class="col-wide">CI secrets theft (AWS, PyPI)</td>
+<td class="col-medium">Not stated</td>
+<td class="col-compact">Confirmed (mitigated)</td>
+<td class="col-source"><a href="https://discourse.julialang.org/t/security-advisory-no-user-action-required-wide-scale-compromise-of-ci-secrets/143871">Julia Community Advisory</a></td>
+</tr>
+<tr>
+<td class="col-medium">Kreiskrankenhaus Greiz</td>
+<td class="col-wide">Ransomware / data-leak claim</td>
+<td class="col-medium">Germany</td>
+<td class="col-compact">Claimed, unverified</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/a3JlaXNrcmFua2VuaGF1cy1ncmVpei5kZUBpbmNyYW5zb20">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Lakeland</td>
+<td class="col-wide">Third-party retail data breach</td>
+<td class="col-medium">United Kingdom</td>
+<td class="col-compact">Confirmed</td>
+<td class="col-source"><a href="https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident">The Guardian</a></td>
+</tr>
+<tr>
+<td class="col-medium">Latitude.sh (Megaport)</td>
+<td class="col-wide">Infrastructure compromise / rebuild</td>
+<td class="col-medium">Global</td>
+<td class="col-compact">Ongoing (rebuilding)</td>
+<td class="col-source"><a href="https://status.latitude.sh/">Latitude.sh status</a></td>
+</tr>
+<tr>
+<td class="col-medium">Liberty Mutual</td>
+<td class="col-wide">Third-party vendor breach</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Ongoing (as of Dec 9)</td>
+<td class="col-source"><a href="https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/">BleepingComputer</a></td>
+</tr>
+<tr>
+<td class="col-medium">Marshall Municipal Utilities</td>
+<td class="col-wide">Ransomware / data-leak claim</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Claimed, unverified</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/TWFyc2hhbGwgTXVuaWNpcGFsIFV0aWxpdGllc0BxaWxpbg">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Mayo Clinic (Rochester)</td>
+<td class="col-wide">Ransomware / blood-donor claim</td>
+<td class="col-medium">United States (Rochester, Minnesota)</td>
+<td class="col-compact">Claimed, unverified</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/TUFZTyBDTElOSUMgKFJPQ0hFU1RFUilAVGVtcGVzdA">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Mercor</td>
+<td class="col-wide">Cyberattack (AI training-data supplier)</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Investigating</td>
+<td class="col-source"><a href="https://www.channelnewsasia.com/business/anthropic-halts-work-ai-data-startup-mercor-after-cyberattack-forbes-reports-6722026">Reuters via CNA</a></td>
+</tr>
+<tr>
+<td class="col-medium">Meta (Facebook, Instagram, WhatsApp)</td>
+<td class="col-wide">Service outage</td>
+<td class="col-medium">Global</td>
+<td class="col-compact">Resolved (Dec 14)</td>
+<td class="col-source"><a href="https://www.bleepingcomputer.com/">BleepingComputer</a></td>
+</tr>
+<tr>
+<td class="col-medium">MetLife</td>
+<td class="col-wide">Group-benefits portal breach</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Investigating</td>
+<td class="col-source"><a href="https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/">SecurityWeek</a></td>
+</tr>
+<tr>
+<td class="col-medium">Microsoft Azure (Storage &amp; West Europe DNS)</td>
+<td class="col-wide">Cloud service outages (not cyberattacks)</td>
+<td class="col-medium">Global; Europe</td>
+<td class="col-compact">Mitigated (Dec 13–14)</td>
+<td class="col-source"><a href="https://azure.status.microsoft/en-us/status/history/">Azure Status</a></td>
+</tr>
+<tr>
+<td class="col-medium">Munich Re Group (Munich Re, ERGO, MEAG)</td>
+<td class="col-wide">Cyberattack / phased restoration</td>
+<td class="col-medium">Germany (operations worldwide)</td>
+<td class="col-compact">Ongoing (phased restoration)</td>
+<td class="col-source"><a href="https://www.boersen-zeitung.de/ticker/nach-hackerangriffen-munich-re-und-toechter-fahren-systeme-weiter-hoch-2">Börsen-Zeitung (dpa-AFX)</a></td>
+</tr>
+<tr>
+<td class="col-medium">Nestlé</td>
+<td class="col-wide">Data breach / extortion claims</td>
+<td class="col-medium">Switzerland</td>
+<td class="col-compact">Confirmed; investigating</td>
+<td class="col-source"><a href="https://www.malwarebytes.com/blog/data-breaches/2026/12/nestle-confirms-hackers-access-employee-consumer-and-partner-data">Malwarebytes</a></td>
+</tr>
+<tr>
+<td class="col-medium">NSW Police Force</td>
+<td class="col-wide">Third-party provider breach</td>
+<td class="col-medium">Australia (New South Wales)</td>
+<td class="col-compact">Investigating</td>
+<td class="col-source"><a href="https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-everything-we-know-so-far-on-data-hacking-crisis">The Guardian</a></td>
+</tr>
+<tr>
+<td class="col-medium">Oracle (N0n claim — stale)</td>
+<td class="col-wide">Unverified legacy-ad-data claim</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Stale; no OCI/ERP/OIC impact</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/T3JhY2xlQE4wbg">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Pepsi-Cola Products Philippines (PCPPI)</td>
+<td class="col-wide">Ransomware / data-leak claim</td>
+<td class="col-medium">Philippines</td>
+<td class="col-compact">Claimed, unverified</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/UGVwc2ktQ29sYSBQcm9kdWN0cyBQaGlsaXBwaW5lcywgSW5jLiAoUENQUEkpQFNvdWxHcm91cA">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Pizza Hut, LLC</td>
+<td class="col-wide">Ransomware / data-leak claim</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Claimed, unverified</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/UGl6emEgSHV0LCBMTENASW5jZXB0aW9u">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Prada Group</td>
+<td class="col-wide">Ransomware / data-leak claim (Emperador)</td>
+<td class="col-medium">Italy</td>
+<td class="col-compact">Claimed, unverified</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/UHJhZGEgR3JvdXBAZW1wZXJhZG9y">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Principal Financial Group</td>
+<td class="col-wide">Cyberattack (AI indicators) / 12-day outage</td>
+<td class="col-medium">United States (Des Moines, Iowa)</td>
+<td class="col-compact">Restored; investigating</td>
+<td class="col-source"><a href="https://www.kcci.com/article/principal-says-ai-cyberattack-caused-outage-affecting-millions/74736076">KCCI</a></td>
+</tr>
+<tr>
+<td class="col-medium">Redis</td>
+<td class="col-wide">Engineer GitHub account hijacks / CI secrets</td>
+<td class="col-medium">Not stated</td>
+<td class="col-compact">Investigating</td>
+<td class="col-source"><a href="https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html">The Hacker News</a></td>
+</tr>
+<tr>
+<td class="col-medium">Redsys</td>
+<td class="col-wide">Payment gateway breach</td>
+<td class="col-medium">Spain</td>
+<td class="col-compact">Contained</td>
+<td class="col-source"><a href="https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/">BleepingComputer</a></td>
+</tr>
+<tr>
+<td class="col-medium">Shelby County, Indiana</td>
+<td class="col-wide">Ransomware / data-leak claim (Rhysida)</td>
+<td class="col-medium">United States (Indiana)</td>
+<td class="col-compact">Claimed, unverified</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/U2hlbGJ5IENvdW50eSwgSW5kaWFuYUByaHlzaWRh">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Steptoe &amp; Johnson PLLC</td>
+<td class="col-wide">Ransomware / data-leak claim</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Claimed, unverified</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/U3RlcHRvZSAmIEpvaG5zb24gUExMQ0BtZXRhZW5jcnlwdG9y">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">TM Lewin (via Yotpo)</td>
+<td class="col-wide">Third-party supplier breach</td>
+<td class="col-medium">United Kingdom</td>
+<td class="col-compact">Confirmed</td>
+<td class="col-source"><a href="https://therecord.media/british-brands-report-wave-of-christmas-breaches">The Record</a></td>
+</tr>
+<tr>
+<td class="col-medium">Trend Micro</td>
+<td class="col-wide">Partner-portal breach (NemesIIS)</td>
+<td class="col-medium">Japan (global company)</td>
+<td class="col-compact">Confirmed</td>
+<td class="col-source"><a href="https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/">Help Net Security</a></td>
+</tr>
+<tr>
+<td class="col-medium">US State Department</td>
+<td class="col-wide">Systems taken offline ("potential security incident")</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Investigating (ongoing)</td>
+<td class="col-source"><a href="https://www.reuters.com/world/us/us-state-department-takes-some-systems-offline-following-potential-security-2026-12-17/">Reuters</a></td>
+</tr>
+<tr>
+<td class="col-medium">Waverly Health Center</td>
+<td class="col-wide">Ransomware / data-leak claim</td>
+<td class="col-medium">United States (Waverly, Iowa)</td>
+<td class="col-compact">Claimed, unverified</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/V2F2ZXJseSBIZWFsdGggQ2VudGVyQFJ1blNvbWVXYXJlcw">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Woolworths Group</td>
+<td class="col-wide">Dual cyberattacks / online shopping outage</td>
+<td class="col-medium">Australia and New Zealand</td>
+<td class="col-compact">Ongoing (offline until 2027)</td>
+<td class="col-source"><a href="https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest">The Guardian</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2>Threat actor activity</h2>
+<p>Sorted most to least active by ransomware.live leak-site listings between Dec 11 at 8:00 AM CST and Dec 18 at 8:15 AM CST (<strong>688 total listings</strong>). N0n and Everest are counted separately (Everest had 0 new listings in this window).</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th class="col-medium">Threat actor</th>
+<th class="col-medium">Count (7-day window)</th>
+<th class="col-medium">Active dates</th>
+<th class="col-wide">Notable targets / notes</th>
+<th class="col-source">Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="col-medium">MedusaLocker</td>
+<td class="col-medium">162</td>
+<td class="col-medium">Dec 11–18</td>
+<td class="col-wide">Surge driven heavily by a Dec 18 bulk dump of generic/unnamed archive files alongside named claims such as Total (France).</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/VG90YWxAbWVkdXNhbG9ja2Vy">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">2027 Dataleaks</td>
+<td class="col-medium">84</td>
+<td class="col-medium">Dec 11–17</td>
+<td class="col-wide">High-volume Dec 16 batch including UK law firms, Accountor.fi and CNY Fertility.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/QWNjb3VudG9yLmZpQDIwMjcgRGF0YWxlYWtz">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">The Gentlemen</td>
+<td class="col-medium">50</td>
+<td class="col-medium">Dec 11–17</td>
+<td class="col-wide">Broad mid-market targeting across North America and Europe.</td>
+<td class="col-source"><a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">N0n</td>
+<td class="col-medium">50</td>
+<td class="col-medium">Dec 11–17</td>
+<td class="col-wide">Arup Group (UK), Prima Assicurazioni (Italy); counted separately from Everest. Oracle claim from Dec 7 remains unchanged.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/UHJpbWEgQXNzaWN1cmF6aW9uaUBOMG4">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">BrainCipher</td>
+<td class="col-medium">22</td>
+<td class="col-medium">Dec 11–17</td>
+<td class="col-wide">Cross-sector enterprise extortion listings.</td>
+<td class="col-source"><a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Memory Hole</td>
+<td class="col-medium">20</td>
+<td class="col-medium">Dec 11–17</td>
+<td class="col-wide">Includes Australia's Bureau of Meteorology (bom.gov.au).</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/Ym9tLmdvdi5hdUBNZW1vcnkgSG9sZQ">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Qilin</td>
+<td class="col-medium">19</td>
+<td class="col-medium">Dec 11–17</td>
+<td class="col-wide">Includes Marshall Municipal Utilities (US) and Hallcon.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/TWFyc2hhbGwgTXVuaWNpcGFsIFV0aWxpdGllc0BxaWxpbg">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Gorgona</td>
+<td class="col-medium">16</td>
+<td class="col-medium">Dec 11–17</td>
+<td class="col-wide">Steady mid-week leak-site activity.</td>
+<td class="col-source"><a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Play</td>
+<td class="col-medium">13</td>
+<td class="col-medium">Dec 11–17</td>
+<td class="col-wide">Includes eGain (US) and European manufacturing/services firms.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/ZUdhaW5AcGxheQ">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Shard</td>
+<td class="col-medium">13</td>
+<td class="col-medium">Dec 11–16</td>
+<td class="col-wide">Batch of 10 US/Canada municipal and education listings on Dec 12 (City of Moraine, Brazosport College).</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/Q2l0eSBvZiBNb3JhaW5lQFNoYXJk">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">MetaEncryptor</td>
+<td class="col-medium">11</td>
+<td class="col-medium">Dec 11–17</td>
+<td class="col-wide">Includes US law firm Steptoe &amp; Johnson PLLC.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/U3RlcHRvZSAmIEpvaG5zb24gUExMQ0BtZXRhZW5jcnlwdG9y">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Sanguis</td>
+<td class="col-medium">11</td>
+<td class="col-medium">Dec 11–17</td>
+<td class="col-wide">Enterprise extortion listings.</td>
+<td class="col-source"><a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Tempest</td>
+<td class="col-medium">11</td>
+<td class="col-medium">Dec 11–17</td>
+<td class="col-wide">New group claiming Mayo Clinic (Rochester) blood-donor registry.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/TUFZTyBDTElOSUMgKFJPQ0hFU1RFUilAVGVtcGVzdA">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Rhysida</td>
+<td class="col-medium">10</td>
+<td class="col-medium">Dec 11–18</td>
+<td class="col-wide">Shelby County, Indiana (978 GB) and Donor Alliance.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/U2hlbGJ5IENvdW50eSwgSW5kaWFuYUByaHlzaWRh">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Emperador</td>
+<td class="col-medium">10</td>
+<td class="col-medium">Dec 15–17</td>
+<td class="col-wide">High-profile unverified claims: Blackstone, Bain Capital, eToro, Chainstack, Fannie Mae, Gucci and Prada.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/QmxhY2tzdG9uZUBlbXBlcmFkb3I">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Genesis</td>
+<td class="col-medium">10</td>
+<td class="col-medium">Dec 16</td>
+<td class="col-wide">Dec 16 wave hitting US accounting, financial and technology firms.</td>
+<td class="col-source"><a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Orova</td>
+<td class="col-medium">10</td>
+<td class="col-medium">Dec 11–17</td>
+<td class="col-wide">Mid-market extortion listings.</td>
+<td class="col-source"><a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Ven0m</td>
+<td class="col-medium">10</td>
+<td class="col-medium">Dec 11–17</td>
+<td class="col-wide">Cross-sector leak-site postings.</td>
+<td class="col-source"><a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">NightSpire</td>
+<td class="col-medium">9</td>
+<td class="col-medium">Dec 11–18</td>
+<td class="col-wide">US legal, manufacturing and energy targets (Runergy USA).</td>
+<td class="col-source"><a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Vortex</td>
+<td class="col-medium">9</td>
+<td class="col-medium">Dec 11–18</td>
+<td class="col-wide">Includes Caliburn and industrial targets.</td>
+<td class="col-source"><a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Akira</td>
+<td class="col-medium">8</td>
+<td class="col-medium">Dec 11–14</td>
+<td class="col-wide">Infrastructure disrupted by law enforcement on Dec 14.</td>
+<td class="col-source"><a href="https://therecord.media/">The Record</a></td>
+</tr>
+<tr>
+<td class="col-medium">INC Ransom</td>
+<td class="col-medium">8</td>
+<td class="col-medium">Dec 11–18</td>
+<td class="col-wide">Includes Kreiskrankenhaus Greiz (German hospital) and US insurance agency.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/a3JlaXNrcmFua2VuaGF1cy1ncmVpei5kZUBpbmNyYW5zb20">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Scarlettgroup</td>
+<td class="col-medium">7</td>
+<td class="col-medium">Dec 11–16</td>
+<td class="col-wide">Listed Cegedim and Colorado Office of the State Public Defender.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/Y2VnZWRpbS5jb21AU2NhcmxldHRncm91cA">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">LockBit 5</td>
+<td class="col-medium">6</td>
+<td class="col-medium">Dec 11–17</td>
+<td class="col-wide">European industrial and commercial targets.</td>
+<td class="col-source"><a href="https://www.ransomware.live/">ransomware.live</a></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Not counted:</strong></p>
+<ul>
+<li><strong>NemesIIS exploiters ("Autohunt" worm).</strong> Uncounted infections globally; Sophos saw activity on 1,600+ servers at 1,200+ customers, and Omaha officials tied their breach to a wider campaign hitting 80+ US government agencies. (<a href="https://therecord.media/nemesiis-autohunt">The Record</a>)</li>
+<li><strong>ARTEX-style agentic AI attackers.</strong> Linked to the DEUTZ SerDia update hijack (1,000+ devices), AI-assisted VMware vCenter exploitation, and Citrix NetScaler SVM attacks. (<a href="https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/">BleepingComputer</a>)</li>
+<li><strong>Hostile Harbor phishing operators.</strong> Hijacked 2,800+ Microsoft 365 accounts across 265 organizations. (<a href="https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/">BleepingComputer</a>)</li>
+<li><strong>North Korean crypto theft groups.</strong> Responsible for the majority of a record $10 billion in cryptocurrency thefts in 2026, per Dec 18 reporting. (<a href="https://therecord.media/crypto-thefts-hit-record-ten-billion">The Record</a>)</li>
+<li><strong>Suspected Iranian espionage actors.</strong> Using spoofed Atlantic Council and CBS News domains to deliver backdoors (reported Dec 18). (<a href="https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html">The Hacker News</a>)</li>
+<li><strong>Azur.</strong> Claimed 523 GB from the Province of Alberta (breach confirmed by Alberta Dec 16–17). (<a href="https://therecord.media/canada-alberta-cyberattack-data">The Record</a>)</li>
+<li><strong>Unattributed actors</strong> behind Allstate, MetLife, Athene, Principal, Omaha/Douglas County, US State Department, Mercor, Redis, Julia, 1Password, Yotpo, Apexx, NSW Police, Atlas Copco and Woolworths.</li>
+<li><strong>KAZU and Akira.</strong> Disrupted by law enforcement on Dec 12 and Dec 14 respectively.</li>
+</ul>
+<h2>Recommended actions</h2>
+<ol>
+<li><strong>Emergency weekend patching (deadlines Dec 18–20).</strong> Prioritize <strong>VMware vCenter (CVE-2026-123903)</strong> and <strong>ONLYOFFICE (CVE-2026-142119)</strong> today; <strong>Cisco ASA/FTD (CVE-2026-131524)</strong>, <strong>SAP NetWeaver (CVE-2026-120017)</strong>, <strong>Fortinet FortiWeb (CVE-2026-142383)</strong>, <strong>F5 BIG-IP (CVE-2026-41225)</strong>, <strong>Veeam Service Provider Console (CVE-2026-58072/58073)</strong> and <strong>Next.js (CVE-2025-29927)</strong> by Dec 19; and <strong>Barracuda ESG (CVE-2026-151754)</strong>, <strong>PingAM (CVE-2026-133146)</strong> and <strong>Drupal Core (CVE-2026-154269)</strong> by Dec 20.</li>
+<li><strong>Patch non-KEV active exploits immediately.</strong> Verify <strong>ServiceNow AI Platform (CVE-2026-138442)</strong> updates on self-hosted instances, apply <strong>SonicWall SMA 1000</strong> hotfix <code>12.4.3-04052</code> (CVE-2026-152654) and remove management APIs from the public internet, and update <strong>Acronis Backup for cPanel/WHM</strong> to build <code>1.9.3.1039</code>.</li>
+<li><strong>Hunt for persistence before trusting a patch.</strong> On <strong>Microsoft IIS (NemesIIS)</strong>, <strong>FortiWeb</strong>, <strong>Cisco ASA/FTD</strong> and <strong>Barracuda ESG</strong>, patching does not evict already-planted web shells, rogue admin accounts or stolen credentials. Audit admin accounts, rotate IIS machine keys and VPN/TLS secrets, and check for wiped logs on Barracuda ESG.</li>
+<li><strong>Lock down developer and CI/CD pipelines.</strong> Following the <strong>1Password</strong>, <strong>Redis</strong> and <strong>Julia</strong> incidents, block SSH bridging from unmanaged personal machines to corporate developer workstations, enforce short-lived OIDC tokens instead of static GitHub/AWS/PyPI secrets, and require signed, reviewed commits for CI workflows.</li>
+<li><strong>Regional vigilance (Nebraska and Iowa).</strong> Expect multi-week delays on <strong>Omaha and Douglas County</strong> permits, tax/property records, payments and court filings; verify payment instructions by phone. Watch for phishing targeting <strong>Principal Financial</strong> retirement participants and <strong>Waverly Health Center</strong> patients/staff.</li>
+<li><strong>Vendor and SaaS exposure checks.</strong> Confirm whether your organization or customers rely on <strong>Yotpo</strong>, <strong>Apexx</strong>, <strong>Mercor</strong>, <strong>DEUTZ SerDia</strong>, <strong>Allstate</strong>, <strong>MetLife</strong>, <strong>Athene</strong> or <strong>Redsys</strong>, and treat outage- or breach-themed verification calls (including <strong>Schwab thinkorswim</strong> and <strong>Mayo Clinic</strong> donor notices) as phishing.</li>
+<li><strong>Identity and phishing defenses.</strong> Hunt for <strong>Hostile Harbor</strong> adversary-in-the-middle Microsoft 365 sign-ins and rogue OAuth consents, and enforce phishing-resistant MFA (FIDO2/passkeys) for all administrators and finance staff.</li>
+<li><strong>Oracle (N0n claim).</strong> No action is needed for OCI, ERP or OIC; the Dec 6 claim remains stale and is dropped from ongoing tracking unless N0n leaks data or Oracle comments.</li>
+</ol>
+<h2>Sources and limits</h2>
+<ul>
+<li><strong>Live checks (Dec 18, 2026, ~8:10 AM CST):</strong></li>
+<li>CISA KEV JSON feed (<code>catalogVersion 2026.12.17</code>, 1,853 entries, 28 added Dec 11–17).</li>
+<li>ransomware.live <code>victims.json</code> (688 listings in the Dec 11 8:00 AM CST – Dec 18 8:15 AM CST window; N0n/Oracle entry <code>T3JhY2xlQE4wbg</code> rechecked and unchanged).</li>
+<li>Official status pages: Cloudflare, GitHub, HashiCorp, Akamai, Cleo, OCI (all clear of major outages; Cloudflare minor HTTP response-time fix rolling out Dec 18), plus Charles Schwab thinkorswim update page.</li>
+<li>RSS feeds and articles from The Record, The Hacker News, BleepingComputer, SecurityWeek, Reuters, The Guardian, Nebraska Examiner, Omaha World-Herald, KCCI, RNZ, and Julia Community.</li>
+<li><strong>Scout and internal logs:</strong> Scout sweeps from Dec 16 through Dec 18 at 5:30 AM CST in <code>/workspace/artifacts/scout/</code>, Dec 16–17 noon digests, and <code>/workspace/internet-status/reported.md</code> through Dec 18.</li>
+<li><strong>Carried from earlier briefings and not re-opened:</strong> Ongoing-events rows marked "as of" a date (Korea Development Bank, NRG Energy, Liberty Mutual, Microsoft Exchange OWA zero-day, Nestlé, Munich Re, Latitude.sh, US State Department SHIFTS, Fortra, AGCO, CGI Advantage, French Treasury, US Cyber Command, UKAEA, Vimo). Items older than 14 days (before Dec 4) such as Monash IVF, Foxconn, Roche and TCEQ aged out of the 14-day ongoing-events table.</li>
+<li><strong>Fetch limits:</strong> Grok Bot's shared X API returned HTTP 429 rate-limit errors during this run; overnight X/Downdetector observations were drawn from the 5:30 AM CST Scout sweep. BleepingComputer and SecurityWeek RSS XML feeds had malformed XML characters, so their stories were gathered via direct article fetches, web search and Scout logs. SOCRadar's Oracle victim page returned HTTP 403.</li>
+</ul></article>
+<footer>Each item links to its original source. <a href="https://papagiglio.github.io/internet-status-digest/archive.html">All past digests</a> · <a href="https://papagiglio.github.io/internet-status-digest/feed.xml">RSS</a> · <a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></footer></body></html>
