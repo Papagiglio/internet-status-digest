@@ -11,118 +11,129 @@ footer{margin-top:2rem;border-top:1px solid #ddd;padding-top:.5rem;font-size:.85
 <header><h1><a href="https://papagiglio.github.io/internet-status-digest/">Internet &amp; Cloud Health Digest</a></h1>
 <p class="note">Major internet, cloud, AI and EDI VAN outages and cyber incidents from the past 24 hours. Published daily around noon Central (America/Chicago), with major incident alerts added as they happen.</p>
 <nav><a href="https://papagiglio.github.io/internet-status-digest/">Latest</a><a href="https://papagiglio.github.io/internet-status-digest/archive.html">Archive</a><a href="https://papagiglio.github.io/internet-status-digest/feed.xml">Subscribe (RSS)</a><a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></nav></header>
-<article><p class="note">Latest: Dec 19, 2026 · <a href="https://papagiglio.github.io/internet-status-digest/2026-12-19.html">permalink</a></p><h1>Internet &amp; Cloud Health Digest — Dec 19, 2026 (noon CST)</h1>
-<p>Source: Scout run 2026-12-19-1030.md, plus live checks (Cleo, OCI, Azure, Microsoft 365, AWS, Google Cloud, Google Workspace, cloud and EDI status pages, CISA KEV, ransomware.live, BleepingComputer, The Record, SecurityWeek, BlueVoyant, FAA NAS status, news searches)</p>
+<article><p class="note">Latest: Dec 20, 2026 · <a href="https://papagiglio.github.io/internet-status-digest/2026-12-20.html">permalink</a></p><h1>Internet &amp; Cloud Health Digest — Dec 20, 2026 (noon CST)</h1>
+<p>Source: Scout run 2026-12-20-1030.md, plus earlier Scout runs since yesterday's digest, plus live checks (Cleo 7-day history, OCI, Azure, Microsoft 365, AWS, Google Cloud, Google Workspace, EDI status pages, CISA KEV, ransomware.live, BleepingComputer, SecurityWeek, The Record, BlueVoyant, FAA NAS status, news searches)</p>
 <h2>1. Cyber incidents</h2>
-<p><strong>AdvancedMD – healthcare platform used by about 65,000 US providers offline over a "security concern"</strong></p>
+<p><strong>WellSky – Home Health &amp; Hospice and Personal Care platforms offline after "suspicious activity"</strong></p>
 <ul>
-<li>Industry: Healthcare (technology provider: EHR, e-prescribing, practice management)</li>
-<li>Country / Location: United States</li>
+<li>Industry: Healthcare (technology provider: home health, hospice and personal care software)</li>
+<li>Country / Location: United States, Kansas (company headquarters)</li>
 <li>Threat Actor / Ransomware Group: Unknown</li>
-<li>Date Reported: Dec 17–18, 2026 (status incident opened 8:08 AM CST Dec 17)</li>
-<li>Status: Investigating (ongoing)</li>
-<li>Brief Summary: AdvancedMD took its cloud platform offline as a precaution while it investigates a "security concern", knocking out electronic health records, e-prescribing, telehealth, patient portals and scheduling for about 65,000 practitioners across more than 14,000 US medical practices. It says it is working with external cybersecurity specialists. As of its latest update at 10:47 PM CST Dec 18, it expected to stay offline through at least the end of the day Saturday, Dec 19.</li>
-<li>Potential Supply Chain / Third-Party Risk Impact: High for healthcare delivery. Clinics that depend on AdvancedMD cannot use core clinical and prescribing systems while it is down.</li>
-<li>Sources: <a href="https://status.advancedmd.com/incidents/nssrqblm2jqv">AdvancedMD status</a>, <a href="https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/">TechCrunch</a></li>
+<li>Date Reported: Dec 17–19, 2026 (status incident opened 8:53 PM CST Dec 17; "suspicious activity" disclosed Dec 18)</li>
+<li>Status: Investigating (ongoing; recovery in progress)</li>
+<li>Brief Summary: WellSky, which serves more than 20,000 client sites including hospital systems and government agencies, took its Home Health &amp; Hospice and Personal Care platforms offline after detecting "suspicious activity" on Dec 17, saying it did so "to protect you and your data." As of its 10:00 AM CST update today, WellSky and its cybersecurity experts were testing the updates made over the weekend, and every user will have to set up multi-factor authentication on first login when the systems return.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: High for home health, hospice and personal care providers, which cannot use these platforms for care operations while they are offline.</li>
+<li>Sources: <a href="https://status.home.wellsky.com/incidents/6tk9ytvqbcts">WellSky status</a>, <a href="https://www.businessinsider.com/wellsky-service-outages-healthcare-software-technology-ai-suspicious-activity-2026-12">Business Insider</a></li>
 </ul>
-<p><strong>FreshBooks – accounting platform offline after the company detected a security threat</strong></p>
+<p><strong>Akamai Guardicore – "limited, unauthorized access" to the Guardicore environment</strong></p>
 <ul>
-<li>Industry: Technology Providers (cloud accounting, invoicing and payments for small businesses)</li>
+<li>Industry: Technology Providers (security and network firm)</li>
 <li>Country / Location: Not stated</li>
 <li>Threat Actor / Ransomware Group: Unknown</li>
-<li>Date Reported: Dec 17–18, 2026 (status incident opened 8:21 AM CST Dec 17; security cause confirmed Dec 18)</li>
-<li>Status: Investigating (ongoing)</li>
-<li>Brief Summary: FreshBooks took its accounting, invoicing, payments, payroll and apps offline after it "identified a security threat attempting to target our system" on Dec 17. It says that, based on what it has confirmed so far, it has no indication that customer account information was impacted, and it has not said whether its systems were compromised. At 7:00 AM CST Dec 19 it said the service "remains unavailable" and that it is aiming to restore it over the weekend.</li>
-<li>Potential Supply Chain / Third-Party Risk Impact: Moderate. Small businesses and accounting firms that use FreshBooks cannot invoice clients or get paid while it is offline.</li>
-<li>Sources: <a href="https://status.freshbooks.com/incidents/dt5v35rvyq3f">FreshBooks status</a>, <a href="https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/">BleepingComputer</a></li>
-</ul>
-<p><strong>Aldi Australia – security incident hits internal applications and some supplier systems</strong></p>
-<ul>
-<li>Industry: Retail (grocery) / Food</li>
-<li>Country / Location: Australia</li>
-<li>Threat Actor / Ransomware Group: Unknown</li>
-<li>Date Reported: Dec 19, 2026</li>
-<li>Status: Confirmed (investigating)</li>
-<li>Brief Summary: Aldi confirmed that a "security incident" affected some internal applications and a limited set of supplier systems, and said teams are working to restore access. A spokesman said supply chains were not disrupted and customer data was not affected, and the company declined to give further details.</li>
-<li>Potential Supply Chain / Third-Party Risk Impact: Supplier-facing systems were affected, though Aldi says supply chains were not disrupted. It comes during a wave of cyberattacks on Australian retailers, including Woolworths and Coles.</li>
-<li>Sources: <a href="https://www.sbs.com.au/news/article/aldi-confirms-supplier-system-incident-following-kmart-cyberattack/4qaw8u7i8">SBS News</a></li>
-</ul>
-<p><strong>Kmart – customer information accessed through reviews vendor Yotpo</strong></p>
-<ul>
-<li>Industry: Retail</li>
-<li>Country / Location: Australia</li>
-<li>Threat Actor / Ransomware Group: Unknown</li>
-<li>Date Reported: Dec 18–19, 2026</li>
-<li>Status: Confirmed (contained, per Kmart)</li>
-<li>Brief Summary: Kmart told customers that Yotpo, the third-party platform it uses for product ratings and loyalty programs, reported that an unauthorized party accessed Kmart customer information, including names, email addresses, order numbers and products purchased. Phone numbers, addresses, passwords and payment details were not accessed, and Kmart says the incident has been contained.</li>
-<li>Potential Supply Chain / Third-Party Risk Impact: High third-party exposure. Yotpo is used by more than 35,000 brands, and other retailers caught up in its breach include David Jones, Bonds and Kathmandu.</li>
-<li>Sources: <a href="https://www.sbs.com.au/news/article/kmart-becomes-latest-retailer-to-be-hit-by-a-cyber-attack/l6viy68w8">SBS News</a>, <a href="https://www.1news.co.nz/2026/12/19/the-warehouse-kmart-join-growing-list-of-retailers-hit-by-cyber-attacks/">1News</a></li>
-</ul>
-<p><strong>The Warehouse Group – personal information of 1,840 customers accessed in Marketplace portal attack</strong></p>
-<ul>
-<li>Industry: Retail</li>
-<li>Country / Location: New Zealand</li>
-<li>Threat Actor / Ransomware Group: Unknown</li>
-<li>Date Reported: Dec 18, 2026</li>
-<li>Status: Confirmed (investigating)</li>
-<li>Brief Summary: The Warehouse Group said the personal information of 1,840 customers was accessed, and could have been taken, in an attack on its Marketplace portal, which handles orders for products sold by other vendors. Names, email addresses, phone numbers, delivery addresses and order details were accessed, but not passwords, full payment information or bank details. The portal was shut down and will stay off during the investigation.</li>
-<li>Potential Supply Chain / Third-Party Risk Impact: The affected portal serves third-party Marketplace vendors and some former TheMarket.com customers. The company's website, app and store systems were not affected.</li>
-<li>Sources: <a href="https://www.1news.co.nz/2026/12/19/the-warehouse-kmart-join-growing-list-of-retailers-hit-by-cyber-attacks/">1News</a></li>
-</ul>
-<p><strong>Bank of Maharashtra – cyber fraud drains Rs 92.54 crore from corporate accounts, including the BCCI's</strong></p>
-<ul>
-<li>Industry: Financial Services (banking)</li>
-<li>Country / Location: India, Pune / Mumbai, Maharashtra</li>
-<li>Threat Actor / Ransomware Group: Unknown</li>
-<li>Date Reported: Dec 19, 2026</li>
+<li>Date Reported: Dec 20, 2026 (Akamai status update posted 8:16 AM CST)</li>
 <li>Status: Investigating</li>
-<li>Brief Summary: The state-owned bank disclosed a cybersecurity incident in filings to the BSE and NSE, saying preliminary findings indicate no material impact on operations while a detailed assessment continues. Pune Cyber Police said fraudsters siphoned Rs 92.54 crore from several corporate client accounts, including one belonging to the Board of Control for Cricket in India, in an attack between Dec 14 and Dec 17, and an FIR has been registered.</li>
-<li>Potential Supply Chain / Third-Party Risk Impact: Corporate clients of the bank lost funds, so the fraud reached beyond the bank itself.</li>
-<li>Sources: <a href="https://www.indiatoday.in/business/story/bank-of-maharashtra-cyber-security-incident-breach-assessment-remedial-measures-3064975-2026-12-19">India Today</a></li>
+<li>Brief Summary: Akamai says it is investigating "a limited, unauthorized access to the Akamai Guardicore environment." It says there is no evidence of unauthorized access to any customer environment or that any other Akamai services are involved, and that it has contacted Guardicore customers.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Potentially significant because Guardicore is a micro-segmentation security product used inside customer networks, though Akamai says it has found no evidence that customer environments were accessed.</li>
+<li>Sources: <a href="https://www.akamaistatus.com/incidents/pzz0wgbr70h6">Akamai status</a>, <a href="https://www.calcalistech.com/ctechnews/article/qf4am6zc5">Ctech</a></li>
 </ul>
-<p><strong>Quest Diagnostics – October breach exposed health data of about 2.45 million people</strong></p>
+<p><strong>Australia Department of Home Affairs – some online forms and portals taken offline after a cyber incident</strong></p>
 <ul>
-<li>Industry: Healthcare (clinical laboratories)</li>
-<li>Country / Location: United States</li>
+<li>Industry: Government</li>
+<li>Country / Location: Australia</li>
 <li>Threat Actor / Ransomware Group: Unknown</li>
-<li>Date Reported: Dec 18, 2026 (breach discovered Oct 21, 2026)</li>
+<li>Date Reported: Dec 20, 2026</li>
+<li>Status: Confirmed (investigating)</li>
+<li>Brief Summary: The Department of Home Affairs, which leads Australia's cyber security policy, took some online forms and portals offline because of "a cyber incident affecting a limited number of non-core online services." It said alternative arrangements were put in place where possible and apologized for the disruption. The incident comes amid a wave of cyberattacks on Australian organizations, including Aldi and Kmart.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Limited so far; the department describes the affected services as non-core, and people can use alternative arrangements where available.</li>
+<li>Sources: <a href="https://www.sbs.com.au/news/article/home-affairs-takes-some-online-services-offline-after-cyber-incident/55zqoryef">SBS News</a></li>
+</ul>
+<p><strong>Eurostar – customer data exposed through a cybersecurity incident at an IT provider</strong></p>
+<ul>
+<li>Industry: Logistics &amp; Transportation (rail)</li>
+<li>Country / Location: Not stated</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 20, 2026 (incident detected Dec 17)</li>
+<li>Status: Confirmed (contained; internal investigation open)</li>
+<li>Brief Summary: Eurostar emailed customers that a "cybersecurity incident" on Dec 17 involved unauthorized activity in an application supplied by an IT provider. It says passport data, passwords and payment information were not compromised, but travelers' names, email addresses and trip details may have been exposed, and in some cases phone numbers, dates of birth or travel-assistance requests. It says it has contained the incident and opened an internal investigation.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: A third-party provider incident exposed customer data, and real booking references and travel details could be used in phishing that impersonates Eurostar.</li>
+<li>Sources: <a href="https://www.leparisien.fr/high-tech/eurostar-victime-dune-cyberattaque-une-enquete-interne-ouverte-20-12-2026-IJ3X4ZFL5BDQLHKMDYLJBVS44U.php">Le Parisien</a>, <a href="https://frenchbreaches.com/alertes/eurostar-cyberattaque-fuite-donnees-voyageurs-mxvu0jwi0nmwai30">FrenchBreaches</a></li>
+</ul>
+<p><strong>Wockhardt – pharmaceutical company confirms ransomware attack on its IT infrastructure</strong></p>
+<ul>
+<li>Industry: Healthcare (pharmaceutical manufacturing)</li>
+<li>Country / Location: India, Mumbai</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 19, 2026 (company became aware of the attack Dec 7; update dated Dec 18)</li>
 <li>Status: Confirmed</li>
-<li>Brief Summary: In an SEC filing, Quest Diagnostics said it is notifying about 2.45 million people affected by unauthorized access to its Quanum Lab Services Manager system, which providers use to order tests and view results. Exposed data varies by person and may include names, dates of birth, Social Security numbers, tests ordered, diagnosis codes, test results and insurance details. Quest says operations were not materially disrupted.</li>
-<li>Potential Supply Chain / Third-Party Risk Impact: The affected system is used by healthcare provider clients to order tests and receive results, so provider-patient data held by a major lab vendor was exposed.</li>
-<li>Sources: <a href="https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/">BleepingComputer</a></li>
+<li>Brief Summary: Wockhardt confirmed that it became aware of a ransomware attack on its IT infrastructure on Dec 7 and activated its incident-response procedures. It says it is working with cybersecurity experts to contain the attack, protect its information assets and restore affected systems, with a focus on keeping business continuity and limiting disruption.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Possible disruption to a pharmaceutical manufacturer's operations while systems are restored; the company has not said whether production or supply was affected.</li>
+<li>Sources: <a href="https://medicaldialogues.in/news/industry/pharma/wockhardt-confirms-ransomware-attack-on-it-infrastructure-185656">Medical Dialogues</a></li>
 </ul>
-<p><strong>Konami – online store breach may have exposed up to 2.24 million customer records</strong></p>
+<p><strong>Korea Hydro &amp; Nuclear Power (KHNP) – personal data of about 17,000 employees leaked</strong></p>
 <ul>
-<li>Industry: Retail / Gaming (e-commerce)</li>
-<li>Country / Location: Japan</li>
+<li>Industry: Energy (state-run nuclear power operator)</li>
+<li>Country / Location: South Korea, Seoul</li>
 <li>Threat Actor / Ransomware Group: Unknown</li>
-<li>Date Reported: Dec 17–19, 2026 (intrusion Dec 16)</li>
-<li>Status: Confirmed (investigating)</li>
-<li>Brief Summary: Konami disclosed that hackers accessed its Konami Style online store, possibly exposing up to 2.24 million customer registration records dating from July 2003 to Dec 16, 2026, and up to 6 million shipping records. Names, birth dates, phone numbers, addresses, emails and purchase history may be included, along with some game download codes; Konami says passwords and credit card data were not leaked. It blocked the attackers, suspended the service and reported the incident to Japan's privacy regulator.</li>
-<li>Potential Supply Chain / Third-Party Risk Impact: Limited to Konami's store customers, but the exposed contact details raise phishing risk.</li>
-<li>Sources: <a href="https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/">BleepingComputer</a></li>
+<li>Date Reported: Dec 20, 2026 (intrusion about 7:50 PM Thursday, Dec 17, Korea time)</li>
+<li>Status: Confirmed</li>
+<li>Brief Summary: KHNP said a hacker used an authentication vulnerability on its website to access employee information, leaking personal data of about 17,000 employees. It said information about nuclear power plants and partner companies was not compromised because it is kept on an isolated, closed network, and that it blocked malicious IP addresses and suspended related services.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: KHNP says partner-company data was not compromised and the reactor control network was unaffected.</li>
+<li>Sources: <a href="https://en.yna.co.kr/view/AEN20261220003000315">Yonhap</a></li>
 </ul>
-<p><strong>Renfe – state rail operator confirms theft of registered users' data</strong></p>
+<p><strong>Libya Telecommunications and Technology (LTT) – cyberattack on hosting servers disrupts access to government websites</strong></p>
 <ul>
-<li>Industry: Logistics &amp; Transportation (passenger rail)</li>
-<li>Country / Location: Spain</li>
+<li>Industry: Technology Providers (state telecom and hosting) / Government</li>
+<li>Country / Location: Libya</li>
 <li>Threat Actor / Ransomware Group: Unknown</li>
-<li>Date Reported: Dec 18, 2026 (intrusion Dec 11)</li>
-<li>Status: Confirmed (investigating)</li>
-<li>Brief Summary: Renfe confirmed that an attack on Dec 11, detected three days later, stole data of users registered on its website, including email addresses, phone numbers, Más Renfe loyalty card numbers and hashed passwords. It says bank card and official ID numbers were not compromised and it has no evidence the data has been misused, but warns of possible phishing. It referred the case to Spain's National Cryptologic Center and the Guardia Civil, and has not said how many customers were affected.</li>
-<li>Potential Supply Chain / Third-Party Risk Impact: Low so far; the main risk is phishing aimed at Renfe customers.</li>
-<li>Sources: <a href="https://www.infobae.com/espana/2026/12/18/renfe-sufre-un-ciberataque-y-confirma-el-robo-de-datos-de-usuarios-registrados-en-su-web/">Infobae</a></li>
+<li>Date Reported: Dec 20, 2026</li>
+<li>Status: Confirmed (containment underway)</li>
+<li>Brief Summary: LTT and Libya's communications and information-security authorities confirmed in a joint statement that a cyberattack targeted LTT's hosting servers, causing partial disruption of access to government websites. The national LY-CERT team is working to contain the attack and analyze its source, and work to fully restore services continues.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Government websites hosted by the state telecom provider were affected, showing dependence on a shared hosting provider.</li>
+<li>Sources: <a href="https://www.libyaherald.com/2026/12/cyberattack-targets-ltts-hosting-servers/">Libya Herald</a></li>
 </ul>
-<p><strong>Acronis Backup cPanel &amp; WHM plugin – two exploited flaws added to CISA's Known Exploited Vulnerabilities catalog</strong></p>
+<p><strong>Valais public-sector workers' federation (FMEP) – civil servants' data, including police and judges, stolen through IT provider</strong></p>
 <ul>
-<li>Industry: Technology Providers (backup software for hosting control panels)</li>
-<li>Country / Location: Global</li>
+<li>Industry: Government</li>
+<li>Country / Location: Switzerland, canton of Valais</li>
+<li>Threat Actor / Ransomware Group: Ven0m (claimed)</li>
+<li>Date Reported: Dec 19–20, 2026 (federation informed of the attack Dec 14)</li>
+<li>Status: Confirmed (data posted by Ven0m)</li>
+<li>Brief Summary: The Federation for Magistrates, Teachers and Civil Servants (FMEP) in Valais said it was informed on Dec 14 of a cyberattack on its IT provider, which exposed names, birthdates, addresses, emails and, for some, job positions. Ven0m claimed about 20,000 email addresses, more than 500 of them belonging to police, and posted related data, including material tied to the municipality of Liddes and the Great St Bernard Tunnel control room.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: The breach came through the federation's IT provider, and related leaks point to other Valais public entities served through the same provider.</li>
+<li>Sources: <a href="https://www.thelocal.ch/20261220/cyberattack-steals-data-on-police-and-judges-in-swiss-region">The Local / AFP</a>, <a href="https://www.ransomware.live/id/VmFsYWlzIFN0YXRlIEVtcGxveWVlIFVuaW9uQHZlbjBt">ransomware.live</a></li>
+</ul>
+<p><strong>Pan Pacific International Holdings (Don Quijote) – data of more than 748,000 customers leaked from majica e-money server</strong></p>
+<ul>
+<li>Industry: Retail</li>
+<li>Country / Location: Japan, Tokyo</li>
 <li>Threat Actor / Ransomware Group: Unknown</li>
-<li>Date Reported: Dec 18, 2026 (KEV catalog released 1:46 PM CST)</li>
-<li>Status: Confirmed (actively exploited)</li>
-<li>Brief Summary: CISA added CVE-2026-152070, an improper authorization flaw, and CVE-2026-152079, an OS command injection flaw, in the Acronis Backup plugin for cPanel &amp; WHM to its catalog of vulnerabilities known to be exploited in the wild. Federal agencies have until Jan 1, 2027 to remediate them.</li>
-<li>Potential Supply Chain / Third-Party Risk Impact: Hosting providers and managed service providers run cPanel/WHM servers that host many customers' sites, so compromise could spread across shared hosting environments.</li>
-<li>Sources: <a href="https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog">CISA alert</a></li>
+<li>Date Reported: Dec 20, 2026 (unauthorized access detected Wednesday, Dec 16)</li>
+<li>Status: Confirmed</li>
+<li>Brief Summary: The operator of Japan's Don Quijote discount stores reported a data leak affecting more than 748,000 customers after unauthorized access to a server for its majica electronic money service. Exposed data included about 570,000 phone numbers, 260,000 names and 120,000 email addresses, plus 547 credit card numbers (without security codes or expiration dates), 169 passport numbers and 582 bank account numbers. The company shut down the server and said it would contact affected customers individually.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Low beyond the company; exposed card, passport and bank details raise fraud and phishing risk for affected customers.</li>
+<li>Sources: <a href="https://english.kyodonews.net/articles/-/95124">Kyodo News</a></li>
+</ul>
+<p><strong>Sleep Country Canada – "certain personal information" copied in November breach</strong></p>
+<ul>
+<li>Industry: Retail</li>
+<li>Country / Location: Canada</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 19, 2026 (customer emails sent Saturday, Dec 19)</li>
+<li>Status: Confirmed</li>
+<li>Brief Summary: Sleep Country Canada told affected customers that an unauthorized third party accessed some of its systems on Nov 28 and copied certain data. In one notice the data included customers' names and email addresses, and the company said financial information was not affected, though it is unclear whether that applies to all affected customers. It says it contained the incident and notified law enforcement and privacy regulators.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Low; the company calls it an isolated incident and says its website is operating normally.</li>
+<li>Sources: <a href="https://toronto.citynews.ca/2026/12/19/sleep-country-security-breach/">CityNews Toronto</a></li>
+</ul>
+<p><strong>Human Resources Development Service of Korea – personal data of 80,839 people exposed</strong></p>
+<ul>
+<li>Industry: Government</li>
+<li>Country / Location: South Korea</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 20, 2026 (unauthorized access attempt detected Dec 18)</li>
+<li>Status: Confirmed</li>
+<li>Brief Summary: HRD Korea said a breach of its National Competency Standards and Job Competency Bank websites exposed personal information of 80,839 people, including user IDs, names, dates of birth, contact details, addresses and job titles. It said resident registration numbers and other unique identifiers were not exposed, and that it blocked the attacker's IP address and notified affected people.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Low; the exposed contact details could be used for phishing.</li>
+<li>Sources: <a href="https://biz.chosun.com/en/en-society/2026/12/20/VVKXYUMFEJEVRPDZFOHKWYJJKE/">Chosun Biz</a></li>
 </ul>
 <h2>2. Notable Ransomware Victims</h2>
 <p>All entries are leak-site claims and are unverified unless noted.</p>
@@ -141,111 +152,57 @@ footer{margin-top:2rem;border-top:1px solid #ddd;padding-top:.5rem;font-size:.85
 <tbody>
 <tr>
 <td>Dec 19</td>
-<td>Transocean Ltd</td>
-<td>Energy (offshore drilling)</td>
-<td>Not stated</td>
-<td>Falcon</td>
-<td>Claimed</td>
-<td>Falcon listed the offshore drilling contractor and set a Dec 22 deadline before publishing data. <a href="https://www.ransomware.live/id/VHJhbnNvY2VhbiBMdGRARmFsY29u">ransomware.live</a></td>
-</tr>
-<tr>
-<td>Dec 19</td>
-<td>Hilcorp Energy Company</td>
-<td>Energy (oil and gas)</td>
-<td>Not stated</td>
-<td>Falcon</td>
-<td>Claimed</td>
-<td>Falcon listed the oil and gas producer and set a Dec 22 deadline before publishing data. <a href="https://www.ransomware.live/id/SGlsY29ycCBFbmVyZ3kgQ29tcGFueUBGYWxjb24">ransomware.live</a></td>
-</tr>
-<tr>
-<td>Dec 19</td>
-<td>USPS — Sample Pack (10 datasets)</td>
-<td>Government (postal service)</td>
-<td>United States</td>
-<td>Thecabal</td>
-<td>Claimed</td>
-<td>Thecabal posted a 7.7 MB "sample pack" it labels as USPS data; ransomware.live notes the group is emerging and the claim should be treated with caution. <a href="https://www.ransomware.live/id/VVNQUyDigJQgU2FtcGxlIFBhY2sgKDEwIGRhdGFzZXRzKUBUaGVDYWJhbA">ransomware.live</a></td>
-</tr>
-<tr>
-<td>Dec 18</td>
-<td>Carlsberg Polska</td>
-<td>Food &amp; Beverage / Manufacturing</td>
-<td>Poland</td>
-<td>Alduin</td>
-<td>Claimed</td>
-<td>The group claims a file of about 222,000 B2B customer records, including contact, tax ID and address details. <a href="https://www.ransomware.live/id/Q2FybHNiZXJnIFBvbHNrYUBBbGR1aW4">ransomware.live</a></td>
-</tr>
-<tr>
-<td>Dec 18</td>
-<td>Mercury Drug Corporation</td>
-<td>Retail (pharmacy)</td>
-<td>Philippines</td>
-<td>Tempest</td>
-<td>Claimed</td>
-<td>Tempest claims an export of 14,675 employee HR records, including home addresses and Philippine government ID numbers. <a href="https://www.ransomware.live/id/TUVSQ1VSWSBEUlVHIENPUlBPUkFUSU9OQFRlbXBlc3Q">ransomware.live</a></td>
-</tr>
-<tr>
-<td>Dec 19</td>
-<td>Savills PLC</td>
-<td>Real Estate / Professional Services</td>
-<td>Not stated</td>
-<td>Metaencryptor</td>
-<td>Claimed</td>
-<td>Metaencryptor claims 231 GB of data from the global real estate firm. <a href="https://www.ransomware.live/id/U2F2aWxscyBQTENAbWV0YWVuY3J5cHRvcg">ransomware.live</a></td>
-</tr>
-<tr>
-<td>Dec 18</td>
-<td>Levitt-Safety</td>
-<td>Manufacturing / Safety equipment and services</td>
-<td>Canada (claimed files reference Fort McMurray)</td>
-<td>Rhysida</td>
-<td>Claimed</td>
-<td>Rhysida claims 218,954 files (about 1 TB), including employee files with Social Insurance Numbers, banking and medical details. <a href="https://www.ransomware.live/id/TGV2aXR0LVNhZmV0eUByaHlzaWRh">ransomware.live</a></td>
-</tr>
-<tr>
-<td>Dec 19</td>
-<td>ExteNet Systems</td>
-<td>Technology (network infrastructure)</td>
-<td>Not stated</td>
-<td>Qilin</td>
-<td>Claimed</td>
-<td>Qilin listed the network infrastructure provider with no further detail. <a href="https://www.ransomware.live/id/RXh0ZU5ldCBTeXN0ZW1zQHFpbGlu">ransomware.live</a></td>
-</tr>
-<tr>
-<td>Dec 19</td>
-<td>SolidCAM</td>
-<td>Technology (manufacturing software)</td>
-<td>Not stated</td>
-<td>Metaencryptor</td>
-<td>Claimed</td>
-<td>Metaencryptor listed the CAM software maker used for CNC machining. <a href="https://www.ransomware.live/id/U29saWRDQU1AbWV0YWVuY3J5cHRvcg">ransomware.live</a></td>
-</tr>
-<tr>
-<td>Dec 18</td>
-<td>Chiomenti</td>
-<td>Professional Services (law)</td>
-<td>Not stated</td>
-<td>2027 Dataleaks</td>
-<td>Claimed</td>
-<td>The group claims deal documents, including shopping-centre sale drafts and tenant-contract reviews. <a href="https://www.ransomware.live/id/Q2hpb21lbnRpQDIwMjcgRGF0YWxlYWtz">ransomware.live</a></td>
-</tr>
-<tr>
-<td>Dec 19</td>
-<td>Industrial Louvers, Inc.</td>
+<td>Brady Corporation</td>
 <td>Manufacturing</td>
-<td>United States</td>
-<td>Barracuda (group name on listing)</td>
+<td>United States, Milwaukee, Wisconsin</td>
+<td>Shiba</td>
 <td>Claimed</td>
-<td>The listing names the architectural metal products manufacturer. <a href="https://www.ransomware.live/id/SW5kdXN0cmlhbCBMb3V2ZXJzLCBJbmMuQEJhcnJhY3VkYQ">ransomware.live</a></td>
+<td>Shiba listed the global manufacturer of identification, safety and specialty materials products. <a href="https://www.ransomware.live/id/QnJhZHlAU2hpYmE=">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 19</td>
+<td>Jitsu (formerly AxleHire)</td>
+<td>Logistics &amp; Transportation (last-mile delivery)</td>
+<td>United States</td>
+<td>Emperador</td>
+<td>Claimed</td>
+<td>Emperador claims the live tracking database of this last-mile carrier for meal-kit brands, with about 3.38 million shipment records. <a href="https://www.ransomware.live/id/R29KaXRzdUBlbXBlcmFkb3I=">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 20</td>
+<td>Bolttech</td>
+<td>Financial Services (insurtech)</td>
+<td>Singapore</td>
+<td>Syntax</td>
+<td>Claimed</td>
+<td>Syntax claims more than 450,000 records from the global embedded-insurance provider. <a href="https://www.ransomware.live/id/Qm9sdHRlY2hAU3ludGF4">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 20</td>
+<td>Standard Components, LLC (scigage)</td>
+<td>Manufacturing (aerospace, defense and automotive tooling)</td>
+<td>United States</td>
+<td>IncRansom</td>
+<td>Claimed</td>
+<td>IncRansom claims 100 GB including client drawings, diagrams and contracts. <a href="https://www.ransomware.live/id/c2NpZ2FnZUBpbmNyYW5zb20=">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 19</td>
+<td>CIRSA</td>
+<td>Hospitality / Gaming</td>
+<td>Spain</td>
+<td>Sanguis</td>
+<td>Claimed</td>
+<td>Sanguis claims access to the multinational gaming group's workforce platform, covering time, absence and organizational records of 4,790 employees. <a href="https://www.ransomware.live/id/Q0lSU0FAU2FuZ3Vpcw==">ransomware.live</a></td>
 </tr>
 </tbody>
 </table>
-<h2>3. US federal agencies</h2>
+<h2>3. AI service outages</h2>
 <ul>
-<li><strong>FAA / Los Angeles International Airport</strong> – United States, Los Angeles, California: a partial radar outage at Southern California TRACON led the FAA to ground-stop flights bound for LAX from 8:11 PM to 9:29 PM CST on Friday, Dec 18, delaying hundreds of flights and diverting at least six. Status: resolved (lifted 9:29 PM CST Dec 18). <a href="https://airlive.net/news/2026/12/19/tracon-radar-outage-triggers-lax-ground-stop-delaying-hundreds-of-flights/">AirLive</a></li>
+<li><strong>OpenAI API</strong> – Global: elevated errors and latency hit several APIs, including Live session creation, Realtime call creation and some Moderations requests, from 7:03 PM to 9:45 PM CST on Saturday, Dec 19. Status: resolved. <a href="https://status.openai.com/">OpenAI status</a></li>
 </ul>
 <h2>4. Status changes</h2>
 <ul>
-<li><strong>OpenAI ChatGPT elevated errors (Plus, Pro, Business, Team; Global)</strong>: investigating → resolved; OpenAI's status page shows the incident resolved at 12:29 PM CST Dec 18. <a href="https://status.openai.com/incidents/01MA4ZBEKATQ731FN6HPE08YQ9">OpenAI status</a></li>
+<li><strong>FreshBooks accounting platform (location not stated)</strong>: investigating, offline → service restored; at 8:32 AM CST today FreshBooks moved the incident to "monitoring" and said "You can now log into your account," while its investigation continues. <a href="https://status.freshbooks.com/incidents/dt5v35rvyq3f">FreshBooks status</a></li>
 </ul></article>
 <footer>Each item links to its original source. <a href="https://papagiglio.github.io/internet-status-digest/archive.html">All past digests</a> · <a href="https://papagiglio.github.io/internet-status-digest/feed.xml">RSS</a> · <a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></footer></body></html>
