@@ -1,7 +1,137 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>Internet &amp; Cloud Health Digest</title><link>https://papagiglio.github.io/internet-status-digest/</link><description>Daily digest of major internet, cloud, AI and EDI VAN outages and cyber incidents. Published around noon Central, plus major incident alerts as they happen.</description>
-<language>en-us</language><lastBuildDate>Sun, 20 Dec 2026 12:00:00 -0600</lastBuildDate><atom:link href="https://papagiglio.github.io/internet-status-digest/feed.xml" rel="self" type="application/rss+xml"/>
+<language>en-us</language><lastBuildDate>Mon, 21 Dec 2026 12:00:00 -0600</lastBuildDate><atom:link href="https://papagiglio.github.io/internet-status-digest/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Internet &amp; Cloud Health Digest — Dec 21, 2026</title><link>https://papagiglio.github.io/internet-status-digest/2026-12-21.html</link><guid isPermaLink="true">https://papagiglio.github.io/internet-status-digest/2026-12-21.html</guid>
+<pubDate>Mon, 21 Dec 2026 12:00:00 -0600</pubDate><description>Orlando Health – &quot;cyber event&quot; disrupts electronic systems and phone lines at its hospitals; Guitar Center – data breach exposed payment card data of nearly 4.4 million people; Coinbase – customer KYC verification data stolen in the AU10TIX breach; Duke University and Carnegie Mellon University –…</description><content:encoded><![CDATA[<h1>Internet &amp; Cloud Health Digest — Dec 21, 2026 (noon CST)</h1>
+<p>Source: Scout run 2026-12-21-1030.md, plus earlier Scout runs since yesterday's digest, plus live checks (Cleo 7-day history, OCI, Azure, Microsoft 365, AWS, Google Cloud, Google Workspace, EDI status pages, CISA KEV, ransomware.live, BleepingComputer, SecurityWeek, The Record, BlueVoyant, FAA NAS status, news searches)</p>
+<h2>1. Cyber incidents</h2>
+<p><strong>Orlando Health – "cyber event" disrupts electronic systems and phone lines at its hospitals</strong></p>
+<ul>
+<li>Industry: Healthcare</li>
+<li>Country / Location: United States, Orlando, Florida (also hospitals in Alabama and Puerto Rico)</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 21, 2026 (announced overnight / early Monday)</li>
+<li>Status: Confirmed (ongoing; working to restore systems)</li>
+<li>Brief Summary: Orlando Health said it experienced a "cyber event" that is "impacting several electronic systems and phone lines," and that it is working to restore the affected systems. The disruption extends to its Baptist Health hospitals in Alabama, which it said are recovering, and local reports say some staff have gone back to paper charting, though Orlando Health has not confirmed that. A ransomware group called Vortex claimed in November and December to have stolen Orlando Health data, but no connection to this event has been established.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Disruption to hospital operations, records and phone lines across a multi-state hospital system; no details yet on patient data or the cause.</li>
+<li>Sources: <a href="https://www.wftv.com/news/local/cyber-event-orlando-health-disrupted-electronic-systems-phones/5NFQGOAD4ZDGJCN25DBYTBBIAY/">WFTV</a>, <a href="https://www.wbrc.com/2026/12/21/baptist-health-hospitals-recovering-after-cyber-event/">WBRC</a>, <a href="https://www.nbcnews.com/news/us-news/cyberattacks-disrupt-online-services-duke-carnegie-mellon-rcna615772">NBC News</a>, <a href="https://iontb.com/orlando-health-operator-of-st-petersburgs-bayfront-hospital-reports-cyber-event-disrupting-electronic-systems-and-phone-lines/">IONTB</a></li>
+</ul>
+<p><strong>Guitar Center – data breach exposed payment card data of nearly 4.4 million people</strong></p>
+<ul>
+<li>Industry: Retail</li>
+<li>Country / Location: United States</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 21, 2026 (detected Nov 27; reported to Oregon authorities Dec 16)</li>
+<li>Status: Confirmed</li>
+<li>Brief Summary: Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data. State filings list payment card numbers and financial account codes among the compromised data, with no indication that Social Security or driver's license numbers were taken. The disclosures give no cause, and no group has claimed responsibility.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Low beyond the retailer; exposed card data raises fraud risk for affected customers.</li>
+<li>Sources: <a href="https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/">SecurityWeek</a></li>
+</ul>
+<p><strong>Coinbase – customer KYC verification data stolen in the AU10TIX breach</strong></p>
+<ul>
+<li>Industry: Financial Services (cryptocurrency exchange) / Technology Providers (identity verification vendor)</li>
+<li>Country / Location: United States</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 18–21, 2026 (notification letters sent Friday, Dec 18; reported Dec 21)</li>
+<li>Status: Confirmed</li>
+<li>Brief Summary: Coinbase said attackers who breached identity-verification provider AU10TIX on Nov 25 stole some of its customers' KYC information, including names, government ID details such as ID numbers and dates of birth, and links to ID images and photos. Coinbase said none of its own systems were breached and that it found no evidence that Social Security numbers, card or bank details, or login credentials were included. It filed that 17,382 Texans were affected and warned the data could be used to impersonate customers or the exchange in phishing.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: A third-party identity-verification vendor exposed customer data of a major exchange, and AU10TIX said records of several of its customer organizations were involved.</li>
+<li>Sources: <a href="https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/">BleepingComputer</a></li>
+</ul>
+<p><strong>Duke University and Carnegie Mellon University – cyberattacks disrupt online services</strong></p>
+<ul>
+<li>Industry: Education</li>
+<li>Country / Location: United States, Durham, North Carolina (Duke) and Pittsburgh, Pennsylvania (Carnegie Mellon)</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 20–21, 2026 (attacks over the weekend)</li>
+<li>Status: Confirmed (Duke still restricted; Carnegie Mellon restoring access)</li>
+<li>Brief Summary: Duke restricted online access to Duke Stores and the Fuqua School of Business after cyberattacks over the weekend, limiting Fuqua sites to users on its network or VPN, and the Duke Stores site was still down late Sunday. Carnegie Mellon said it was dealing with a suspected AI-powered cyberattack that apparently began late last week and took several networks offline; as of Monday morning, remote access to critical services was available through its VPN. Neither university has named a culprit.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Limited to the universities' own online services so far.</li>
+<li>Sources: <a href="https://today.duke.edu/2026/12/access-duke-online-resources-restricted-due-cybersecurity-incident">Duke Today</a>, <a href="https://www.nbcnews.com/news/us-news/cyberattacks-disrupt-online-services-duke-carnegie-mellon-rcna615772">NBC News</a>, <a href="https://www.audacy.com/kdkaradio/news/local/carnegie-mellon-cyber-attack">KDKA</a></li>
+</ul>
+<h2>2. Notable Ransomware Victims</h2>
+<p>All entries are leak-site claims and are unverified unless noted.</p>
+<table>
+<thead>
+<tr>
+<th>Day</th>
+<th>Organization</th>
+<th>Industry</th>
+<th>Country / Location</th>
+<th>Group</th>
+<th>Status</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dec 21</td>
+<td>Royal Boskalis B.V.</td>
+<td>Logistics &amp; Transportation (dredging and marine services)</td>
+<td>Netherlands, Papendrecht</td>
+<td>SpaceBears</td>
+<td>Claimed</td>
+<td>SpaceBears says it took Boskalis documents, projects and data by breaching SDJ Design Engineering, and says the files will be offered for sale. <a href="https://www.ransomware.live/id/Um95YWwgQm9za2FsaXMgQi5WLiAoT3JpZ2luOiBTREogRGVzaWduIEVuZ2luZWVyaW5nIExpbWl0ZWQpQHNwYWNlYmVhcnM=">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 21</td>
+<td>Running Creek Casino</td>
+<td>Hospitality / Gaming</td>
+<td>Not stated</td>
+<td>Rhysida</td>
+<td>Claimed</td>
+<td>Rhysida claims 1.20 TB including about 33,500 scanned player ID documents, W-2G jackpot forms with Social Security numbers, and player records. <a href="https://www.ransomware.live/id/UnVubmluZyBDcmVlayBDYXNpbm9Acmh5c2lkYQ==">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 21</td>
+<td>MDCARE Vision Infonet</td>
+<td>Healthcare (medical billing, coding and EHR services)</td>
+<td>United States, Illinois</td>
+<td>Spirals</td>
+<td>Claimed</td>
+<td>Spirals listed this healthcare back-office services provider, which serves practices and hospital groups. <a href="https://www.ransomware.live/id/TURDQVJFIFZpc2lvbiBJbmZvbmV0QFNwaXJhbHM=">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 21</td>
+<td>Momentum Textiles &amp; Wallcovering</td>
+<td>Manufacturing (commercial textiles and wallcoverings)</td>
+<td>United States, Irvine, California</td>
+<td>RansomHouse</td>
+<td>Claimed</td>
+<td>RansomHouse listed the commercial interiors textile supplier. <a href="https://www.ransomware.live/id/TW9tZW50dW0gVGV4dGlsZXMgJiBXYWxsY292ZXJpbmdAcmFuc29taG91c2U=">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 20</td>
+<td>Procurement Processing LLC</td>
+<td>Professional Services (B2B procurement and tax-processing portal, tied to Ryan, LLC)</td>
+<td>United States, New Orleans, Louisiana</td>
+<td>Eclipse</td>
+<td>Claimed</td>
+<td>Eclipse listed this B2B procurement and vendor-billing portal tied to global tax firm Ryan, LLC. <a href="https://www.ransomware.live/id/UHJvY3VyZW1lbnQgUHJvY2Vzc2luZyBMTENARWNsaXBzZQ==">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 20</td>
+<td>Somerset Academy of Las Vegas</td>
+<td>Education</td>
+<td>United States, Las Vegas, Nevada</td>
+<td>Rhysida</td>
+<td>Claimed</td>
+<td>Rhysida claims 1,906 GB (about 1.17 million files) copied from the seven file servers of this charter school network. <a href="https://www.ransomware.live/id/U29tZXJzZXQgQWNhZGVteSBvZiBMYXMgVmVnYXMsIExhcyBWZWdhcywgTmV2YWRhQHJoeXNpZGE=">ransomware.live</a></td>
+</tr>
+</tbody>
+</table>
+<h2>3. Internet and network outages, security and network firms, cloud and SaaS, EDI VAN providers</h2>
+<ul>
+<li><strong>T-Mobile</strong> – United States, Milwaukee area, Wisconsin: fiber cuts on a third-party network disrupted cellular and home-internet service Sunday night, Dec 20, and T-Mobile says service has been restored. Status: resolved. <a href="https://wtmj.com/news/2026/12/20/t-mobile-service-outage-affecting-milwaukee-area-customers/">WTMJ</a>, <a href="https://www.jsonline.com/story/news/local/milwaukee/2026/12/20/t-mobile-investigating-service-disruptions-in-milwaukee-area/93327785007/">Milwaukee Journal Sentinel</a></li>
+<li><strong>Cloudflare WARP / Cloudflare One</strong> – Global: an issue that began 1:25 AM CST Dec 18, in which some connections are geolocated to the wrong country, now prevents some Cloudflare One users from signing in to Microsoft 365 if their organization restricts access by location, per a 9:35 AM CST update today, with no estimated resolution time. Status: ongoing (minor). <a href="https://www.cloudflarestatus.com/incidents/qknwl1v68721">Cloudflare status</a></li>
+</ul>
+<p>Federal agencies checked and clear. No new Cleo incidents in the 7-day history scan; OCI, Azure, AWS, Google Cloud, Microsoft 365, Google Workspace, SPS Commerce, TrueCommerce and OpenText showed no new EDI or major cloud issues. BlueVoyant posted nothing new in the past 24 hours.</p>
+<h2>4. Status changes</h2>
+<ul>
+<li><strong>WellSky Home Health &amp; Hospice and Personal Care (United States, Kansas)</strong>: investigating, offline → service restored (monitoring); Home Health &amp; Hospice came back online at 7:00 PM CST Dec 20 and Personal Care at 5:00 AM CST Dec 21, with MFA required to log back in and some Personal Care functions staying disabled for a few days. <a href="https://status.home.wellsky.com/incidents/6tk9ytvqbcts">WellSky status</a>, <a href="https://status.home.wellsky.com/incidents/6x9dp8bdw320">WellSky Personal Care status</a></li>
+<li><strong>FreshBooks accounting platform (location not stated)</strong>: service restored (monitoring) → resolved; FreshBooks marked the incident resolved at 4:53 PM CST Dec 20 and said it is back online with core services fully operational. <a href="https://status.freshbooks.com/incidents/dt5v35rvyq3f">FreshBooks status</a></li>
+</ul>]]></content:encoded></item>
 <item><title>Internet &amp; Cloud Health Digest — Dec 20, 2026</title><link>https://papagiglio.github.io/internet-status-digest/2026-12-20.html</link><guid isPermaLink="true">https://papagiglio.github.io/internet-status-digest/2026-12-20.html</guid>
 <pubDate>Sun, 20 Dec 2026 12:00:00 -0600</pubDate><description>WellSky – Home Health &amp; Hospice and Personal Care platforms offline after &quot;suspicious activity&quot;; Akamai Guardicore – &quot;limited, unauthorized access&quot; to the Guardicore environment; Australia Department of Home Affairs – some online forms and portals taken offline after a cyber incident; Eurostar –…</description><content:encoded><![CDATA[<h1>Internet &amp; Cloud Health Digest — Dec 20, 2026 (noon CST)</h1>
 <p>Source: Scout run 2026-12-20-1030.md, plus earlier Scout runs since yesterday's digest, plus live checks (Cleo 7-day history, OCI, Azure, Microsoft 365, AWS, Google Cloud, Google Workspace, EDI status pages, CISA KEV, ransomware.live, BleepingComputer, SecurityWeek, The Record, BlueVoyant, FAA NAS status, news searches)</p>
@@ -6275,6 +6405,4 @@ Source: Scout run 2026-11-10-1030.md, plus direct checks of Cleo, OCI and Azure.
 </ul>]]></content:encoded></item>
 <item><title>Alert: Vanderbilt University hit by BYOD ransomware, data theft claimed (Ongoing)</title><link>https://papagiglio.github.io/internet-status-digest/alerts/2026-11-10-1004-vanderbilt-university-hit-by-byod-ransomware-data-.html</link><guid isPermaLink="true">https://papagiglio.github.io/internet-status-digest/alerts/2026-11-10-1004-vanderbilt-university-hit-by-byod-ransomware-data-.html</guid>
 <pubDate>Tue, 10 Nov 2026 10:04:23 -0600</pubDate><description>The BYOD ransomware gang claims it stole data on over 1 million people including SSNs from Vanderbilt University, which ordered devices and Wi-Fi shut down. Status: Ongoing.</description><content:encoded><![CDATA[<p><strong>Vanderbilt University hit by BYOD ransomware, data theft claimed</strong></p><p>The BYOD ransomware gang claims it stole data on over 1 million people including SSNs from Vanderbilt University, which ordered devices and Wi-Fi shut down.</p><ul><li>Status: Ongoing</li><li>Source: <a href="https://www.bleepingcomputer.com/news/security/vanderbilt-university-hit-in-byod-ransomware-attack-data-theft-claimed/">BleepingComputer</a></li><li>Alert time: Nov 10, 2026 10:04 AM CST</li></ul>]]></content:encoded></item>
-<item><title>Alert: N-able N-central taken offline after 33 zero-days disclosed (Ongoing)</title><link>https://papagiglio.github.io/internet-status-digest/alerts/2026-11-10-1004-n-able-n-central-taken-offline-after-33-zero-days-.html</link><guid isPermaLink="true">https://papagiglio.github.io/internet-status-digest/alerts/2026-11-10-1004-n-able-n-central-taken-offline-after-33-zero-days-.html</guid>
-<pubDate>Tue, 10 Nov 2026 10:04:16 -0600</pubDate><description>N-able took Hosted N-central offline and told on-prem customers to shut down servers after 33 zero-days with public exploit code were disclosed, and exploitation attempts have been seen. Status: Ongoing.</description><content:encoded><![CDATA[<p><strong>N-able N-central taken offline after 33 zero-days disclosed</strong></p><p>N-able took Hosted N-central offline and told on-prem customers to shut down servers after 33 zero-days with public exploit code were disclosed, and exploitation attempts have been seen.</p><ul><li>Status: Ongoing</li><li>Source: <a href="https://thehackernews.com/2026/11/n-able-takes-hosted-n-central-offline.html">The Hacker News</a></li><li>Alert time: Nov 10, 2026 10:04 AM CST</li></ul>]]></content:encoded></item>
 </channel></rss>
