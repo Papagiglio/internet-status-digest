@@ -1,0 +1,180 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Internet &amp; Cloud Health Digest — Dec 25, 2026</title>
+<link rel="alternate" type="application/rss+xml" title="Internet &amp; Cloud Health Digest (RSS)" href="https://papagiglio.github.io/internet-status-digest/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="Internet &amp; Cloud Health Digest (Atom)" href="https://papagiglio.github.io/internet-status-digest/atom.xml">
+<link rel="canonical" href="https://papagiglio.github.io/internet-status-digest/2026-12-25.html"><style>body{font:16px/1.6 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:46rem;margin:0 auto;padding:1rem;color:#1d1d1f;background:#fff}
+header{border-bottom:2px solid #0b5cad;margin-bottom:1rem;padding-bottom:.5rem}header h1{margin:.2rem 0;font-size:1.5rem}header h1 a{color:inherit;text-decoration:none}
+nav a,.sub a{margin-right:1rem}a{color:#0b5cad}ul{padding-left:1.2rem}li{margin:.2rem 0}.note{color:#555;font-size:.9rem}
+article p strong:only-child{display:block;margin-top:1.2rem;font-size:1.05rem}code{background:#f2f2f2;padding:0 .2rem;border-radius:3px}
+footer{margin-top:2rem;border-top:1px solid #ddd;padding-top:.5rem;font-size:.85rem;color:#666}
+@media (prefers-color-scheme:dark){body{background:#111;color:#e6e6e6}a{color:#6cb4ff}code{background:#222}.note,footer{color:#aaa}}</style></head><body>
+<header><h1><a href="https://papagiglio.github.io/internet-status-digest/">Internet &amp; Cloud Health Digest</a></h1>
+<p class="note">Major internet, cloud, AI and EDI VAN outages and cyber incidents from the past 24 hours. Published daily around noon Central (America/Chicago), with major incident alerts added as they happen.</p>
+<nav><a href="https://papagiglio.github.io/internet-status-digest/">Latest</a><a href="https://papagiglio.github.io/internet-status-digest/archive.html">Archive</a><a href="https://papagiglio.github.io/internet-status-digest/feed.xml">Subscribe (RSS)</a><a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></nav></header>
+<article><p class="note">Digest for Dec 25, 2026</p><h1>Internet &amp; Cloud Health Digest — Dec 25, 2026 (12:23 PM CST)</h1>
+<p>Source: direct search (no recent Scout file; the newest Scout run, 2026-12-23-1436.md, is about 46 hours old). Live checks: Cleo 7-day history, OCI, Azure, Microsoft 365 (M365 Archive), AWS, Google Cloud, Google Workspace, Cloudflare, Akamai, SPS Commerce, TrueCommerce, DiCentral, OpenText, CISA KEV and alerts, BleepingComputer, The Hacker News, SecurityWeek, The Record, ransomware.live, BlueVoyant, FAA NAS status, news searches. Covers roughly the past 24 hours, since the Dec 24 noon digest (12:30 PM CST).</p>
+<h2>1. Cyber incidents</h2>
+<p><strong>Coinbase – deposit-processing bug exploited to steal corporate funds</strong></p>
+<ul>
+<li>Industry: Technology Providers (cryptocurrency exchange)</li>
+<li>Country / Location: Not stated</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 25, 2026</li>
+<li>Status: Confirmed (bug patched)</li>
+<li>Brief Summary: Coinbase said attackers exploited a bug in its deposit processing on Christmas morning and took what it called "a small amount" of its corporate cash. Chief security officer Jeff Lunglhofer said the bug has been patched, that there was no access to Coinbase systems or accounts, and that customer funds were not affected. On-chain trackers flagged withdrawals of roughly $80 million to $86 million, but Coinbase has not confirmed that those withdrawals are tied to the bug or given a loss figure.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Low for customers, based on Coinbase's statement that customer funds were not affected; the company says it is pursuing the attackers and trying to recover the money.</li>
+<li>Sources: <a href="https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html">The Hacker News</a></li>
+</ul>
+<p><strong>Eclipse Adoptium – leaked signing key used on a Temurin 17 marketplace listing</strong></p>
+<ul>
+<li>Industry: Technology Providers (open-source Java distribution)</li>
+<li>Country / Location: Not stated</li>
+<li>Threat Actor / Ransomware Group: Unknown (one commit message described the activity as an authorized penetration test; that has not been publicly confirmed)</li>
+<li>Date Reported: Dec 24–25, 2026</li>
+<li>Status: Confirmed (download API taken offline while releases are verified)</li>
+<li>Brief Summary: A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17 at an outside host for just over four minutes on Dec 24, and the altered listing carried signatures that verify against the project's marketplace signing key. Researchers said that key and other CI secrets had been printed into public GitHub logs hours earlier. Adoptium confirmed the incident, rotated the affected secrets, and took its download API offline while it verifies build systems and Temurin releases; researchers found no Temurin release file changed, and it is not established that the marketplace served the altered listing.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Moderate; Temurin is widely used in production Java services, and downloads or CI workflows that rely on the download API may fail until it is restored. The compromised key signs marketplace listings, not the separate GPG signatures on Temurin releases.</li>
+<li>Sources: <a href="https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html">The Hacker News</a></li>
+</ul>
+<p><strong>Debian Anacron – backdoor planted a year ago in packages shipped with Ubuntu and Kali Linux</strong></p>
+<ul>
+<li>Industry: Technology Providers (Linux distributions)</li>
+<li>Country / Location: Not stated</li>
+<li>Threat Actor / Ransomware Group: Unknown (code introduced by a contributor identified as "Henri P")</li>
+<li>Date Reported: Dec 24–25, 2026 (Google privately disclosed the finding to Debian on Dec 23)</li>
+<li>Status: Confirmed</li>
+<li>Brief Summary: Google security researchers found a backdoor planted about a year ago in Debian's Anacron packages, tracked as CVE-2026-159651, affecting Anacron 2.3-46 through 2.3-53 in Debian's unstable, testing, and experimental branches. The backdoored package also shipped with Ubuntu 26.10 and Kali Linux; Debian 13 (Trixie) is unaffected. If a matching payload file is placed in /tmp, the backdoor can run it as root, which could let someone who already has limited access escalate privileges. Google has not recovered the original payload.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Moderate for systems running the affected development or Ubuntu 26.10 packages; this is a compromised upstream package rather than a disclosed breach of a single company.</li>
+<li>Sources: <a href="https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/">BleepingComputer</a>, <a href="https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html">The Hacker News</a></li>
+</ul>
+<h2>2. Notable Ransomware Victims</h2>
+<table>
+<thead>
+<tr>
+<th>Day</th>
+<th>Organization</th>
+<th>Industry</th>
+<th>Country / Location</th>
+<th>Group</th>
+<th>Status</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dec 25</td>
+<td>CSX Group</td>
+<td>Logistics &amp; Transportation</td>
+<td>United States</td>
+<td>Whitearmor</td>
+<td>Claimed</td>
+<td>Whitearmor claims about 180,000 rows of employee, visitor, vendor, fleet, and payroll records from the Class I railroad and demands $2 million. <a href="https://www.ransomware.live/id/Q1NYIEdyb3VwQFdoaXRlYXJtb3I">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 25</td>
+<td>Comcast</td>
+<td>Technology Providers</td>
+<td>United States</td>
+<td>The Cabal</td>
+<td>Claimed</td>
+<td>The Cabal posted sample data of about 422 MB and marked the Comcast listing pending; ransomware.live notes the group is emerging and the claim should be treated with caution. <a href="https://www.ransomware.live/id/Q29tY2FzdEBUaGVDYWJhbA">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 25</td>
+<td>Instacart</td>
+<td>Retail</td>
+<td>United States</td>
+<td>Emperador</td>
+<td>Claimed</td>
+<td>Emperador claims an internal data pack from Instacart's corporate systems, including Slack, Salesforce, and retail-partner exports, and demands $400,000. <a href="https://www.ransomware.live/id/SW5zdGFjYXJ0QGVtcGVyYWRvcg">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 25</td>
+<td>Publicis Groupe (Starcom)</td>
+<td>Technology / Advertising</td>
+<td>France</td>
+<td>N0n</td>
+<td>Claimed</td>
+<td>N0n claims consumer audience data, including device advertising identifiers and hashed consumer emails, tied to Starcom, a Publicis Groupe media agency. <a href="https://www.ransomware.live/id/UHVibGljaXMgR3JvdXBlQE4wbg">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 24</td>
+<td>Adient US LLC</td>
+<td>Manufacturing</td>
+<td>United States</td>
+<td>Eclipse</td>
+<td>Claimed</td>
+<td>Eclipse claims HR and payroll data from Adient's employee self-service portal, describing the world's largest automotive seating supplier. <a href="https://www.ransomware.live/id/QWRpZW50IFVTIExMQ0BFY2xpcHNl">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 25</td>
+<td>Rexel USA</td>
+<td>Retail / Distribution</td>
+<td>United States, Dallas, Texas</td>
+<td>The Gentlemen</td>
+<td>Claimed</td>
+<td>The Gentlemen listed Rexel USA, the Dallas-based US arm of Rexel, which runs about 460 branches serving electrical and industrial customers. <a href="https://www.ransomware.live/id/UmV4ZWwgVVNBQHRoZWdlbnRsZW1lbg">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 25</td>
+<td>Ventec Life Systems</td>
+<td>Healthcare / Manufacturing</td>
+<td>United States</td>
+<td>Rhysida</td>
+<td>Claimed</td>
+<td>Rhysida claims 161 GB, including ERP, quality-system, and manufacturing records, from the portable-ventilator maker that now trades as React Health. <a href="https://www.ransomware.live/id/VmVudGVjIExpZmUgU3lzdGVtc0ByaHlzaWRh">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 24</td>
+<td>AAR CORP</td>
+<td>Manufacturing (aerospace and defense)</td>
+<td>United States</td>
+<td>Falcon</td>
+<td>Claimed</td>
+<td>Falcon posted a final-deadline warning threatening to publish AAR's data if the aerospace company does not make contact. <a href="https://www.ransomware.live/id/QUFSIENPUlBARmFsY29u">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 25</td>
+<td>PSALM Corporation</td>
+<td>Government</td>
+<td>Philippines</td>
+<td>Qilin</td>
+<td>Claimed</td>
+<td>Qilin listed PSALM Corporation, the Philippine government power-sector agency, without describing the data. <a href="https://www.ransomware.live/id/UFNBTE0gQ29ycG9yYXRpb25AcWlsaW4">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 25</td>
+<td>Calbee America</td>
+<td>Food &amp; Agriculture</td>
+<td>United States, Fairfield, California</td>
+<td>The Gentlemen</td>
+<td>Claimed</td>
+<td>The Gentlemen listed Calbee America, the US snack business of Tokyo-listed Calbee. <a href="https://ransomnews.com/ransomware-attacks-today/">Ransomnews</a></td>
+</tr>
+<tr>
+<td>Dec 25</td>
+<td>Greenfield Industries</td>
+<td>Manufacturing</td>
+<td>United States, Seneca, South Carolina</td>
+<td>INC Ransom</td>
+<td>Claimed</td>
+<td>INC Ransom listed the cutting-tool manufacturer and set a publication deadline of Dec 29. <a href="https://www.ransomware.live/id/R3JlZW5maWVsZCBJbmR1c3RyaWVzLCBJbmMuQGluY3JhbnNvbQ">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 24</td>
+<td>Canadian Fruit &amp; Produce</td>
+<td>Food &amp; Agriculture</td>
+<td>Canada</td>
+<td>Qilin</td>
+<td>Claimed</td>
+<td>Qilin listed Canadian Fruit &amp; Produce without describing the data taken. <a href="https://www.ransomware.live/id/Q2FuYWRpYW4gRnJ1aXQgJiBQcm9kdWNlQHFpbGlu">ransomware.live</a></td>
+</tr>
+</tbody>
+</table>
+<h2>3. Status changes</h2>
+<ul>
+<li><strong>WellSky Home Health Business Intelligence integration (United States)</strong>: ongoing → resolved; WellSky marked the integration issue resolved at 3:18 PM CST Dec 24. <a href="https://status.home.wellsky.com/">WellSky status</a></li>
+<li><strong>Orlando Health cyber incident (United States, Orlando, Florida)</strong>: confirmed "cyber event," ongoing → confirmed cyberattack, partial restoration; on Dec 24 Orlando Health said it took systems offline to defend against Artex, an AI-enabled hacking tool, and MyChart is partly back, while appointment scheduling, bill payment, and prescription refill requests are still unavailable as of Dec 25. <a href="https://mynews13.com/fl/orlando/news/2026/12/25/orlando-health-confirms-it-defended-against-cyberattack">Spectrum News 13</a>, <a href="https://www.thefloridapress.com/news/orlando-health-cyber-event-leaves-staff-on-paper-charts-and-delays-surgeries-wit">The Florida Press</a></li>
+</ul>
+<p>Federal agencies checked and clear: FAA NAS status showed a Miami departure delay for compacted demand and airport closures, not a nationwide ground stop or air-traffic system failure, and no new federal system outages or cyber incidents were found. Also checked with nothing new to report: AWS, Azure, Google Cloud, Google Workspace, Oracle Cloud, Cloudflare, Akamai, AI providers, Microsoft 365 (a minor Teams town-hall analytics issue published Dec 24 was already resolved), and EDI VAN providers including Cleo (7-day history: no incidents). BlueVoyant has no new posts since Dec 22. CISA's exploited-vulnerabilities catalog is unchanged since the Dec 23 update.</p></article>
+<footer>Each item links to its original source. <a href="https://papagiglio.github.io/internet-status-digest/archive.html">All past digests</a> · <a href="https://papagiglio.github.io/internet-status-digest/feed.xml">RSS</a> · <a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></footer></body></html>

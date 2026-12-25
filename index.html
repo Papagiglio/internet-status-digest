@@ -11,85 +11,41 @@ footer{margin-top:2rem;border-top:1px solid #ddd;padding-top:.5rem;font-size:.85
 <header><h1><a href="https://papagiglio.github.io/internet-status-digest/">Internet &amp; Cloud Health Digest</a></h1>
 <p class="note">Major internet, cloud, AI and EDI VAN outages and cyber incidents from the past 24 hours. Published daily around noon Central (America/Chicago), with major incident alerts added as they happen.</p>
 <nav><a href="https://papagiglio.github.io/internet-status-digest/">Latest</a><a href="https://papagiglio.github.io/internet-status-digest/archive.html">Archive</a><a href="https://papagiglio.github.io/internet-status-digest/feed.xml">Subscribe (RSS)</a><a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></nav></header>
-<section><h2>Alerts since this digest</h2><ul><li><a href="https://papagiglio.github.io/internet-status-digest/alerts/2026-12-24-1205-kfc-japan-breach-may-expose-up-to-17-45-million-ap.html">Alert: KFC Japan breach may expose up to 17.45 million app members (Ongoing)</a> <span class="note">Dec 24 12:05 PM CST</span></li><li><a href="https://papagiglio.github.io/internet-status-digest/alerts/2026-12-24-1205-papercut-ng-mf-servers-targeted-in-ai-assisted-zer.html">Alert: PaperCut NG/MF servers targeted in AI-assisted zero-day attacks (Ongoing)</a> <span class="note">Dec 24 12:05 PM CST</span></li></ul></section><article><p class="note">Latest: Dec 24, 2026 · <a href="https://papagiglio.github.io/internet-status-digest/2026-12-24.html">permalink</a></p><h1>Internet &amp; Cloud Health Digest — Dec 24, 2026 (12:30 PM CST)</h1>
-<p>Source: direct search (no recent Scout file; the newest Scout run, 2026-12-23-1436.md, is about 22 hours old). Live checks: Cleo 7-day history, OCI, Azure, Microsoft 365 (M365 Archive), AWS, Google Cloud, Google Workspace, Cloudflare, Akamai, SPS Commerce, TrueCommerce, DiCentral, OpenText, EDI news, CISA KEV and alerts, BleepingComputer, The Hacker News, SecurityWeek, The Record, ransomware.live, BlueVoyant, FAA NAS status, news searches. Covers roughly the past 24 hours, since the Dec 23 afternoon digest (2:53 PM CST). PaperCut NG/MF zero-day exploitation and the KFC Japan breach were already sent to you as alerts at 12:05 PM CST today, so they are not repeated here.</p>
+<article><p class="note">Latest: Dec 25, 2026 · <a href="https://papagiglio.github.io/internet-status-digest/2026-12-25.html">permalink</a></p><h1>Internet &amp; Cloud Health Digest — Dec 25, 2026 (12:23 PM CST)</h1>
+<p>Source: direct search (no recent Scout file; the newest Scout run, 2026-12-23-1436.md, is about 46 hours old). Live checks: Cleo 7-day history, OCI, Azure, Microsoft 365 (M365 Archive), AWS, Google Cloud, Google Workspace, Cloudflare, Akamai, SPS Commerce, TrueCommerce, DiCentral, OpenText, CISA KEV and alerts, BleepingComputer, The Hacker News, SecurityWeek, The Record, ransomware.live, BlueVoyant, FAA NAS status, news searches. Covers roughly the past 24 hours, since the Dec 24 noon digest (12:30 PM CST).</p>
 <h2>1. Cyber incidents</h2>
-<p><strong>NHG Health – personal data of about 1.1 million people accessed in CRM system breach</strong></p>
+<p><strong>Coinbase – deposit-processing bug exploited to steal corporate funds</strong></p>
 <ul>
-<li>Industry: Healthcare</li>
-<li>Country / Location: Singapore</li>
-<li>Threat Actor / Ransomware Group: Unknown (Health Minister Ong Ye Kung said it may have been an opportunistic attack using AI tools)</li>
-<li>Date Reported: Dec 24, 2026 (detected Dec 22; suspicious activity traced back to August–September)</li>
-<li>Status: Confirmed (investigating the cause)</li>
-<li>Brief Summary: NHG Health and Singapore's national health-tech agency Synapxe said in a joint statement that personal data of about 1.1 million people was accessed without authorization in NHG Health's customer relationship management system, including names, contact details, NRIC numbers, ages and administrative codes for chronic diseases. They said patient medical records, credit card details and banking information were not accessed, and the minister said there was no evidence so far that data was downloaded or extracted and no ransom demand. The unauthorized access appears to have come through an internet-facing feedback survey app tied to a vendor service.</li>
-<li>Potential Supply Chain / Third-Party Risk Impact: Moderate; the entry point was a vendor-supported survey app, and the minister named NTT, Avanade, Microsoft, Sitecore and Vercel among the vendors involved.</li>
-<li>Sources: <a href="https://www.channelnewsasia.com/singapore/nhg-cybersecurity-incident-personal-data-synpaxe-6735791">CNA</a></li>
-</ul>
-<p><strong>France's Interior Ministry – cyberattack exposed police email accounts and access to sensitive police files</strong></p>
-<ul>
-<li>Industry: Government</li>
-<li>Country / Location: France, Paris</li>
-<li>Threat Actor / Ransomware Group: Unknown (a hacker group claimed, without proof, to have taken data on more than 16 million people)</li>
-<li>Date Reported: Dec 23–24, 2026 (Interior Minister Laurent Nuñez confirmed the intrusion on Wednesday)</li>
-<li>Status: Confirmed (judicial investigation under way)</li>
-<li>Brief Summary: France's Interior Ministry confirmed a cyberattack in which attackers accessed certain professional email inboxes, obtained access codes, and used them to reach sensitive files including the criminal records processing system (TAJ) and the wanted persons file (FPR). Nuñez said "a few dozen files may have been removed," that the extent of the compromise is not yet known, and that no ransom demand has been received.</li>
-<li>Potential Supply Chain / Third-Party Risk Impact: Low to moderate; the exposure involves sensitive law-enforcement data, and the minister attributed the intrusion to staff not following security procedures.</li>
-<li>Sources: <a href="https://securityaffairs.com/206335/data-breach/cyberattack-on-frances-interior-ministry-exposes-sensitive-police-data.html">Security Affairs</a></li>
-</ul>
-<p><strong>ScyllaDB – Scylla Cloud breach exposed customer data and private source code</strong></p>
-<ul>
-<li>Industry: Technology Providers (cloud database)</li>
+<li>Industry: Technology Providers (cryptocurrency exchange)</li>
 <li>Country / Location: Not stated</li>
 <li>Threat Actor / Ransomware Group: Unknown</li>
-<li>Date Reported: Dec 24, 2026 (incident ran Dec 16–19)</li>
-<li>Status: Confirmed</li>
-<li>Brief Summary: A threat actor exploited a zero-day server-side request forgery flaw in an internal build-monitoring service, took a Jenkins administrator token and extracted stored credentials, then reached ScyllaDB's development, CI/CD and production environments and cloned private GitHub repositories. Eleven customers were affected, and ScyllaDB said data was read from, and in a small set of clusters exfiltrated from, customer clusters; the attacker returned on Dec 19 using credentials that had been removed from Jenkins but not revoked.</li>
-<li>Potential Supply Chain / Third-Party Risk Impact: Moderate; customer database credentials were exposed and some customer data was read, so affected customers may need to rotate database credentials.</li>
-<li>Sources: <a href="https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/">SecurityWeek</a></li>
+<li>Date Reported: Dec 25, 2026</li>
+<li>Status: Confirmed (bug patched)</li>
+<li>Brief Summary: Coinbase said attackers exploited a bug in its deposit processing on Christmas morning and took what it called "a small amount" of its corporate cash. Chief security officer Jeff Lunglhofer said the bug has been patched, that there was no access to Coinbase systems or accounts, and that customer funds were not affected. On-chain trackers flagged withdrawals of roughly $80 million to $86 million, but Coinbase has not confirmed that those withdrawals are tied to the bug or given a loss figure.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Low for customers, based on Coinbase's statement that customer funds were not affected; the company says it is pursuing the attackers and trying to recover the money.</li>
+<li>Sources: <a href="https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html">The Hacker News</a></li>
 </ul>
-<p><strong>MatchWorks – breach at Australian employment services provider includes jobseekers' medical data</strong></p>
+<p><strong>Eclipse Adoptium – leaked signing key used on a Temurin 17 marketplace listing</strong></p>
 <ul>
-<li>Industry: Government (outsourced employment services)</li>
-<li>Country / Location: Australia</li>
-<li>Threat Actor / Ransomware Group: Unknown (a dark-web ransomware site post claims 7,085 files)</li>
-<li>Date Reported: Dec 23–24, 2026</li>
-<li>Status: Confirmed</li>
-<li>Brief Summary: MatchWorks, a GenU Group business that delivers Workforce Australia and Inclusive Employment services, said it had been the "target of a data breach" in which "a number of files" were accessed, and other reports say it has informed 25,000 affected clients. A client message seen by Guardian Australia listed name, email, date of birth, government ID, medical information and allowance information, and the leak-site post claims disability, homelessness, refugee status and criminal history details.</li>
-<li>Potential Supply Chain / Third-Party Risk Impact: Moderate; the provider handles sensitive data on behalf of federal employment programs.</li>
-<li>Sources: <a href="https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked">The Guardian</a></li>
-</ul>
-<p><strong>Yotpo customers – Casio, IKEA and Coop disclose customer data exposure from the Yotpo breach</strong></p>
-<ul>
-<li>Industry: Retail / Manufacturing (consumer brands using Yotpo, an e-commerce reviews and loyalty platform)</li>
-<li>Country / Location: Japan (Casio); IKEA markets including Canada, Thailand, Belgium, Switzerland and Denmark; Norway (Coop)</li>
-<li>Threat Actor / Ransomware Group: Unknown</li>
-<li>Date Reported: Dec 23–24, 2026</li>
-<li>Status: Confirmed</li>
-<li>Brief Summary: Casio said the Yotpo breach potentially exposed 1,350,867 records of customers of its online stores in Japan, the US and UK, including names, email addresses and phone numbers, but not payment card data. IKEA's largest franchisee, Ingka Group, confirmed a breach originating from Yotpo that exposed names, nicknames and email addresses of people who left product reviews before and during 2024, and Coop Norway told customers their details may have been exposed through Yotpo. Yotpo disclosed the underlying breach on Dec 10, and Kmart was reported as affected on Dec 19.</li>
-<li>Potential Supply Chain / Third-Party Risk Impact: High for retailers using Yotpo; the same vendor breach keeps surfacing at more brands.</li>
-<li>Sources: <a href="https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/">BleepingComputer – Casio</a>, <a href="https://www.techradar.com/pro/security/ikea-confirms-some-customer-details-exposed-following-data-breach-at-third-party-provider">TechRadar – IKEA</a>, <a href="https://www.vg.no/nyheter/i/Pvyz1X/en-million-coop-kunder-rammet-av-dataangrep">VG – Coop</a></li>
-</ul>
-<p><strong>HelloFresh – some customer information accessed in AI-powered cyberattack</strong></p>
-<ul>
-<li>Industry: Retail / Food (meal kits)</li>
+<li>Industry: Technology Providers (open-source Java distribution)</li>
 <li>Country / Location: Not stated</li>
-<li>Threat Actor / Ransomware Group: Unknown</li>
-<li>Date Reported: Dec 24, 2026 (HelloFresh became aware on Dec 21)</li>
-<li>Status: Confirmed (investigation ongoing)</li>
-<li>Brief Summary: HelloFresh said unauthorized actors used AI-powered methods to access some customer information across its brands, possibly including names, order details, email addresses, phone numbers and mailing and billing addresses. It said full payment details and passwords were not exposed and business operations remain unaffected.</li>
-<li>Potential Supply Chain / Third-Party Risk Impact: Low; customer contact and order data exposure raises phishing risk.</li>
-<li>Sources: <a href="https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/">Global News</a></li>
+<li>Threat Actor / Ransomware Group: Unknown (one commit message described the activity as an authorized penetration test; that has not been publicly confirmed)</li>
+<li>Date Reported: Dec 24–25, 2026</li>
+<li>Status: Confirmed (download API taken offline while releases are verified)</li>
+<li>Brief Summary: A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17 at an outside host for just over four minutes on Dec 24, and the altered listing carried signatures that verify against the project's marketplace signing key. Researchers said that key and other CI secrets had been printed into public GitHub logs hours earlier. Adoptium confirmed the incident, rotated the affected secrets, and took its download API offline while it verifies build systems and Temurin releases; researchers found no Temurin release file changed, and it is not established that the marketplace served the altered listing.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Moderate; Temurin is widely used in production Java services, and downloads or CI workflows that rely on the download API may fail until it is restored. The compromised key signs marketplace listings, not the separate GPG signatures on Temurin releases.</li>
+<li>Sources: <a href="https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html">The Hacker News</a></li>
 </ul>
-<p><strong>DIAS – AI-assisted cyberattack leaked some personal data at Greece's interbank payments operator</strong></p>
+<p><strong>Debian Anacron – backdoor planted a year ago in packages shipped with Ubuntu and Kali Linux</strong></p>
 <ul>
-<li>Industry: Financial Services (interbank payments)</li>
-<li>Country / Location: Greece</li>
-<li>Threat Actor / Ransomware Group: Unknown</li>
-<li>Date Reported: Dec 24, 2026 (detected Dec 21)</li>
-<li>Status: Confirmed (investigation ongoing)</li>
-<li>Brief Summary: DIAS detected a cyberattack involving AI tools on Dec 21 and later found a limited leak of personal information, including full names, mobile numbers, Greek tax ID numbers and IBANs. It said payment services, including IRIS, were not affected and no money was lost.</li>
-<li>Potential Supply Chain / Third-Party Risk Impact: Low to moderate; DIAS processes payments between Greek banks, but services kept running.</li>
-<li>Sources: <a href="https://www.tovima.com/society/dias-hit-by-ai-assisted-cyberattack-personal-data-leaked/">To Vima</a></li>
+<li>Industry: Technology Providers (Linux distributions)</li>
+<li>Country / Location: Not stated</li>
+<li>Threat Actor / Ransomware Group: Unknown (code introduced by a contributor identified as "Henri P")</li>
+<li>Date Reported: Dec 24–25, 2026 (Google privately disclosed the finding to Debian on Dec 23)</li>
+<li>Status: Confirmed</li>
+<li>Brief Summary: Google security researchers found a backdoor planted about a year ago in Debian's Anacron packages, tracked as CVE-2026-159651, affecting Anacron 2.3-46 through 2.3-53 in Debian's unstable, testing, and experimental branches. The backdoored package also shipped with Ubuntu 26.10 and Kali Linux; Debian 13 (Trixie) is unaffected. If a matching payload file is placed in /tmp, the backdoor can run it as root, which could let someone who already has limited access escalate privileges. Google has not recovered the original payload.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Moderate for systems running the affected development or Ubuntu 26.10 packages; this is a compromised upstream package rather than a disclosed breach of a single company.</li>
+<li>Sources: <a href="https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/">BleepingComputer</a>, <a href="https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html">The Hacker News</a></li>
 </ul>
 <h2>2. Notable Ransomware Victims</h2>
 <table>
@@ -106,107 +62,119 @@ footer{margin-top:2rem;border-top:1px solid #ddd;padding-top:.5rem;font-size:.85
 </thead>
 <tbody>
 <tr>
-<td>Dec 24</td>
-<td>Intermountain Health</td>
-<td>Healthcare</td>
-<td>United States, Intermountain West</td>
-<td>Redwire</td>
-<td>Claimed</td>
-<td>Redwire claims about 77,000 named patient records, including pregnancy due dates and scheduled procedures, plus about 109,000 internal items. <a href="https://www.ransomware.live/id/SW50ZXJtb3VudGFpbiBIZWFsdGhAUmVkd2lyZQ">ransomware.live</a></td>
-</tr>
-<tr>
-<td>Dec 24</td>
-<td>Premier Inc</td>
-<td>Healthcare (group purchasing)</td>
+<td>Dec 25</td>
+<td>CSX Group</td>
+<td>Logistics &amp; Transportation</td>
 <td>United States</td>
-<td>Redwire</td>
+<td>Whitearmor</td>
 <td>Claimed</td>
-<td>Redwire claims about 345,000 healthcare professional profiles from a continuing-education database of a large healthcare purchasing organization. <a href="https://www.ransomware.live/id/UHJlbWllciBJbmNAUmVkd2lyZQ">ransomware.live</a></td>
+<td>Whitearmor claims about 180,000 rows of employee, visitor, vendor, fleet, and payroll records from the Class I railroad and demands $2 million. <a href="https://www.ransomware.live/id/Q1NYIEdyb3VwQFdoaXRlYXJtb3I">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 25</td>
+<td>Comcast</td>
+<td>Technology Providers</td>
+<td>United States</td>
+<td>The Cabal</td>
+<td>Claimed</td>
+<td>The Cabal posted sample data of about 422 MB and marked the Comcast listing pending; ransomware.live notes the group is emerging and the claim should be treated with caution. <a href="https://www.ransomware.live/id/Q29tY2FzdEBUaGVDYWJhbA">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 25</td>
+<td>Instacart</td>
+<td>Retail</td>
+<td>United States</td>
+<td>Emperador</td>
+<td>Claimed</td>
+<td>Emperador claims an internal data pack from Instacart's corporate systems, including Slack, Salesforce, and retail-partner exports, and demands $400,000. <a href="https://www.ransomware.live/id/SW5zdGFjYXJ0QGVtcGVyYWRvcg">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 25</td>
+<td>Publicis Groupe (Starcom)</td>
+<td>Technology / Advertising</td>
+<td>France</td>
+<td>N0n</td>
+<td>Claimed</td>
+<td>N0n claims consumer audience data, including device advertising identifiers and hashed consumer emails, tied to Starcom, a Publicis Groupe media agency. <a href="https://www.ransomware.live/id/UHVibGljaXMgR3JvdXBlQE4wbg">ransomware.live</a></td>
 </tr>
 <tr>
 <td>Dec 24</td>
-<td>Regence</td>
-<td>Healthcare (Blue Cross Blue Shield plans)</td>
-<td>United States, Pacific Northwest</td>
-<td>Redwire</td>
+<td>Adient US LLC</td>
+<td>Manufacturing</td>
+<td>United States</td>
+<td>Eclipse</td>
 <td>Claimed</td>
-<td>Redwire claims Regence's complete provider directory of about 7 million provider records. <a href="https://www.ransomware.live/id/UmVnZW5jZUBSZWR3aXJl">ransomware.live</a></td>
+<td>Eclipse claims HR and payroll data from Adient's employee self-service portal, describing the world's largest automotive seating supplier. <a href="https://www.ransomware.live/id/QWRpZW50IFVTIExMQ0BFY2xpcHNl">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 25</td>
+<td>Rexel USA</td>
+<td>Retail / Distribution</td>
+<td>United States, Dallas, Texas</td>
+<td>The Gentlemen</td>
+<td>Claimed</td>
+<td>The Gentlemen listed Rexel USA, the Dallas-based US arm of Rexel, which runs about 460 branches serving electrical and industrial customers. <a href="https://www.ransomware.live/id/UmV4ZWwgVVNBQHRoZWdlbnRsZW1lbg">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 25</td>
+<td>Ventec Life Systems</td>
+<td>Healthcare / Manufacturing</td>
+<td>United States</td>
+<td>Rhysida</td>
+<td>Claimed</td>
+<td>Rhysida claims 161 GB, including ERP, quality-system, and manufacturing records, from the portable-ventilator maker that now trades as React Health. <a href="https://www.ransomware.live/id/VmVudGVjIExpZmUgU3lzdGVtc0ByaHlzaWRh">ransomware.live</a></td>
 </tr>
 <tr>
 <td>Dec 24</td>
-<td>Conduent Incorporated</td>
-<td>Technology Providers (business and government services)</td>
-<td>Not stated</td>
+<td>AAR CORP</td>
+<td>Manufacturing (aerospace and defense)</td>
+<td>United States</td>
 <td>Falcon</td>
 <td>Claimed</td>
-<td>Falcon posted a "final deadline" warning threatening to publish Conduent's data. <a href="https://www.ransomware.live/id/Q29uZHVlbnQgSW5jb3Jwb3JhdGVkQEZhbGNvbg">ransomware.live</a></td>
+<td>Falcon posted a final-deadline warning threatening to publish AAR's data if the aerospace company does not make contact. <a href="https://www.ransomware.live/id/QUFSIENPUlBARmFsY29u">ransomware.live</a></td>
 </tr>
 <tr>
-<td>Dec 24</td>
-<td>Navient</td>
-<td>Financial Services (student loan servicing)</td>
-<td>United States</td>
-<td>Redwire</td>
-<td>Claimed</td>
-<td>Redwire claims about 1.1 million borrower-loan financial records, including credit scores and incomes. <a href="https://www.ransomware.live/id/TmF2aWVudEBSZWR3aXJl">ransomware.live</a></td>
-</tr>
-<tr>
-<td>Dec 24</td>
-<td>Los Angeles Homeless Services Authority</td>
+<td>Dec 25</td>
+<td>PSALM Corporation</td>
 <td>Government</td>
-<td>United States, Los Angeles, California</td>
-<td>Booba Project</td>
+<td>Philippines</td>
+<td>Qilin</td>
 <td>Claimed</td>
-<td>Booba Project claims 326 GB of stolen data from the Los Angeles homeless services agency. <a href="https://www.ransomware.live/id/TG9zIEFuZ2VsZXMgSG9tZWxlc3MgU2VydmljZXMgQXV0aG9yaXR5QEJvb2JhIFByb2plY3Q">ransomware.live</a></td>
+<td>Qilin listed PSALM Corporation, the Philippine government power-sector agency, without describing the data. <a href="https://www.ransomware.live/id/UFNBTE0gQ29ycG9yYXRpb25AcWlsaW4">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 25</td>
+<td>Calbee America</td>
+<td>Food &amp; Agriculture</td>
+<td>United States, Fairfield, California</td>
+<td>The Gentlemen</td>
+<td>Claimed</td>
+<td>The Gentlemen listed Calbee America, the US snack business of Tokyo-listed Calbee. <a href="https://ransomnews.com/ransomware-attacks-today/">Ransomnews</a></td>
+</tr>
+<tr>
+<td>Dec 25</td>
+<td>Greenfield Industries</td>
+<td>Manufacturing</td>
+<td>United States, Seneca, South Carolina</td>
+<td>INC Ransom</td>
+<td>Claimed</td>
+<td>INC Ransom listed the cutting-tool manufacturer and set a publication deadline of Dec 29. <a href="https://www.ransomware.live/id/R3JlZW5maWVsZCBJbmR1c3RyaWVzLCBJbmMuQGluY3JhbnNvbQ">ransomware.live</a></td>
 </tr>
 <tr>
 <td>Dec 24</td>
-<td>Access Health Louisiana</td>
-<td>Healthcare</td>
-<td>United States, Louisiana</td>
-<td>Booba Project</td>
+<td>Canadian Fruit &amp; Produce</td>
+<td>Food &amp; Agriculture</td>
+<td>Canada</td>
+<td>Qilin</td>
 <td>Claimed</td>
-<td>Booba Project claims 95 GB of stolen data from the Louisiana health care provider. <a href="https://www.ransomware.live/id/QWNjZXNzIEhlYWx0aCBMb3Vpc2lhbmFAQm9vYmEgUHJvamVjdA">ransomware.live</a></td>
-</tr>
-<tr>
-<td>Dec 23</td>
-<td>Lancer Insurance</td>
-<td>Financial Services (commercial transportation insurance)</td>
-<td>United States, Long Beach, New York</td>
-<td>Everest</td>
-<td>Claimed</td>
-<td>Everest listed the specialty insurer for limousine, bus and motorcoach operators. <a href="https://www.ransomware.live/id/TGFuY2VyIEluc3VyYW5jZUBldmVyZXN0">ransomware.live</a></td>
-</tr>
-<tr>
-<td>Dec 23</td>
-<td>Detego Global</td>
-<td>Technology Providers (digital forensics)</td>
-<td>Not stated</td>
-<td>Metaencryptor</td>
-<td>Claimed</td>
-<td>Metaencryptor claims 169 GB from the digital forensics firm used by military, law enforcement and intelligence agencies. <a href="https://www.ransomware.live/id/RGV0ZWdvIEdsb2JhbEBtZXRhZW5jcnlwdG9y">ransomware.live</a></td>
-</tr>
-<tr>
-<td>Dec 24</td>
-<td>Lelie zorggroep</td>
-<td>Healthcare</td>
-<td>Not stated</td>
-<td>Booba Project</td>
-<td>Claimed</td>
-<td>Booba Project claims 162 GB of stolen data from the care provider. <a href="https://www.ransomware.live/id/TGVsaWUgem9yZ2dyb2VwQEJvb2JhIFByb2plY3Q">ransomware.live</a></td>
+<td>Qilin listed Canadian Fruit &amp; Produce without describing the data taken. <a href="https://www.ransomware.live/id/Q2FuYWRpYW4gRnJ1aXQgJiBQcm9kdWNlQHFpbGlu">ransomware.live</a></td>
 </tr>
 </tbody>
 </table>
-<h2>3. Internet and network outages, security and network firms, cloud and SaaS, EDI VAN providers</h2>
+<h2>3. Status changes</h2>
 <ul>
-<li><strong>Yahoo Mail and AOL Mail</strong> – Europe (caused by a power failure at a third-party data center in Dublin, Ireland): users could not sign in or send and receive email from about 1:45 AM CST Dec 24; Yahoo said power was restored and service was recovering, and How-To Geek reported around 10:47 AM CST that Yahoo was back up after about 9 hours. Status: resolved (reported back up). <a href="https://www.independent.co.uk/tech/yahoo-mail-down-email-outage-b3108053.html">The Independent</a>, <a href="https://www.howtogeek.com/yahoo-aol-mail-outages-christmas-eve-users-locked-out/">How-To Geek</a></li>
-<li><strong>WellSky Home Health Business Intelligence integration</strong> – United States: the integration has been temporarily unavailable since 8:49 AM CST Dec 24, and WellSky was still investigating at 12:07 PM CST. Status: ongoing (minor). <a href="https://status.home.wellsky.com/">WellSky status</a></li>
+<li><strong>WellSky Home Health Business Intelligence integration (United States)</strong>: ongoing → resolved; WellSky marked the integration issue resolved at 3:18 PM CST Dec 24. <a href="https://status.home.wellsky.com/">WellSky status</a></li>
+<li><strong>Orlando Health cyber incident (United States, Orlando, Florida)</strong>: confirmed "cyber event," ongoing → confirmed cyberattack, partial restoration; on Dec 24 Orlando Health said it took systems offline to defend against Artex, an AI-enabled hacking tool, and MyChart is partly back, while appointment scheduling, bill payment, and prescription refill requests are still unavailable as of Dec 25. <a href="https://mynews13.com/fl/orlando/news/2026/12/25/orlando-health-confirms-it-defended-against-cyberattack">Spectrum News 13</a>, <a href="https://www.thefloridapress.com/news/orlando-health-cyber-event-leaves-staff-on-paper-charts-and-delays-surgeries-wit">The Florida Press</a></li>
 </ul>
-<p>Federal agencies checked and clear: FAA NAS status showed only weather-related delays and ground delay programs, and no new federal system outages or cyber incidents were found. Also checked with nothing new to report: AWS, Azure, Google Cloud, Google Workspace, Oracle Cloud, Cloudflare (only minor, resolved regional issues), Akamai, AI providers, and EDI VAN providers including Cleo (7-day history: no incidents). BlueVoyant has no new posts since Dec 22. CISA's exploited-vulnerabilities catalog is unchanged since the Dec 23 digest.</p>
-<h2>4. Status changes</h2>
-<ul>
-<li><strong>Microsoft 365 SharePoint Online search (Global)</strong>: ongoing → resolved; Microsoft reverted the search update and confirmed service health returned to normal (last updated 10:48 PM CST Dec 23). <a href="https://m365archive.com/health/">M365 Archive</a></li>
-<li><strong>WellSky Hospice &amp; Palliative e-prescribing (United States)</strong>: ongoing → resolved; WellSky marked the issue resolved at 9:03 PM CST Dec 23. <a href="https://status.home.wellsky.com/">WellSky status</a></li>
-<li><strong>University Hospitals cyber incident (United States, Cleveland, Ohio)</strong>: actor not named → claimed by Rhysida; Rhysida listed University Hospitals on Dec 24, claiming 362 GB taken from its research systems in October, and UH began mailing breach notification letters on Dec 21. <a href="https://www.ransomware.live/id/VW5pdmVyc2l0eSBIb3NwaXRhbHMgSGVhbHRoIFN5c3RlbUByaHlzaWRh">ransomware.live</a>, <a href="https://news.uhhospitals.org/news-releases/articles/2026/12/uh-notifies-individuals-of-data-security-incident-involving-certain-patient-information">UH news release</a></li>
-</ul></article>
+<p>Federal agencies checked and clear: FAA NAS status showed a Miami departure delay for compacted demand and airport closures, not a nationwide ground stop or air-traffic system failure, and no new federal system outages or cyber incidents were found. Also checked with nothing new to report: AWS, Azure, Google Cloud, Google Workspace, Oracle Cloud, Cloudflare, Akamai, AI providers, Microsoft 365 (a minor Teams town-hall analytics issue published Dec 24 was already resolved), and EDI VAN providers including Cleo (7-day history: no incidents). BlueVoyant has no new posts since Dec 22. CISA's exploited-vulnerabilities catalog is unchanged since the Dec 23 update.</p></article>
 <footer>Each item links to its original source. <a href="https://papagiglio.github.io/internet-status-digest/archive.html">All past digests</a> · <a href="https://papagiglio.github.io/internet-status-digest/feed.xml">RSS</a> · <a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></footer></body></html>
