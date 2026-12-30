@@ -11,107 +11,74 @@ footer{margin-top:2rem;border-top:1px solid #ddd;padding-top:.5rem;font-size:.85
 <header><h1><a href="https://papagiglio.github.io/internet-status-digest/">Internet &amp; Cloud Health Digest</a></h1>
 <p class="note">Major internet, cloud, AI and EDI VAN outages and cyber incidents from the past 24 hours. Published daily around noon Central (America/Chicago), with major incident alerts added as they happen.</p>
 <nav><a href="https://papagiglio.github.io/internet-status-digest/">Latest</a><a href="https://papagiglio.github.io/internet-status-digest/archive.html">Archive</a><a href="https://papagiglio.github.io/internet-status-digest/feed.xml">Subscribe (RSS)</a><a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></nav></header>
-<article><p class="note">Latest: Dec 29, 2026 · <a href="https://papagiglio.github.io/internet-status-digest/2026-12-29.html">permalink</a></p><h1>Internet &amp; Cloud Health Digest — Dec 29, 2026 (12:30 PM CST)</h1>
-<p>Source: direct search (no recent Scout file; the newest Scout run, 2026-12-23-1436.md, is about 6 days old). Live checks: Cleo 7-day history, OCI, Azure, Microsoft 365, AWS, Google Cloud, Google Workspace, Cloudflare, Akamai, SPS Commerce, TrueCommerce, DiCentral, OpenText, CISA KEV and alerts, BleepingComputer, The Hacker News, SecurityWeek, The Record, ransomware.live, BlueVoyant, FAA NAS status, and news searches. Covers the past 24 hours since the Dec 28 noon digest.</p>
+<article><p class="note">Latest: Dec 30, 2026 · <a href="https://papagiglio.github.io/internet-status-digest/2026-12-30.html">permalink</a></p><h1>Internet &amp; Cloud Health Digest — Dec 30, 2026 (12:24 PM CST)</h1>
+<p>Source: direct search (no recent Scout file; the newest Scout run, 2026-12-23-1436.md, is about 7 days old). Live checks: Cleo 7-day history, OCI, Azure, Microsoft 365, AWS, Google Cloud, Google Workspace, Cloudflare, Akamai, SPS Commerce, TrueCommerce, DiCentral, OpenText, CISA KEV and alerts, BleepingComputer, The Hacker News, SecurityWeek, The Record, ransomware.live, BlueVoyant, FAA NAS status, and news searches. Covers the past 24 hours since the Dec 29 noon digest.</p>
 <h2>1. Cyber incidents</h2>
-<p><strong>Phoenix Contact – cyberattack steals data and disrupts business, possible ransomware preparation</strong></p>
+<p><strong>Oscar Health – three data breaches exposed information of more than 8.1 million people</strong></p>
 <ul>
-<li>Industry: Manufacturing (industrial automation)</li>
-<li>Country / Location: Germany</li>
+<li>Industry: Healthcare</li>
+<li>Country / Location: United States</li>
 <li>Threat Actor / Ransomware Group: Unknown</li>
-<li>Date Reported: Dec 28–29, 2026</li>
-<li>Status: Confirmed (systems being restored; disruptions expected through the end of the week)</li>
-<li>Brief Summary: Phoenix Contact said on Monday that a cyberattack led to data theft and business disruptions, and that it took some IT systems offline to contain the intrusion. The company said the attack pattern indicates preparations for a ransomware attack, and that the nature of the stolen data is still being assessed. It said there is currently no evidence that critical business data was taken, and it has not confirmed encryption or compromise of its industrial products.</li>
-<li>Potential Supply Chain / Third-Party Risk Impact: High for industrial customers; Phoenix Contact makes electrical components, industrial control systems, networking equipment, and automation technology, and has about 21,000 employees worldwide.</li>
-<li>Sources: <a href="https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/">SecurityWeek</a></li>
+<li>Date Reported: Dec 30, 2026 (incidents discovered Nov 23, Nov 24, and around Dec 12; notifications began Dec 23)</li>
+<li>Status: Confirmed</li>
+<li>Brief Summary: Oscar Health disclosed three separate incidents affecting the personal and health insurance information of more than 8.1 million people. An employee account was used to copy member information on Nov 22–23, fraudulently registered provider accounts obtained eligibility information and in some cases filed fake claims that were reversed, and compromised credentials of providers, brokers, and members were used to log in to Oscar portals and sometimes download member information. Depending on the incident, exposed data includes names, contact details, dates of birth, Social Security numbers, diagnosis and clinical information, enrollment information, and claims details. Oscar said the attacks did not affect its ability to serve members or partners, and a Texas notice listed 1,584,789 affected Texans.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: High for members and for providers and brokers whose portal credentials were compromised outside Oscar and then used to reach member information.</li>
+<li>Sources: <a href="https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/">SecurityWeek</a></li>
 </ul>
-<p><strong>State of Wyoming – state of emergency after a series of cyberattacks on government systems</strong></p>
+<p><strong>ezTaxReturn – data breach affecting about 2.6 million customers</strong></p>
+<ul>
+<li>Industry: Financial services (online tax preparation)</li>
+<li>Country / Location: United States</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 30, 2026 (breach dated Dec 10; Wisconsin public notice Dec 21)</li>
+<li>Status: Confirmed (listed by Oregon and Wisconsin authorities; company statement not located)</li>
+<li>Brief Summary: US online tax preparation service ezTaxReturn suffered a data breach affecting approximately 2.6 million customers, according to listings by Oregon and Wisconsin authorities. Wisconsin said the exposed information includes customer names, Social Security numbers, wage and income details from W-2 forms, and other tax documents. It is unclear how the breach occurred or whether attackers actually took the exposed data, and no cybercrime group has claimed it.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Moderate to high for affected taxpayers, because exposed tax records and Social Security numbers can be used for identity theft and fraudulent filings. ezTaxReturn has been an authorized IRS electronic filing provider since 1999.</li>
+<li>Sources: <a href="https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/">SecurityWeek</a></li>
+</ul>
+<p><strong>Apache Software Foundation – breach through a public Syncope demo exposed internal systems, backups, and credentials</strong></p>
+<ul>
+<li>Industry: Technology Providers</li>
+<li>Country / Location: United States</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 30, 2026 (unauthorized access identified Dec 8)</li>
+<li>Status: Confirmed (credentials replaced; demo taken offline)</li>
+<li>Brief Summary: The Apache Software Foundation said attackers exploited CVE-2026-149407 in a publicly accessible Apache Syncope demo and reached some internal systems, plus backups and credentials stored there. The ASF replaced credentials that may have been exposed, took the demo offline, and closed the access paths used. It notified affected projects and individuals and said it has not found evidence that source code or releases of any ASF project were exposed. Apache Syncope updates on Dec 21 addressed the flaw.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Potentially high because the ASF supports hundreds of open-source projects, but the foundation says it has not found evidence that project source code or releases were exposed.</li>
+<li>Sources: <a href="https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/">BleepingComputer</a>, <a href="https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html">The Hacker News</a></li>
+</ul>
+<p><strong>Slovakia Government Office – cyberattack; some services taken offline as a precaution</strong></p>
 <ul>
 <li>Industry: Government</li>
-<li>Country / Location: United States, Wyoming</li>
+<li>Country / Location: Slovakia, Bratislava</li>
 <li>Threat Actor / Ransomware Group: Unknown</li>
-<li>Date Reported: Dec 29, 2026 (emergency declared Monday, Dec 28)</li>
-<li>Status: Confirmed</li>
-<li>Brief Summary: Wyoming declared a state of emergency after multiple cyberattacks, including a Christmas Day attack that officials said stole personal information of state employees and citizens by exploiting web server and application flaws. A similar attack caused IT outages on Dec 20, and earlier vendor disruptions included CGI taking systems offline on Dec 8 and CrowdStrike notifying the state on Dec 9 of mass exploitation of state servers. The order authorizes mobilizing the Wyoming National Guard, and more than 30 agencies' services are listed as undergoing security evaluation or remediation.</li>
-<li>Potential Supply Chain / Third-Party Risk Impact: High for Wyoming residents and businesses using state portals; impacted services include business registration, healthcare applications, workforce services, and shared login services. Officials also said vendor-linked disruptions this month affected public-sector infrastructure across more than 25 states.</li>
-<li>Sources: <a href="https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/">BleepingComputer</a></li>
+<li>Date Reported: Dec 29–30, 2026 (office statement late Tuesday, Dec 29)</li>
+<li>Status: Confirmed (some services offline; website showing a maintenance notice)</li>
+<li>Brief Summary: Slovakia’s Government Office said it took some services offline as a precaution after a cyberattack, without identifying the affected systems or who was behind it. It said essential public services were not affected and continued to operate normally, and that the techniques resembled those seen in known campaigns against government agencies and critical infrastructure. The office supports the prime minister and cabinet.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: Limited for essential public services, which the office said were unaffected; the scope of affected internal systems has not been disclosed.</li>
+<li>Sources: <a href="https://therecord.media/slovakia-cyberattack-government-office">The Record</a>, <a href="https://www.reuters.com/technology/slovak-government-office-hit-by-cyberattack-basic-services-unaffected-2026-12-29/">Reuters</a></li>
 </ul>
-<p><strong>Citrix Endpoint Management cloud – breach stole customer credentials, tokens, and certificates</strong></p>
+<p><strong>Citrix NetScaler – mass exploitation of patched authentication bypass CVE-2026-19490</strong></p>
+<ul>
+<li>Industry: Technology Providers</li>
+<li>Country / Location: Global (endpoints in 69 countries; many vulnerable devices in Germany, Taiwan, Hong Kong, Austria, France, Spain, Switzerland, South Korea, and the UAE)</li>
+<li>Threat Actor / Ransomware Group: Unknown</li>
+<li>Date Reported: Dec 30, 2026 (activity on Dec 24)</li>
+<li>Status: Confirmed (active exploitation; flaw patched in August 2026)</li>
+<li>Brief Summary: SOCRadar reported that an operator scanned 9,337 Citrix NetScaler endpoints in 69 countries for CVE-2026-19490, a critical authentication bypass patched in August. Of those, 98 tested vulnerable and 94 returned a valid session cookie, and the operator started planting a root payload. In a few cases the attacker tested whether gateways could be used to reach external websites, and records indicated two of them forwarded the request.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: High for organizations that still expose unpatched NetScaler gateways, which sit in front of internal networks and remote-access services.</li>
+<li>Sources: <a href="https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html">The Hacker News</a></li>
+</ul>
+<p><strong>CISA – Trellix HX Console and VMware vCenter flaws added to the exploited catalog</strong></p>
 <ul>
 <li>Industry: Technology Providers</li>
 <li>Country / Location: Not stated</li>
 <li>Threat Actor / Ransomware Group: Unknown</li>
-<li>Date Reported: Dec 28–29, 2026 (intrusion on Dec 24)</li>
-<li>Status: Confirmed (contained; service rebuilt)</li>
-<li>Brief Summary: Citrix said attackers broke into its Endpoint Management cloud service on Christmas Eve by exploiting CVE-2026-90436, a critical Apache Axis flaw, and reached customer databases and backup data. It is treating every credential and key stored in the service for an affected customer as exposed, including encrypted values, and has urged customers to rotate credentials. Citrix said it revoked the attackers' access, rebuilt the environment, and has no evidence that other Citrix products were accessed.</li>
-<li>Potential Supply Chain / Third-Party Risk Impact: High; CEM is used to manage employee devices, and exposed data can include credentials, tokens, certificates, keys, and device details for affected cloud customers.</li>
-<li>Sources: <a href="https://www.techradar.com/pro/security/citrix-confirms-hackers-hit-its-endpoint-management-service-stole-sensitive-data-including-credentials-and-api-keys">TechRadar</a>, <a href="https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html">The Hacker News</a></li>
-</ul>
-<p><strong>Red Hat Ansible Galaxy – zero-day breach exposed API tokens and admin credentials; registry offline</strong></p>
-<ul>
-<li>Industry: Technology Providers</li>
-<li>Country / Location: Global (Ansible Galaxy registry); headquarters not stated</li>
-<li>Threat Actor / Ransomware Group: Unknown</li>
-<li>Date Reported: Dec 28–29, 2026 (attack traced to Dec 7)</li>
-<li>Status: Investigating (Galaxy offline since Dec 26)</li>
-<li>Brief Summary: Red Hat is investigating a breach of Ansible Galaxy, which has been offline since Dec 26. Security firm Lava said a zero-day let code in uploaded collections run during imports and exposed 31 Galaxy API tokens, 62 GitHub tokens, the production database password, an AWS key pair, and administrator credentials in public logs. An independent review of 1,026 collection versions found no malicious changes, but tampering has not been fully ruled out.</li>
-<li>Potential Supply Chain / Third-Party Risk Impact: High; a working administrator token could have been used to push a malicious update to collections, and self-hosted Private Automation Hub and Galaxy NG may share the same import component.</li>
-<li>Sources: <a href="https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/">SecurityWeek</a></li>
-</ul>
-<p><strong>Google – attacker stole code from two Gemini 4 models in a cloud testing environment</strong></p>
-<ul>
-<li>Industry: Technology Providers</li>
-<li>Country / Location: Not stated</li>
-<li>Threat Actor / Ransomware Group: Unknown</li>
-<li>Date Reported: Dec 29, 2026 (attack Dec 24–25)</li>
-<li>Status: Confirmed</li>
-<li>Brief Summary: In an SEC filing, Alphabet said an attacker exploited a vulnerability involving an employee credential to breach a standalone cloud testing environment and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. Google said it blocked the access and saw no signs of model tampering, insider involvement, or access to customer, user, or training data. It said products and operations continue to function normally.</li>
-<li>Potential Supply Chain / Third-Party Risk Impact: Limited based on Google's statement that customer and user data were not accessed; the stolen material was model code from a testing environment.</li>
-<li>Sources: <a href="https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/">BleepingComputer</a>, <a href="https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html">The Hacker News</a></li>
-</ul>
-<p><strong>University of Arizona – cybersecurity incident keeps NetID systems and campus Wi-Fi offline</strong></p>
-<ul>
-<li>Industry: Education</li>
-<li>Country / Location: United States, Tucson, Arizona</li>
-<li>Threat Actor / Ransomware Group: Unknown</li>
-<li>Date Reported: Dec 28, 2026 (incident Dec 24)</li>
-<li>Status: Investigating</li>
-<li>Brief Summary: The University of Arizona said systems that require a NetID, including Microsoft 365, UAccess, and Edge Learning, and campus Wi-Fi remain offline after a Dec 24 cybersecurity incident. On Dec 28 it said a temporary solution would let winter session classes resume Tuesday, while Campus Health stayed temporarily closed and it could not confirm whether personal financial information was stolen. Research divisions are reviewing possible effects on research operations.</li>
-<li>Potential Supply Chain / Third-Party Risk Impact: Moderate for students, staff, and research partners who lost access to campus systems; the university has not confirmed data theft.</li>
-<li>Sources: <a href="https://it.arizona.edu/incident">University of Arizona UITS</a>, <a href="https://www.kold.com/2026/12/29/university-arizona-winter-classes-resume-after-cybersecurity-incident/">KOLD</a></li>
-</ul>
-<p><strong>Japan Digital Agency – My Number Portal breach; several online government services suspended</strong></p>
-<ul>
-<li>Industry: Government</li>
-<li>Country / Location: Japan</li>
-<li>Threat Actor / Ransomware Group: Unknown</li>
-<li>Date Reported: Dec 28, 2026 (discovered Dec 19)</li>
-<li>Status: Investigating</li>
-<li>Brief Summary: Japan's Digital Agency disclosed unauthorized access to application systems linked to the My Number Portal, potentially exposing personal information of about 300,000 people, including national ID numbers of about 9,000. Multiple online services were suspended, including passport applications, pension procedures, driver's license services, and tax-related applications. The agency said it has found no evidence of secondary misuse and aims to restore services next month.</li>
-<li>Potential Supply Chain / Third-Party Risk Impact: Moderate; the exposed data mainly comes from local-government and company-establishment applications handled through the portal.</li>
-<li>Sources: <a href="https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/">BleepingComputer</a></li>
-</ul>
-<p><strong>CISA – SonicWall SMA1000, Movable Type, and Rocket Terminal Emulator flaws added to the exploited catalog</strong></p>
-<ul>
-<li>Industry: Technology Providers</li>
-<li>Country / Location: Not stated</li>
-<li>Threat Actor / Ransomware Group: Unknown</li>
-<li>Date Reported: Dec 28, 2026</li>
+<li>Date Reported: Dec 30, 2026 (catalog version 2026.12.30, released 9:51 AM CST)</li>
 <li>Status: Confirmed (active exploitation)</li>
-<li>Brief Summary: CISA added CVE-2026-152654 in SonicWall SMA1000 appliances, CVE-2026-139968 in Six Apart Movable Type, and CVE-2026-155261 in Rocket Terminal Emulator to its Known Exploited Vulnerabilities catalog, and ordered federal agencies to secure systems by Dec 31. The SonicWall flaw is an authentication bypass in the SMA1000 management console REST API. These additions came after the Dec 28 noon digest.</li>
-<li>Potential Supply Chain / Third-Party Risk Impact: Moderate to high for organizations and managed service providers that expose SMA1000 gateways or the other affected products.</li>
-<li>Sources: <a href="https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog">CISA</a>, <a href="https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/">BleepingComputer</a></li>
-</ul>
-<p><strong>CISA – four more exploited vulnerabilities added, including Nu.Validator, GLPI, and CAREL</strong></p>
-<ul>
-<li>Industry: Technology Providers</li>
-<li>Country / Location: Not stated</li>
-<li>Threat Actor / Ransomware Group: Unknown</li>
-<li>Date Reported: Dec 29, 2026</li>
-<li>Status: Confirmed (active exploitation)</li>
-<li>Brief Summary: CISA's catalog version 2026.12.29, released at 11:48 AM CST today, added CVE-2026-161211 in Validator Nu.Validator, CVE-2026-52728 in the GLPI GenericObject plugin, CVE-2020-15175 in GLPI, and CVE-2026-149358 in CAREL boss supervisors. The Nu.Validator flaw can let an unauthenticated attacker run commands on a checker service, and the CAREL flaw involves weak credentials on building-supervision controllers. The catalog now lists 1,874 entries, with federal due dates of Jan 1, 2027.</li>
-<li>Potential Supply Chain / Third-Party Risk Impact: Moderate; Nu.Validator was previously tied to the W3C breach reported on Dec 23, and CAREL controllers can affect refrigeration and building settings.</li>
-<li>Sources: <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV catalog</a></li>
+<li>Brief Summary: CISA added three Trellix HX Console flaws, CVE-2026-107105, CVE-2026-13403, and CVE-2026-107101, and Broadcom VMware vCenter CVE-2026-149566 to its Known Exploited Vulnerabilities catalog. The Trellix flaws can be chained and include unauthenticated authentication bypass and remote command execution; Trellix confirmed zero-day exploitation of HX in December. The vCenter flaw is an OS command injection issue that requires an authenticated administrator. Federal due dates are Jan 2, 2027.</li>
+<li>Potential Supply Chain / Third-Party Risk Impact: High for organizations running internet-accessible Trellix HX appliances or vCenter, which manages virtualization estates.</li>
+<li>Sources: <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV catalog</a>, <a href="https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/">SecurityWeek</a></li>
 </ul>
 <h2>2. Notable Ransomware Victims</h2>
 <table>
@@ -128,89 +95,152 @@ footer{margin-top:2rem;border-top:1px solid #ddd;padding-top:.5rem;font-size:.85
 </thead>
 <tbody>
 <tr>
-<td>Dec 29</td>
-<td>Chewy, Inc.</td>
-<td>Retail</td>
-<td>United States</td>
-<td>Falcon</td>
-<td>Claimed</td>
-<td>Falcon claims extensive customer personal information, order records, internal project documentation, and employee data from Chewy, and says it issued a final deadline. <a href="https://www.ransomware.live/id/Q2hld3ksIEluY0BGYWxjb24=">ransomware.live</a></td>
-</tr>
-<tr>
-<td>Dec 28</td>
-<td>Deloitte</td>
-<td>Professional services</td>
-<td>United States</td>
-<td>Wasp</td>
-<td>Claimed</td>
-<td>Wasp listed Deloitte; the claim is unverified, and the listing does not say whether it is related to the payroll-records breach Deloitte disclosed earlier in December. <a href="https://www.ransomware.live/id/RGVsb2l0dGVAV2FzcA==">ransomware.live</a></td>
-</tr>
-<tr>
-<td>Dec 28</td>
-<td>KKR</td>
-<td>Financial services</td>
-<td>United States</td>
-<td>Paradox</td>
-<td>Claimed</td>
-<td>Paradox posted a "final strike" demand against KKR. <a href="https://www.ransomware.live/id/S0tSQFBhcmFkb3g=">ransomware.live</a></td>
-</tr>
-<tr>
-<td>Dec 29</td>
-<td>TriHealth</td>
-<td>Healthcare</td>
-<td>United States, Cincinnati, Ohio</td>
-<td>Wasp</td>
-<td>Claimed</td>
-<td>Wasp listed TriHealth, the Cincinnati nonprofit health system. <a href="https://www.ransomware.live/id/VHJpSGVhbHRoQFdhc3A=">ransomware.live</a></td>
-</tr>
-<tr>
-<td>Dec 28</td>
-<td>Standard Insurance</td>
-<td>Insurance</td>
-<td>United States, Portland, Oregon</td>
-<td>Wasp</td>
-<td>Claimed</td>
-<td>Wasp listed Standard Insurance Company, the Portland insurer. <a href="https://www.ransomware.live/id/U3RhbmRhcmQgSW5zdXJhbmNlQFdhc3A=">ransomware.live</a></td>
-</tr>
-<tr>
-<td>Dec 28</td>
-<td>Krka Pharma India</td>
+<td>Dec 30</td>
+<td>AstraZeneca</td>
 <td>Healthcare / Pharmaceuticals</td>
-<td>India</td>
-<td>Wasp</td>
+<td>United Kingdom</td>
+<td>Red John</td>
 <td>Claimed</td>
-<td>Wasp listed Krka Pharma India. <a href="https://www.ransomware.live/id/S3JrYSBQaGFybWEgSW5kaWFAV2FzcA==">ransomware.live</a></td>
+<td>Red John says AstraZeneca did not respond and has 30 days before data is posted, citing field-force staff, meeting attendee, and doctor records. <a href="https://www.ransomware.live/id/QXN0cmFaZW5lY2FAUmVkIEpvaG4">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 30</td>
+<td>Sanofi</td>
+<td>Healthcare / Pharmaceuticals</td>
+<td>France</td>
+<td>Red John</td>
+<td>Claimed</td>
+<td>Red John says Sanofi did not respond and has 30 days before data is posted, citing employee, leadership, and hospital and pharmacy outlet records. <a href="https://www.ransomware.live/id/U2Fub2ZpQFJlZCBKb2hu">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 30</td>
+<td>Takeda</td>
+<td>Healthcare / Pharmaceuticals</td>
+<td>Japan</td>
+<td>Red John</td>
+<td>Claimed</td>
+<td>Red John says Takeda did not respond and has 30 days before data is posted, citing doctor, personnel, and leadership records. <a href="https://www.ransomware.live/id/VGFrZWRhQFJlZCBKb2hu">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 30</td>
+<td>Chiesi</td>
+<td>Healthcare / Pharmaceuticals</td>
+<td>Italy</td>
+<td>Red John</td>
+<td>Claimed</td>
+<td>Red John says Chiesi did not respond and has 30 days before data is posted, citing employee, healthcare-professional account, and doctor records. <a href="https://www.ransomware.live/id/Q2hpZXNpQFJlZCBKb2hu">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 30</td>
+<td>Blue Cross and Blue Shield of Illinois</td>
+<td>Healthcare</td>
+<td>United States, Illinois</td>
+<td>N0n</td>
+<td>Claimed</td>
+<td>N0n claims member, claims, explanation-of-benefits, and member-portal login data from Blue Cross and Blue Shield of Illinois and marks the listing not paid and exposed. <a href="https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBhbmQgQmx1ZSBTaGllbGQgb2YgSWxsaW5vaXNATjBu">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 30</td>
+<td>Blue Cross and Blue Shield of Texas</td>
+<td>Healthcare</td>
+<td>United States, Texas</td>
+<td>N0n</td>
+<td>Claimed</td>
+<td>N0n claims member, contact, claims, and member-portal login data from Blue Cross and Blue Shield of Texas and marks the listing not paid and exposed. <a href="https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBhbmQgQmx1ZSBTaGllbGQgb2YgVGV4YXNATjBu">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 30</td>
+<td>Blue Cross Blue Shield of Arizona</td>
+<td>Healthcare</td>
+<td>United States, Arizona</td>
+<td>N0n</td>
+<td>Claimed</td>
+<td>N0n claims member, claims, and member-portal login data from Blue Cross Blue Shield of Arizona and marks the listing not paid and exposed. <a href="https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBCbHVlIFNoaWVsZCBvZiBBcml6b25hQE4wbg">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 30</td>
+<td>Blue Cross Blue Shield of Oklahoma</td>
+<td>Healthcare</td>
+<td>United States, Oklahoma</td>
+<td>N0n</td>
+<td>Claimed</td>
+<td>N0n claims member, claims, health-history, and member-portal login data from Blue Cross Blue Shield of Oklahoma and marks the listing not paid and exposed. <a href="https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBCbHVlIFNoaWVsZCBvZiBPa2xhaG9tYUBOMG4">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 30</td>
+<td>Blue Cross and Blue Shield of Montana</td>
+<td>Healthcare</td>
+<td>United States, Montana</td>
+<td>N0n</td>
+<td>Claimed</td>
+<td>N0n claims member, claims, explanation-of-benefits, and member-portal login data from Blue Cross and Blue Shield of Montana and marks the listing not paid and exposed. <a href="https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBhbmQgQmx1ZSBTaGllbGQgb2YgTW9udGFuYUBOMG4">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 30</td>
+<td>Fujifilm</td>
+<td>Manufacturing / Technology</td>
+<td>Japan</td>
+<td>Climax Inc</td>
+<td>Claimed</td>
+<td>Climax Inc listed Fujifilm as a manufacturer victim, without a detailed data description. <a href="https://www.ransomware.live/id/RnVqaWZpbG1AQ2xpbWF4IEluYw">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 30</td>
+<td>Waller County Sheriff Office</td>
+<td>Government</td>
+<td>United States</td>
+<td>Rhysida</td>
+<td>Claimed</td>
+<td>Rhysida claims inmate, arrest, 911, traffic-stop, and employee records from the Waller County Sheriff Office, including Social Security numbers and driver’s license data. <a href="https://www.ransomware.live/id/V2FsbGVyIENvdW50eSBTaGVyaWZmIE9mZmljZUByaHlzaWRh">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 30</td>
+<td>N.A.B Accounting and Tax Services</td>
+<td>Professional services</td>
+<td>United States, Texas</td>
+<td>NullSet</td>
+<td>Claimed</td>
+<td>NullSet claims about 412,000 Social Security numbers plus client tax returns, W-2 and 1099 batches, payroll records, and bank account data from the Texas tax-preparation firm. <a href="https://www.ransomware.live/id/Ti5BLkIgQWNjb3VudGluZyBhbmQgVGF4IFNlcnZpY2VzQE51bGxTZXQ=">ransomware.live</a></td>
+</tr>
+<tr>
+<td>Dec 30</td>
+<td>Origin Cranes Group Pty Ltd</td>
+<td>Manufacturing</td>
+<td>Australia</td>
+<td>NullSet</td>
+<td>Claimed</td>
+<td>NullSet claims a 145 GB archive from the Australian crane-hire company, including tax, payroll, lift plans, contracts, and site documentation. <a href="https://www.ransomware.live/id/T3JpZ2luIENyYW5lcyBHcm91cCBQdHkgTHRkQE51bGxTZXQ=">ransomware.live</a></td>
 </tr>
 <tr>
 <td>Dec 29</td>
-<td>V.K.D. Transport Limited</td>
-<td>Logistics &amp; Transportation</td>
-<td>Trinidad and Tobago</td>
-<td>Emperador</td>
+<td>Dorsey Trailer</td>
+<td>Manufacturing</td>
+<td>United States, Elba, Alabama</td>
+<td>Dark Project</td>
 <td>Claimed</td>
-<td>Emperador claims about 4,000 financial files from V.K.D. Transport, which moves fuel, cement, and bulk cargo. <a href="https://www.ransomware.live/id/Vi5LLkQuIFRyYW5zcG9ydCBMaW1pdGVkQGVtcGVyYWRvcg==">ransomware.live</a></td>
+<td>Dark Project claims more than 154 GB of company data stolen in a cyberattack on the trailer manufacturer. <a href="https://www.ransomware.live/id/RG9yc2V5IFRyYWlsZXJARGFyayBQcm9qZWN0">ransomware.live</a></td>
 </tr>
 <tr>
-<td>Dec 28</td>
-<td>iTalk Global Communications (iTalkBB)</td>
-<td>Technology / Telecommunications</td>
-<td>United States</td>
+<td>Dec 29</td>
+<td>Co-op Kyushu</td>
+<td>Retail</td>
+<td>Japan</td>
 <td>Wasp</td>
 <td>Claimed</td>
-<td>Wasp listed iTalkBB, which provides internet, TV, and VoIP service. <a href="https://www.ransomware.live/id/aVRhbGsgR2xvYmFsIENvbW11bmljYXRpb25zIChpVGFsa0JCKUBXYXNw">ransomware.live</a></td>
+<td>Wasp listed Co-op Kyushu, a Japanese consumer cooperative retailer. <a href="https://www.ransomware.live/id/Q28tb3AgS3l1c2h1QFdhc3A=">ransomware.live</a></td>
 </tr>
 </tbody>
 </table>
 <h2>3. Internet, network, cloud, SaaS, and EDI</h2>
 <ul>
-<li><strong>Akamai security configuration activations (Global)</strong>: Akamai said security configuration activations were delayed or stuck pending starting at 12:50 AM CST on Dec 29; it implemented a fix at 2:36 AM CST and is monitoring as the service resumes normal operations. Status: monitoring. <a href="https://status.akamai.com/">Akamai status</a></li>
+<li><strong>Akamai Edge Delivery and Edge Workers (Global)</strong>: Akamai has been investigating Edge Delivery issues related to Edge Workers since 9:10 AM CST today; at 11:29 AM CST it said the cause was identified and a fix was still being implemented. Status: ongoing. <a href="https://status.akamai.com/">Akamai status</a></li>
+<li><strong>Cloudflare Network Interconnect in Phoenix (United States, Phoenix, Arizona)</strong>: A hardware failure affected a small number of Cloudflare Network Interconnect connections in Phoenix from 2:49 AM CST to 8:07 AM CST today. Status: resolved. <a href="https://www.cloudflarestatus.com/">Cloudflare status</a></li>
+<li><strong>Cloudflare R2 custom domains (Global)</strong>: From about 6:02 AM CST on Dec 29 to 7:57 PM CST on Dec 29, requests to R2 custom domains on zones where Cloudflare was paused failed with HTTP 522 or 502 errors; domains on zones that were not paused were not affected. Status: resolved at 8:56 PM CST on Dec 29. <a href="https://www.cloudflarestatus.com/">Cloudflare status</a></li>
 </ul>
 <h2>4. Status changes</h2>
 <ul>
-<li><strong>Blackboard breach and global LMS outage (Global)</strong>: restoration underway → most customers restored; in a Dec 28 update, Blackboard said its learning platform was back online for all but a limited number of customers directly affected by the security incident. <a href="https://technode.global/2026/12/29/blackboard-asia-pacific-service-restoration/">TNGlobal</a></li>
-<li><strong>Orlando Health cyberattack (United States, Orlando, Florida)</strong>: contained, full restoration not yet started → Epic restoration started; on Dec 28, five hospitals finished matching current patient lists with Epic, the first step before a limited return of the record system, and no date has been given for Epic's return. <a href="https://distilinfo.com/2026/12/29/orlando-health-epic-ehr-restoration/">DistilINFO</a></li>
-<li><strong>PaperCut NG/MF exploited zero-days (Not stated)</strong>: patches scheduled → patches released; PaperCut released NG/MF 26.0.8 and 25.0.15 and said attackers have chained several flaws to run code on internet-facing servers. <a href="https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/">PaperCut</a></li>
-<li><strong>OpenText Zix Email Message Privacy (location not stated)</strong>: ongoing partial outage → still unresolved, now a major outage; at 12:23 PM CST today OpenText said Email Message Privacy is still unavailable and that Secure File Share, Advanced Secure File Share, and Secure Large File Add-on continue to have issues. <a href="https://status.opentext.com/">OpenText status</a></li>
+<li><strong>Akamai security configuration activations (Global)</strong>: monitoring → resolved; Akamai said the issue was mitigated at 2:36 AM CST on Dec 29 and later marked the incident resolved at 6:11 PM CST on Dec 29, with a postmortem posted overnight. <a href="https://status.akamai.com/">Akamai status</a></li>
+<li><strong>PaperCut NG/MF exploited zero-days (Not stated)</strong>: patches released → added to CISA’s Known Exploited Vulnerabilities catalog; on Dec 30 CISA added CVE-2026-94182, CVE-2026-160616, CVE-2026-160618, and CVE-2026-160619 affecting PaperCut NG/MF. <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV catalog</a></li>
 </ul>
-<p>Federal agencies checked and clear: FAA NAS status showed ground delays for wind and volume, not a nationwide ground stop or air-traffic system failure, and no new US federal system outages or cyber incidents were found. Also checked with nothing new to report: AWS, Azure, Google Cloud, Google Workspace, Oracle Cloud, Cloudflare, Microsoft 365, AI provider status pages, and EDI VAN providers including Cleo (7-day history: no incidents), SPS Commerce, TrueCommerce, and DiCentral. BlueVoyant has no new threat posts in the past 24 hours.</p></article>
+<p>Federal agencies checked and clear: FAA NAS status showed ground delays and airspace flow programs for volume and wind, not a nationwide ground stop or air-traffic system failure, and no new US federal system outages or cyber incidents were found. Also checked with nothing new to report: AWS, Azure, Google Cloud, Google Workspace, Oracle Cloud, Microsoft 365, AI provider status pages, and EDI VAN providers including Cleo (7-day history: no incidents), SPS Commerce, TrueCommerce, and DiCentral. OpenText Zix Email Message Privacy remains unresolved, with an update at 10:48 AM CST today that teams are still working to restore it; that is unchanged from the major outage already reported. BlueVoyant has no new threat posts in the past 24 hours.</p></article>
 <footer>Each item links to its original source. <a href="https://papagiglio.github.io/internet-status-digest/archive.html">All past digests</a> · <a href="https://papagiglio.github.io/internet-status-digest/feed.xml">RSS</a> · <a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></footer></body></html>
