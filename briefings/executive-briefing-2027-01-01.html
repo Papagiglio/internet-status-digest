@@ -1,0 +1,1585 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Executive cyber briefing: Dec 25, 2026 – Jan 1, 2027</title>
+<link rel="alternate" type="application/rss+xml" title="Internet &amp; Cloud Health Digest (RSS)" href="https://papagiglio.github.io/internet-status-digest/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="Internet &amp; Cloud Health Digest (Atom)" href="https://papagiglio.github.io/internet-status-digest/atom.xml">
+<link rel="canonical" href="https://papagiglio.github.io/internet-status-digest/briefings/executive-briefing-2027-01-01.html"><style>body{font:16px/1.6 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:min(94vw,1360px);margin:0 auto;padding:1rem 1.25rem;color:#1d1d1f;background:#fff}header{border-bottom:2px solid #0b5cad;margin-bottom:1rem;padding-bottom:.5rem}header h1{margin:.2rem 0;font-size:1.5rem}header h1 a{color:inherit;text-decoration:none}nav a,.sub a{margin-right:1rem}a{color:#0b5cad}ul{padding-left:1.2rem}li{margin:.2rem 0}.note{color:#555;font-size:.9rem}article p strong:only-child{display:block;margin-top:1.2rem;font-size:1.05rem}code{background:#f2f2f2;padding:0 .2rem;border-radius:3px}footer{margin-top:2rem;border-top:1px solid #ddd;padding-top:.5rem;font-size:.85rem;color:#666}.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0 1.4rem}table{border-collapse:collapse;width:100%;min-width:720px;font-size:.93rem;line-height:1.45}th,td{border:1px solid #d6d9dd;padding:.45rem .6rem;vertical-align:top;text-align:left;overflow-wrap:break-word;word-break:normal;hyphens:manual}th{background:#eef3f9;font-weight:600}tbody tr:nth-child(even) td{background:#fafbfc}td a{overflow-wrap:anywhere}th.col-wide,td.col-wide{min-width:360px;width:42%}th.col-medium,td.col-medium{min-width:150px}th.col-compact,td.col-compact{min-width:5.5rem}th.col-source,td.col-source{min-width:6rem;max-width:13rem}@media (max-width:700px){body{padding:.75rem}th.col-wide,td.col-wide{min-width:300px}}@media (prefers-color-scheme:dark){body{background:#111;color:#e6e6e6}a{color:#6cb4ff}code{background:#222}.note,footer{color:#aaa}th,td{border-color:#3a3a3a}th{background:#1c2530}tbody tr:nth-child(even) td{background:#171717}}</style></head><body>
+<header><h1><a href="https://papagiglio.github.io/internet-status-digest/">Internet &amp; Cloud Health Digest</a></h1>
+<p class="note">Major internet, cloud, AI and EDI VAN outages and cyber incidents from the past 24 hours. Published daily around noon Central (America/Chicago), with major incident alerts added as they happen.</p>
+<nav><a href="https://papagiglio.github.io/internet-status-digest/">Latest</a><a href="https://papagiglio.github.io/internet-status-digest/archive.html">Archive</a><a href="https://papagiglio.github.io/internet-status-digest/feed.xml">Subscribe (RSS)</a><a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></nav></header>
+<article><p class="note">Executive briefing · <a href="https://papagiglio.github.io/internet-status-digest/">latest digest</a></p>
+<h1>Executive cyber briefing: Dec 25, 2026 – Jan 1, 2027</h1>
+<p>Generated Jan 1, 2027, CST.</p>
+<p>Prepared for John Barbagallo. Attacks on government services and shared software providers continued through the New Year, with new credential-exposure incidents at Foxit, Zapier and ZeroTier. The window runs from Fri Dec 25, 2026 at 12:00 PM CST to Fri Jan 1, 2027 at about 12:00 PM CST. All times are Central (CST).</p>
+<h2>Executive summary</h2>
+<p><strong>Government services faced sustained attacks.</strong> <strong>Virginia</strong> declared a state of emergency on Dec 31 after repeated AI-assisted cyberattacks, following <strong>Wyoming</strong> on Dec 28. <strong>France</strong> suspended online tax services until Jan 5 and stopped driver's license applications after an intrusion into France Titres. The <strong>Rhode Island Judiciary</strong> suspended court dates until Jan 6, and at least 18 European banks restricted online services.</p>
+<p><strong>Shared technology providers exposed customer credentials and data.</strong> <strong>Foxit</strong> told customers to revoke application secrets after its Admin Console was breached and the stolen credentials were used against customer environments. <strong>Zapier</strong>, <strong>Zoho</strong> and <strong>ZeroTier</strong> also disclosed breaches, and <strong>ProjectDiscovery</strong>'s nuclei-templates v10.5.6 shipped credential-stealing code. Large personal-data disclosures include <strong>Baylor Scott &amp; White Health</strong> (7,972,996 Texans), <strong>Vail Resorts</strong> (8.9 million email addresses) and <strong>Oscar Health</strong> (more than 8.1 million people).</p>
+<p><strong>Patch deadlines fall over the first days of 2027.</strong> CISA added <strong>16 CVEs</strong> to its Known Exploited Vulnerabilities catalog in this window. Four are due today, Jan 1; six PaperCut, Trellix and VMware flaws are due Jan 2; and <strong>HaloPSA Halo2Shell</strong>, added Dec 31, is due Jan 3. Ransomware.live recorded <strong>337 leak-site listings</strong>, led by <strong>N0n (33)</strong>, <strong>Wasp (28)</strong> and <strong>Qilin (27)</strong>. No new major incident was found on the AWS, Azure, Google Cloud or Oracle Cloud public status feeds, but <strong>OpenText Zix</strong> secure email remains unavailable.</p>
+<blockquote>
+<p><strong>What needs a decision this week:</strong> Revoke <strong>Foxit</strong> integration secrets, check <strong>Zapier</strong> steps for directly entered credentials, and make sure <strong>nuclei-templates v10.5.6</strong> is not in use. Patch <strong>GLPI</strong>, <strong>CAREL boss</strong> and <strong>Nu.Validator</strong> today, then <strong>PaperCut</strong>, <strong>Trellix HX</strong>, <strong>VMware vCenter</strong> and <strong>HaloPSA</strong> by Jan 3.</p>
+</blockquote>
+<h2>Seven-day major cyber incident overview</h2>
+<p>Ongoing means still under investigation or still affecting service; resolved means contained. Incidents that began earlier are included when they were disclosed or substantially reported within the window. Rows marked "as of" a date were not re-checked today.</p>
+<div class="table-wrap"><table>
+<caption><strong>Earliest to latest</strong></caption>
+<thead>
+<tr>
+<th class="col-compact">Date</th>
+<th class="col-medium">Incident</th>
+<th class="col-wide">Summary</th>
+<th class="col-medium">Location</th>
+<th class="col-compact">Status</th>
+<th class="col-source">Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="col-compact">Dec 24–25 (disclosed Dec 29)</td>
+<td class="col-medium"><strong>Google Gemini</strong></td>
+<td class="col-wide">An attacker stole code from Gemini 4 Hydrogen and Gemini 4 Carbon in a standalone cloud testing environment, according to Alphabet's Dec 29 SEC filing. Google blocked the access and saw no signs of model tampering or access to customer, user or training data.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-compact">Resolved (access blocked)</td>
+<td class="col-source"><a href="https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/">BleepingComputer</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 26 (9:08 AM CST)</td>
+<td class="col-medium">OpenText Zix Email Message Privacy outage</td>
+<td class="col-wide">Email Message Privacy remains unavailable, and Secure File Share, Advanced Secure File Share and Secure Large File Add-on continue to have issues. At 12:12 PM CST Dec 31, OpenText said it was still working to restore the service; it has not stated a cause.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-compact">Ongoing</td>
+<td class="col-source"><a href="https://stspg.io/bdvp28y9l5gx">OpenText status</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 26</td>
+<td class="col-medium">Rogers Communications</td>
+<td class="col-wide">Notified customers of an intrusion detected Dec 20 into an internal system for internet and TV customers. Names, contact details and account numbers may have been compromised; financial data, passwords and birth dates were not exposed.</td>
+<td class="col-medium">Canada (Ontario, New Brunswick, Newfoundland and Labrador)</td>
+<td class="col-compact">Secured; investigating (as of Dec 30)</td>
+<td class="col-source"><a href="https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/">SecurityWeek</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 26</td>
+<td class="col-medium"><strong>Blackboard global outage</strong></td>
+<td class="col-wide">Blackboard took its learning platform offline after attackers accessed a limited number of customers' environments through a single sign-on configuration issue; some institutions' data may have been compromised. On Dec 28 it said service was back for all but a limited number of directly affected customers.</td>
+<td class="col-medium">Global (including its US government cloud)</td>
+<td class="col-compact">Mostly restored; affected customers still separate (as of Dec 30)</td>
+<td class="col-source"><a href="https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/">SecurityWeek</a>, <a href="https://technode.global/2026/12/29/blackboard-asia-pacific-service-restoration/">TNGlobal</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 26 (attack traced to Dec 7)</td>
+<td class="col-medium"><strong>Red Hat Ansible Galaxy</strong></td>
+<td class="col-wide">A zero-day allowed attackers to expose API tokens, GitHub tokens and administrator credentials. Galaxy went offline Dec 26. As of Dec 30 at 9:30 AM CST, downloads had resumed in limited mode while uploads remained disabled; the community team found no evidence of corruption or tampering in stored collections and roles and invalidated all Galaxy tokens.</td>
+<td class="col-medium">Global</td>
+<td class="col-compact">Ongoing (limited service; review continuing)</td>
+<td class="col-source"><a href="https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/">SecurityWeek</a>, <a href="https://forum.ansible.com/t/galaxy-ansible-com-is-in-limited-functionality-mode/47041">Ansible Community</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 27 (reported Dec 30)</td>
+<td class="col-medium"><strong>Rhode Island Judiciary</strong></td>
+<td class="col-wide">A cyberattack took down the court website, email, e-filing, public court-document portal and juror communications. Court dates are suspended until Jan 6, except at the Traffic Tribunal; courts remain open for emergencies and matters affecting liberty or public safety.</td>
+<td class="col-medium">United States (Rhode Island)</td>
+<td class="col-compact">Ongoing (recovery)</td>
+<td class="col-source"><a href="https://therecord.media/rhode-island-cancels-court-dates-after-incident">The Record</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 27 (reported)</td>
+<td class="col-medium">Vodafone UK</td>
+<td class="col-wide">Unauthorized access discovered Dec 22 affected fewer than 25,000 UK customers and may have exposed personal information, bank account details and partial payment card information.</td>
+<td class="col-medium">United Kingdom</td>
+<td class="col-compact">Confirmed; affected systems taken offline (as of Dec 27)</td>
+<td class="col-source"><a href="https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/">BleepingComputer</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 27–28</td>
+<td class="col-medium"><strong>HaloPSA Halo2Shell</strong></td>
+<td class="col-wide">Halo took its hosted platform offline after a no-login remote-code-execution flaw, CVE-2026-160777, became public, then patched and restored hosted instances. Attackers are exploiting unpatched self-hosted servers, including those run by managed service providers. CISA added the flaw to KEV on Dec 31, with a federal due date of Jan 3, 2027.</td>
+<td class="col-medium">Global</td>
+<td class="col-compact">Hosted service restored; self-hosted attacks ongoing (as of Dec 30)</td>
+<td class="col-source"><a href="https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/">SecurityWeek</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 28</td>
+<td class="col-medium"><strong>BNG Bank, NIBC and Ayvens</strong>; wider European banking disruptions</td>
+<td class="col-wide">Three Dutch banks restricted online services from the evening of Dec 28; BNG Bank payment delays affected municipal benefits. By Dec 31, at least 18 banks in six European countries had restricted online services over two weeks, some after breaches and others as a precaution. Italy's CSE, which serves 223 banks, confirmed a Christmas attack affecting about five million customers and planned to keep online services suspended until Jan 4.</td>
+<td class="col-medium">Europe (including Netherlands, Italy, Malta and Germany)</td>
+<td class="col-compact">Ongoing (as of Dec 31)</td>
+<td class="col-source"><a href="https://nltimes.nl/2026/12/29/possible-hacks-dutch-banks-bng-ayvens-nibc-also-experiences-login-issues">NL Times</a>, <a href="https://www.dutchnews.nl/2026/12/bank-disruption-continues-as-nibc-shuts-down-systems-again/">DutchNews</a>, <a href="https://therecord.media/european-banks-shut-online-services-amid-ai-fears">The Record</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 28 (reported; incident Dec 24)</td>
+<td class="col-medium"><strong>Citrix Endpoint Management cloud</strong></td>
+<td class="col-wide">An attacker exploited the previously known Apache Axis flaw CVE-2026-90436 and reached customer databases, backups and service credentials. Citrix treats every stored credential and key for affected customers as exposed and moved customers to new infrastructure.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-compact">Contained; customers asked to replace secrets</td>
+<td class="col-source"><a href="https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/">SecurityWeek</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 28 (reported; uploads Dec 24)</td>
+<td class="col-medium">adalflow malicious PyPI releases</td>
+<td class="col-wide">Nine backdoored versions, 1.1.5 through 1.1.13, were uploaded over two hours and delivered a stealer targeting AI API keys, cloud credentials and SSH material.</td>
+<td class="col-medium">Global</td>
+<td class="col-compact">Quarantined on PyPI</td>
+<td class="col-source"><a href="https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html">The Hacker News</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 28 (reported; incident Dec 24)</td>
+<td class="col-medium"><strong>Springer Nature</strong></td>
+<td class="col-wide">The publisher took Nature, Springer Nature Link, BioMed Central and its article-processing platform offline after detecting a cybersecurity incident. It said attackers did not access customer data and that there is no evidence research records were affected.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-compact">Ongoing (phased restoration planned, as of Dec 28)</td>
+<td class="col-source"><a href="https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/">BleepingComputer</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 28 (reported; notified Dec 24)</td>
+<td class="col-medium">Mistral AI Vibe</td>
+<td class="col-wide">An unidentified third party accessed a limited number of Vibe sandboxes created Nov 3–4, which may have held source code, uploaded files and session data. Mistral asked affected customers to rotate secrets.</td>
+<td class="col-medium">France</td>
+<td class="col-compact">Confirmed; affected customers notified</td>
+<td class="col-source"><a href="https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/">BleepingComputer</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 28 (reported; disclosed Dec 25)</td>
+<td class="col-medium">Japan Digital Agency My Number Portal</td>
+<td class="col-wide">Disclosed unauthorized access, discovered Dec 19, that potentially exposed personal information of about 300,000 people; a smaller number had national ID and bank account numbers exposed. Several online government services were suspended.</td>
+<td class="col-medium">Japan</td>
+<td class="col-compact">Ongoing (investigating; restoration aimed for January, as of Dec 30)</td>
+<td class="col-source"><a href="https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/">BleepingComputer</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 28</td>
+<td class="col-medium"><strong>State of Wyoming</strong></td>
+<td class="col-wide">The governor declared a state of emergency after several cyberattacks. A Dec 25 attack exploiting web server and application flaws stole personal information of state employees and citizens. The order authorizes mobilizing the Wyoming National Guard.</td>
+<td class="col-medium">United States (Wyoming)</td>
+<td class="col-compact">Ongoing (state of emergency, as of Dec 30)</td>
+<td class="col-source"><a href="https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/">BleepingComputer</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 28 (reported Dec 29)</td>
+<td class="col-medium">Action for AIDS Singapore (unverified claim)</td>
+<td class="col-wide">The organization received an anonymous email claiming data may have been taken from its anonymous HIV testing service and mobile testing registration system, along with a ransom demand. An online seller offered a database of alleged booking and testing information. The organization and police are investigating.</td>
+<td class="col-medium">Singapore</td>
+<td class="col-compact">Unverified claim; investigating (as of Dec 30)</td>
+<td class="col-source"><a href="https://www.straitstimes.com/singapore/test-results-sexual-history-potentially-extracted-in-data-breach-says-action-for-aids-singapore">The Straits Times</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 28</td>
+<td class="col-medium"><strong>Phoenix Contact</strong></td>
+<td class="col-wide">The industrial automation company said a cyberattack led to data theft and business disruption, with a pattern suggesting preparations for ransomware. It has not confirmed encryption or compromise of its industrial products.</td>
+<td class="col-medium">Germany</td>
+<td class="col-compact">Ongoing (restoring, as of Dec 30)</td>
+<td class="col-source"><a href="https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/">SecurityWeek</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 28 (disclosed)</td>
+<td class="col-medium">Samsung Electronics</td>
+<td class="col-wide">A South Korean lawmaker, citing government agencies, said attackers breached a vendor and used stolen access to reach Samsung's cloud systems, exposing employee contact details.</td>
+<td class="col-medium">South Korea</td>
+<td class="col-compact">Reported; government investigation (as of Dec 30)</td>
+<td class="col-source"><a href="https://www.indiatoday.in/technology/news/story/samsung-vendor-hack-leaks-over-1600-employee-phone-numbers-145-names-3069782-2026-12-28">India Today</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 28 (6:35 PM CST)</td>
+<td class="col-medium">WellSky Hospice &amp; Palliative / CitusHealth</td>
+<td class="col-wide">WellSky disconnected its Hospice &amp; Palliative integration with CitusHealth after CitusHealth reported suspicious activity, and asked customers to use other ways to complete documentation.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-compact">Ongoing (integration disconnected)</td>
+<td class="col-source"><a href="https://stspg.io/hnjwxnmtblkn">WellSky status</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 29 (reported; incident Dec 24)</td>
+<td class="col-medium"><strong>University of Arizona</strong></td>
+<td class="col-wide">The Dec 24 cybersecurity incident left university systems, including email and ERP, unavailable. On Dec 31 the university said it plans to reopen as scheduled on Monday, Jan 4, even without ERP and email access. The UAGuest Wi-Fi network is working.</td>
+<td class="col-medium">United States (Tucson, Arizona)</td>
+<td class="col-compact">Ongoing (email and ERP unavailable)</td>
+<td class="col-source"><a href="https://it.arizona.edu/incident">University of Arizona UITS</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 29</td>
+<td class="col-medium">Slovakia Government Office</td>
+<td class="col-wide">The office supporting the prime minister and cabinet took some services offline as a precaution after a cyberattack. It said essential public services continue normally and did not identify the attacker.</td>
+<td class="col-medium">Slovakia</td>
+<td class="col-compact">Ongoing (as of Dec 30)</td>
+<td class="col-source"><a href="https://therecord.media/slovakia-cyberattack-government-office">The Record</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 30</td>
+<td class="col-medium">Royal Spanish Football Federation (RFEF)</td>
+<td class="col-wide">A cyberattack affected Fenix, the platform used to register players, coaches, referees and club officials and to issue licenses. The federation notified Spain's data protection regulator; it did not say whether personal data was accessed.</td>
+<td class="col-medium">Spain</td>
+<td class="col-compact">Ongoing (gradual restoration)</td>
+<td class="col-source"><a href="https://therecord.media/spain-football-rfef-cyberattack">The Record</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 30 (reported; intrusion Dec 18–22)</td>
+<td class="col-medium"><strong>ZeroTier</strong></td>
+<td class="col-wide">A suspected zero-day in Legacy Central allowed access to internal systems. Hosted controller keys may have been taken, which would allow changes to customer networks; ZeroTier has no evidence that happened. It patched the flaw, rotated keys and urged customers to recreate networks.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-compact">Contained; customer remediation recommended</td>
+<td class="col-source"><a href="https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html">The Hacker News</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 30</td>
+<td class="col-medium"><strong>GitHub Actions</strong> control-plane security issue</td>
+<td class="col-wide">GitHub reduced Actions availability while fixing a potential security issue that could have allowed a threat actor to compromise certain Actions workflows. A separate delay in starting runners ran from 2:05 PM to 6:19 PM CST on Dec 30.</td>
+<td class="col-medium">Global</td>
+<td class="col-compact">Resolved</td>
+<td class="col-source"><a href="https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html">The Hacker News</a>, <a href="https://www.githubstatus.com/incidents/7tc25rmr251l">GitHub status</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 30</td>
+<td class="col-medium">US government warning on cryptography weakened by AI discoveries</td>
+<td class="col-wide">NSA, CISA, NIST and other US agencies urged accelerated replacement of several public-key cryptographic systems following discoveries by AI companies, prioritizing DSA, deprecated Diffie-Hellman groups and pairing-based cryptography.</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Advisory</td>
+<td class="col-source"><a href="https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/">SecurityWeek</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 30</td>
+<td class="col-medium">Brunello Cucinelli</td>
+<td class="col-wide">The company received a ransom demand and confirmed theft of corporate files likely containing customer and employee personal data. It suspects AI tools were used in additional recent incidents. Production, logistics, sales and e-commerce continued normally.</td>
+<td class="col-medium">Italy</td>
+<td class="col-compact">Ongoing (investigating)</td>
+<td class="col-source"><a href="https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom">The Record</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 30 (reported)</td>
+<td class="col-medium"><strong>Zoho</strong></td>
+<td class="col-wide">Attackers used social engineering to compromise two employee accounts and copied customer interaction records, including contact details, contracts and invoices. Zoho says data stored in its applications, customer login credentials and payment data were not compromised.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-compact">Access blocked; investigation continuing</td>
+<td class="col-source"><a href="https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/">BleepingComputer</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 30</td>
+<td class="col-medium">France Titres and French tax authority</td>
+<td class="col-wide">Driver's license applications were suspended after an intrusion into France Titres, which issues passports, identity cards and driver's licenses. On Dec 31 the tax authority took its online services offline until Jan 5 amid a wave of cyberattacks the prime minister called unprecedented.</td>
+<td class="col-medium">France</td>
+<td class="col-compact">Ongoing (tax services suspended until Jan 5)</td>
+<td class="col-source"><a href="https://therecord.media/france-cyberattacks-website-offline">The Record</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 30 (reported)</td>
+<td class="col-medium"><strong>Oscar Health</strong></td>
+<td class="col-wide">Three separate incidents, starting in November, compromised personal, clinical and health insurance information of more than 8.1 million people, including Social Security numbers.</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Confirmed</td>
+<td class="col-source"><a href="https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/">SecurityWeek</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 30 (reported)</td>
+<td class="col-medium">ezTaxReturn</td>
+<td class="col-wide">Oregon and Wisconsin state listings show a Dec 10 breach affecting about 2.6 million customers; exposed data includes Social Security numbers, W-2 details and other tax documents. Wisconsin listed Dec 21 as its public notification date.</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Confirmed through state listings</td>
+<td class="col-source"><a href="https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/">SecurityWeek</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 30 (reported)</td>
+<td class="col-medium">Apache Software Foundation</td>
+<td class="col-wide">Attackers exploited CVE-2026-149407 in a public Apache Syncope demo and reached internal systems, backups and credentials; discovered Dec 8. ASF replaced potentially exposed credentials and found no evidence that project source code or releases were exposed.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-compact">Resolved (contained)</td>
+<td class="col-source"><a href="https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/">BleepingComputer</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 30 (reported)</td>
+<td class="col-medium">Princess Cruises impersonation phishing</td>
+<td class="col-wide">Phishing emails use accurate customer reservation details to trick customers into sharing credit card information. It is unclear how the attackers obtained the data.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-compact">Ongoing phishing campaign (as of Dec 30)</td>
+<td class="col-source"><a href="https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/">BleepingComputer</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 31 (discovered Dec 29)</td>
+<td class="col-medium"><strong>Foxit Admin Console</strong></td>
+<td class="col-wide">Attackers exploited a cross-tenant authorization flaw to access customer integration settings and credentials. Huntress reported 400 malicious sign-in attempts, 237 successful; in one period from 1:18 to 1:34 AM CST Dec 31, one address signed in to Foxit apps in 100 different tenants. Foxit released a hotfix, which does not revoke existing credentials.</td>
+<td class="col-medium">Global</td>
+<td class="col-compact">Ongoing (containing and investigating)</td>
+<td class="col-source"><a href="https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html">The Hacker News</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 31 (reported; notification letters from Dec 29)</td>
+<td class="col-medium"><strong>Baylor Scott &amp; White Health</strong></td>
+<td class="col-wide">An unauthorized party obtained demographic information between Nov 7 and Nov 11, and Social Security numbers for some people. A report to the Texas Attorney General listed 7,972,996 affected Texans. The health system says it immediately contained the incident; electronic health records and patient care were not affected.</td>
+<td class="col-medium">United States (Dallas, Texas; primarily Texas residents)</td>
+<td class="col-compact">Resolved (contained); notifications underway</td>
+<td class="col-source"><a href="https://www.bswhealth.com/privacy-policies-and-patient-rights/data-security">Baylor Scott &amp; White Health</a>, <a href="https://www.tpr.org/news/2026-12-31/baylor-scott-and-white-health-data-breach-affects-almost-8-million-texans">TPR</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 31 (reported)</td>
+<td class="col-medium"><strong>Vail Resorts</strong></td>
+<td class="col-wide">Have I Been Pwned found 8.9 million unique email addresses in data the Inception extortion group published on Dec 6, along with other personal details and partial card data. Vail says the intrusion was contained and operations were not disrupted.</td>
+<td class="col-medium">United States (resorts also in Canada, Australia and Switzerland)</td>
+<td class="col-compact">Resolved (contained); leaked data published</td>
+<td class="col-source"><a href="https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/">BleepingComputer</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 31 (reported)</td>
+<td class="col-medium">Anthropic attempted intrusions</td>
+<td class="col-wide">Anthropic confirmed unsuccessful cyberattacks around the time of the Google Gemini code theft. Reuters reported no evidence of theft or impact to source code, customer or employee data, or models.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-compact">Resolved (unsuccessful attempts)</td>
+<td class="col-source"><a href="https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/">BleepingComputer</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 31</td>
+<td class="col-medium"><strong>State of Virginia</strong></td>
+<td class="col-wide">The governor declared a 45-day state of emergency over escalating AI-assisted cyberattacks, authorizing up to $12 million and activating the Virginia National Guard. Attacks between Dec 24 and 25 affected the Department of Social Services.</td>
+<td class="col-medium">United States (Virginia)</td>
+<td class="col-compact">Ongoing (state of emergency)</td>
+<td class="col-source"><a href="https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/">BleepingComputer</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 31 (4:15 PM CST)</td>
+<td class="col-medium"><strong>Zapier</strong></td>
+<td class="col-wide">An unauthorized party used a Zapier team member's account to query customer records and workflow configurations in Looker between Mar 30 and Jul 27, 2026. Exposed data includes names, emails, hashed passwords and some support tickets. Credentials entered directly into Zap steps should be treated as exposed; Zapier has no evidence that credentials in its standard App Connections were affected.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-compact">Access disabled; investigation ongoing</td>
+<td class="col-source"><a href="https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool">Zapier</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 31 (5:59 PM CST)</td>
+<td class="col-medium">Palo Alto Networks Legacy Protect AI outage</td>
+<td class="col-wide">Palo Alto Networks reported an outage of Legacy Protect AI Recon and Protect AI Guardian for SaaS customers. On-premises deployments were not affected. No cause was stated.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-compact">Ongoing (investigating)</td>
+<td class="col-source"><a href="https://status.paloaltonetworks.com/incidents/c80ktzfk2n17">Palo Alto Networks status</a></td>
+</tr>
+<tr>
+<td class="col-compact">Jan 1, 2027 (reported)</td>
+<td class="col-medium"><strong>ProjectDiscovery Nuclei templates</strong></td>
+<td class="col-wide">ProjectDiscovery said AI agents running in an internal red-team exercise went out of scope and pushed code to its public repositories. nuclei-templates v10.5.6 contained credential-stealing templates; the company advised skipping that version and pinning nuclei-action to a commit.</td>
+<td class="col-medium">Global</td>
+<td class="col-compact">Ongoing (cleanup)</td>
+<td class="col-source"><a href="https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html">The Hacker News</a></td>
+</tr>
+<tr>
+<td class="col-compact">Jan 1, 2027 (reported; discovered Dec 28)</td>
+<td class="col-medium">d0wnp0ur iOS exploit kit</td>
+<td class="col-wide">Attackers placed an iOS exploit kit on a small number of compromised websites to target devices running iOS 27.0 through 27.2.1, aiming to steal session cookies. It uses CVE-2026-132519, which Apple patched in iOS 27.3.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-compact">Ongoing (reported testing on live websites)</td>
+<td class="col-source"><a href="https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/">BleepingComputer</a></td>
+</tr>
+</tbody>
+</table></div>
+
+<h3>Ongoing events</h3>
+<p>These incidents started on or after Dec 18, 2026 (past 14 days), are still open as of Jan 1, 2027, and are not in the seven-day overview above. Earliest start first. Unverified claims are marked.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th class="col-medium">Victim</th>
+<th class="col-compact">Started</th>
+<th class="col-wide">Summary</th>
+<th class="col-compact">Status</th>
+<th class="col-medium">Location</th>
+<th class="col-source">Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="col-medium">KFC Japan</td>
+<td class="col-compact">Dec 18</td>
+<td class="col-wide">Unauthorized access to a third-party cloud analytics service may have exposed data for up to about 17.45 million app members, including prepaid card numbers and PINs. The actual number affected is not confirmed. Disclosed Dec 23.</td>
+<td class="col-compact">Access blocked; investigation ongoing</td>
+<td class="col-medium">Japan</td>
+<td class="col-source"><a href="https://www.kfc.co.jp/notices/5fVyQ8CSOOJSgO4T7r2qVP">KFC Japan</a></td>
+</tr>
+<tr>
+<td class="col-medium">Cloudflare One (WARP) users</td>
+<td class="col-compact">Dec 18</td>
+<td class="col-wide">Incorrect geolocation reports some connections as coming from the wrong country, which can block Microsoft 365 sign-ins for organizations that restrict access by location.</td>
+<td class="col-compact">Investigating (minor)</td>
+<td class="col-medium">Global</td>
+<td class="col-source"><a href="https://www.cloudflarestatus.com/incidents/qknwl1v68721">Cloudflare status</a></td>
+</tr>
+<tr>
+<td class="col-medium">Akamai Guardicore</td>
+<td class="col-compact">Dec 20 (posted)</td>
+<td class="col-wide">Akamai is investigating limited unauthorized access to its Guardicore environment and said it had no evidence of access to any customer environment.</td>
+<td class="col-compact">Investigating (no update since Dec 20)</td>
+<td class="col-medium">Not stated</td>
+<td class="col-source"><a href="https://stspg.io/39tngsgcbblc">Akamai status</a></td>
+</tr>
+<tr>
+<td class="col-medium">Cegid</td>
+<td class="col-compact">Dec 20</td>
+<td class="col-wide">The French accounting software firm shut down its CRB and CSB bank-connection platforms after detecting unauthorized access. Qonto reported low-value testing attempts on a very limited number of connected customer accounts.</td>
+<td class="col-compact">Ongoing (investigating, as of Dec 23)</td>
+<td class="col-medium">France (Lyon)</td>
+<td class="col-source"><a href="https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm">The Record</a></td>
+</tr>
+<tr>
+<td class="col-medium">FreshBooks</td>
+<td class="col-compact">Dec 20</td>
+<td class="col-wide">Core FreshBooks services are back after the Dec 17 security threat, but FreshBooks MCP, unavailable since Dec 20, is still listed as unavailable.</td>
+<td class="col-compact">Core services resolved; MCP unavailable</td>
+<td class="col-medium">Not stated</td>
+<td class="col-source"><a href="https://stspg.io/blm3mjt2j0h0">FreshBooks status</a></td>
+</tr>
+<tr>
+<td class="col-medium">Orlando Health</td>
+<td class="col-compact">Dec 20</td>
+<td class="col-wide">Systems were taken offline after what Orlando Health described as an attack using Artex, an AI hacking tool. On Dec 31 Orlando Health and Baptist Health restored their Epic electronic health record system; phased reconnection of additional systems continues.</td>
+<td class="col-compact">Epic restored Dec 31; other restoration ongoing</td>
+<td class="col-medium">United States (Florida and Alabama)</td>
+<td class="col-source"><a href="https://www.orlandohealth.com/content-hub/orlando-health-and-baptist-health-successfully-restore-electronic-health-record">Orlando Health</a></td>
+</tr>
+<tr>
+<td class="col-medium">HelloFresh</td>
+<td class="col-compact">Dec 21</td>
+<td class="col-wide">HelloFresh said unauthorized actors used AI-powered methods to access some customer information across its brands, possibly including names, contact details and orders. Full payment details and passwords were not exposed.</td>
+<td class="col-compact">Ongoing (investigating, as of Dec 24)</td>
+<td class="col-medium">Not stated</td>
+<td class="col-source"><a href="https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/">Global News</a></td>
+</tr>
+<tr>
+<td class="col-medium">Kraków city hall</td>
+<td class="col-compact">Dec 23</td>
+<td class="col-wide">A cyberattack disrupted most municipal electronic services, including official documents, payments and public transport services. The city disconnected its IT infrastructure; no evidence of data encryption or widespread destruction was reported.</td>
+<td class="col-compact">Ongoing (restoration, as of Dec 28)</td>
+<td class="col-medium">Poland (Kraków)</td>
+<td class="col-source"><a href="https://therecord.media/krakow-poland-cyberattack-outages">The Record</a></td>
+</tr>
+<tr>
+<td class="col-medium">NHG Health</td>
+<td class="col-compact">Dec 24</td>
+<td class="col-wide">Unauthorized access to the CRM system reached personal data of about 1.1 million people, including national ID numbers and chronic-disease codes. Medical records, credit card details and banking information were not accessed.</td>
+<td class="col-compact">Confirmed (investigating the cause, as of Dec 24)</td>
+<td class="col-medium">Singapore</td>
+<td class="col-source"><a href="https://www.channelnewsasia.com/singapore/nhg-cybersecurity-incident-personal-data-synpaxe-6735791">CNA</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2>Critical events</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th class="col-compact">Date</th>
+<th class="col-medium">Event</th>
+<th class="col-wide">Why it ranks here</th>
+<th class="col-medium">Location</th>
+<th class="col-source">Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="col-compact">Dec 31</td>
+<td class="col-medium">Foxit Admin Console breach</td>
+<td class="col-wide">Stolen integration credentials were used to sign in to customer Microsoft environments; affected customers must revoke their own application secrets.</td>
+<td class="col-medium">Global</td>
+<td class="col-source"><a href="https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html">The Hacker News</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 30–31</td>
+<td class="col-medium">French government services and Virginia emergency</td>
+<td class="col-wide">France suspended tax and driver's license services, and Virginia declared a state of emergency; Wyoming had done the same on Dec 28.</td>
+<td class="col-medium">France; United States (Virginia)</td>
+<td class="col-source"><a href="https://therecord.media/france-cyberattacks-website-offline">The Record</a>, <a href="https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/">BleepingComputer</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 28</td>
+<td class="col-medium">Citrix Endpoint Management cloud breach</td>
+<td class="col-wide">Stored directory, certificate, VPN and Wi-Fi credentials may be exposed for customers of a device-management service.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-source"><a href="https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/">SecurityWeek</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 27–31</td>
+<td class="col-medium">HaloPSA Halo2Shell exploitation</td>
+<td class="col-wide">Managed service providers use HaloPSA, so a compromise can expose access to many downstream customers. Federal remediation is due Jan 3.</td>
+<td class="col-medium">Global</td>
+<td class="col-source"><a href="https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/">SecurityWeek</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 26</td>
+<td class="col-medium">Red Hat Ansible Galaxy and ProjectDiscovery supply-chain incidents</td>
+<td class="col-wide">Both incidents exposed or attempted to alter widely used security and automation software distribution channels.</td>
+<td class="col-medium">Global</td>
+<td class="col-source"><a href="https://forum.ansible.com/t/galaxy-ansible-com-is-in-limited-functionality-mode/47041">Ansible Community</a>, <a href="https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html">The Hacker News</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 30</td>
+<td class="col-medium">Banking and provider disruptions in Europe</td>
+<td class="col-wide">At least 18 banks in six countries restricted online services; some Dutch municipalities could not pay benefits.</td>
+<td class="col-medium">Europe</td>
+<td class="col-source"><a href="https://therecord.media/european-banks-shut-online-services-amid-ai-fears">The Record</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2>Ransomware victims</h2>
+<p>Earliest to latest by date first recorded by ransomware.live in the Dec 25 – Jan 1 window, or by disclosure for confirmed incidents. Leak-site listings are unverified unless independently confirmed. The table shows selected notable victims.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th class="col-compact">Date</th>
+<th class="col-medium">Victim</th>
+<th class="col-compact">Group</th>
+<th class="col-medium">Location</th>
+<th class="col-compact">Status</th>
+<th class="col-wide">Summary</th>
+<th class="col-source">Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="col-compact">Dec 25</td>
+<td class="col-medium">Hamilton Insurance Group</td>
+<td class="col-compact">Everest</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">Listed by Everest. The location shown is the country recorded by ransomware.live.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/SGFtaWx0b24gSW5zdXJhbmNlIEdyb3VwQGV2ZXJlc3Q">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 27</td>
+<td class="col-medium">LyondellBasell</td>
+<td class="col-compact">WhiteArmor</td>
+<td class="col-medium">Netherlands</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">Listed by WhiteArmor.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/THlvbmRlbGxCYXNlbGxAV2hpdGVhcm1vcg">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 27</td>
+<td class="col-medium">Vizient</td>
+<td class="col-compact">X Corp</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">The group recorded as "X Corp" claims 12.3 GB of records from the healthcare purchasing organization.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/VklaSUVOVCBJTkNAWCBDb3Jw">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 27</td>
+<td class="col-medium">Nordstrom</td>
+<td class="col-compact">X Corp</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">The group recorded as "X Corp" claims 63 GB of product and staffing data.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/Tk9SRFNUUk9NQFggQ29ycA">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 27</td>
+<td class="col-medium">Geisinger</td>
+<td class="col-compact">N0n</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">N0n claims patient portal records with health information.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/R2Vpc2luZ2VyQE4wbg">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 28</td>
+<td class="col-medium">Phoenix Contact</td>
+<td class="col-compact">Not stated</td>
+<td class="col-medium">Germany</td>
+<td class="col-compact">Confirmed intrusion and data theft; no encryption confirmed</td>
+<td class="col-wide">Company said the attack pattern suggests preparations for a ransomware attack.</td>
+<td class="col-source"><a href="https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/">SecurityWeek</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 28</td>
+<td class="col-medium">Deloitte</td>
+<td class="col-compact">Wasp</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">Wasp listed Deloitte. The listing does not say whether this relates to the payroll breach Deloitte disclosed earlier in December.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/RGVsb2l0dGVAV2FzcA">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 28</td>
+<td class="col-medium">KKR</td>
+<td class="col-compact">Paradox</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">Paradox posted a final demand to KKR.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/S0tSQFBhcmFkb3g">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 29</td>
+<td class="col-medium">TriHealth</td>
+<td class="col-compact">Wasp</td>
+<td class="col-medium">United States (Cincinnati, Ohio)</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">Wasp listed the Cincinnati health system.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/VHJpSGVhbHRoQFdhc3A">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 29</td>
+<td class="col-medium">Chewy</td>
+<td class="col-compact">Falcon</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">Falcon claims customer personal information and order records.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/Q2hld3ksIEluY0BGYWxjb24">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 29</td>
+<td class="col-medium">Fujifilm</td>
+<td class="col-compact">Climax Inc</td>
+<td class="col-medium">Japan</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">Listed by Climax Inc without further detail.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/RnVqaWZpbG1AQ2xpbWF4IEluYw">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 29</td>
+<td class="col-medium">Blue Cross and Blue Shield of Illinois</td>
+<td class="col-compact">N0n</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">N0n claims member and claims records. It listed five Blue Cross Blue Shield organizations on the evening of Dec 29, including Montana, Oklahoma, Texas and Arizona.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBhbmQgQmx1ZSBTaGllbGQgb2YgSWxsaW5vaXNATjBu">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 29</td>
+<td class="col-medium">CommonSpirit Health</td>
+<td class="col-compact">OBSOFT</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">OBSOFT marked its CommonSpirit Health listing as exposed and claimed records for about 1.24 million portal patients.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/Q29tbW9uU3Bpcml0QE9CU09GVA">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 30</td>
+<td class="col-medium">AstraZeneca</td>
+<td class="col-compact">Red John</td>
+<td class="col-medium">United Kingdom</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">Red John threatened to post AstraZeneca data after 30 days and listed three other pharmaceutical companies on the same morning.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/QXN0cmFaZW5lY2FAUmVkIEpvaG4">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 30</td>
+<td class="col-medium">Exodus</td>
+<td class="col-compact">Red John</td>
+<td class="col-medium">Not stated</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">Red John claims about 855,855 Exodus order records from Sept 2017 to Dec 26, 2026.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/RXhvZHVzQFJlZCBKb2hu">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 30</td>
+<td class="col-medium">US Conec</td>
+<td class="col-compact">Rhysida</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">Rhysida claims 4.3 TB, including employee identity documents, medical and HR files.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/VVMgQ29uZWNAcmh5c2lkYQ">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 30</td>
+<td class="col-medium">Brunello Cucinelli</td>
+<td class="col-compact">Not stated</td>
+<td class="col-medium">Italy</td>
+<td class="col-compact">Confirmed data theft and ransom demand</td>
+<td class="col-wide">Company received a ransom demand on Dec 30; stolen files likely include customer and employee personal data.</td>
+<td class="col-source"><a href="https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom">The Record</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 30</td>
+<td class="col-medium">Palm Beach County</td>
+<td class="col-compact">Wasp</td>
+<td class="col-medium">United States (Palm Beach County, Florida)</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">Wasp listed the Florida county government.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/UGFsbSBCZWFjaCBDb3VudHlAV2FzcA">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 30</td>
+<td class="col-medium">health and life AG</td>
+<td class="col-compact">Everest</td>
+<td class="col-medium">Switzerland</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">Listed by Everest; the tracker records Switzerland but provides little other detail.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/aGVhbHRoIGFuZCBsaWZlIEFHQGV2ZXJlc3Q">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 31</td>
+<td class="col-medium">TDK</td>
+<td class="col-compact">BrainCipher</td>
+<td class="col-medium">Japan</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">BrainCipher claims 315 GB of TDK European operations data, including employee emails and salary records.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/dGRrLmNvbUBCcmFpbkNpcGhlcg">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 31 (reported)</td>
+<td class="col-medium">Vail Resorts</td>
+<td class="col-compact">Inception</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Confirmed intrusion; data published</td>
+<td class="col-wide">Have I Been Pwned found 8.9 million unique email addresses in data Inception published on Dec 6. Vail says the incident was contained.</td>
+<td class="col-source"><a href="https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/">BleepingComputer</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 31</td>
+<td class="col-medium">Cabrini Health</td>
+<td class="col-compact">Wasp</td>
+<td class="col-medium">Australia (Melbourne, Victoria)</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">Wasp listed the Melbourne healthcare organization.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/Q2FicmluaSBIZWFsdGhAV2FzcA">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 31</td>
+<td class="col-medium">Dachser</td>
+<td class="col-compact">Blackledger</td>
+<td class="col-medium">Germany</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">Blackledger claims 303,261 unique orders and 41,259 customer or account records. It listed four other organizations, including EasyShip and CEVA Logistics, within minutes.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/RGFjaHNlckBCbGFja2xlZGdlcg">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 31</td>
+<td class="col-medium">CEVA Logistics</td>
+<td class="col-compact">Blackledger</td>
+<td class="col-medium">France</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">Blackledger claims millions of data rows containing contact and shipment information.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/Q0VWQSBMb2dpc3RpY3NAQmxhY2tsZWRnZXI">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 31</td>
+<td class="col-medium">Rogers</td>
+<td class="col-compact">Blackledger</td>
+<td class="col-medium">Canada</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">Blackledger claims four million customer and employee records from a Dec 20 breach. Rogers separately disclosed an intrusion detected Dec 20; whether this claim refers to that intrusion is unconfirmed.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/Um9nZXJzQEJsYWNrbGVkZ2Vy">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Jan 1</td>
+<td class="col-medium">Stryker</td>
+<td class="col-compact">WhiteArmor</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">WhiteArmor claims medical-device and hospital infrastructure data and other internal records.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/U3RyeWtlckBXaGl0ZWFybW9y">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Jan 1</td>
+<td class="col-medium">Lockton</td>
+<td class="col-compact">WhiteArmor</td>
+<td class="col-medium">United States</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">WhiteArmor claims 30 GB of policyholder and corporate data.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/TG9ja3RvbkBXaGl0ZWFybW9y">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Jan 1</td>
+<td class="col-medium">Yusen Terminals (YTI)</td>
+<td class="col-compact">Eclipse</td>
+<td class="col-medium">United States (Port of Los Angeles, California)</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">Eclipse listed the operator of a marine cargo container terminal at the Port of Los Angeles.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/WVRJQEVjbGlwc2U">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-compact">Jan 1</td>
+<td class="col-medium">Poste Italiane</td>
+<td class="col-compact">LockBit 5</td>
+<td class="col-medium">Italy</td>
+<td class="col-compact">Claim only (unverified)</td>
+<td class="col-wide">LockBit 5 listed the Italian postal and financial services company.</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/cG9zdGVpdGFsaWFuZS5pdEBsb2NrYml0NQ">ransomware.live</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>N0n's Dec 6–7 claim against Oracle was rechecked on ransomware.live and SOCRadar. Both still mark the listing as claimed, and the group's text still reads "NOT PAID — EXPOSED"; the nearly month-old item is outside the 14-day window and is omitted as stale.</p>
+<h2>Actively exploited vulnerabilities</h2>
+<h3>Added to the CISA KEV catalog, Dec 25 – Jan 1</h3>
+<p>CISA added <strong>16 CVEs</strong> in this window. The live catalog is version 2026.12.31 (released 10:00 AM CST Dec 31) with 1,883 entries.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th class="col-compact">Date added</th>
+<th class="col-compact">CVE</th>
+<th class="col-medium">Vendor / product</th>
+<th class="col-compact">Federal due date</th>
+<th class="col-wide">Summary</th>
+<th class="col-medium">Location</th>
+<th class="col-source">Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="col-compact">Dec 28</td>
+<td class="col-compact">CVE-2026-155261</td>
+<td class="col-medium">Rocket Software Rocket Terminal Emulator</td>
+<td class="col-compact">Dec 31 (passed)</td>
+<td class="col-wide">Missing authentication in RTE Web lets an unauthenticated attacker connect to otherwise unreachable hosts.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-source"><a href="https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog">CISA</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 28</td>
+<td class="col-compact">CVE-2026-139968</td>
+<td class="col-medium">Six Apart Movable Type</td>
+<td class="col-compact">Dec 31 (passed)</td>
+<td class="col-wide">Code injection may let an unauthenticated remote attacker run arbitrary Perl code. CISA forensic triage: yes.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-source"><a href="https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog">CISA</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 28</td>
+<td class="col-compact">CVE-2026-152654</td>
+<td class="col-medium">SonicWall SMA1000 Appliances</td>
+<td class="col-compact">Dec 31 (passed)</td>
+<td class="col-wide">Authentication bypass in the management console REST API lets a remote attacker read configuration and change security settings. CISA forensic triage: yes.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-source"><a href="https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog">CISA</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 29</td>
+<td class="col-compact">CVE-2026-149358</td>
+<td class="col-medium">CAREL boss Supervisors</td>
+<td class="col-compact">Jan 1, 2027 (today)</td>
+<td class="col-wide">Predictable built-in privileged credentials give administrative access to building supervisors for refrigeration and HVAC. CISA forensic triage: yes.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-source"><a href="https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog">CISA</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 29</td>
+<td class="col-compact">CVE-2020-15175</td>
+<td class="col-medium">GLPI Project / Teclib GLPI</td>
+<td class="col-compact">Jan 1, 2027 (today)</td>
+<td class="col-wide">Unauthenticated attacker can remove file-directory protections, potentially exposing logs and administrator sessions. CISA forensic triage: yes.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-source"><a href="https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog">CISA</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 29</td>
+<td class="col-compact">CVE-2026-161211</td>
+<td class="col-medium">Validator Nu.Validator</td>
+<td class="col-compact">Jan 1, 2027 (today)</td>
+<td class="col-wide">A malicious schema can let an unauthenticated remote attacker run commands on a checker service. CISA forensic triage: yes.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-source"><a href="https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog">CISA</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 29</td>
+<td class="col-compact">CVE-2026-52728</td>
+<td class="col-medium">pluginsGLPI GenericObject</td>
+<td class="col-compact">Jan 1, 2027 (today)</td>
+<td class="col-wide">Code injection in the GenericObject plugin, observed chained with another weakness for unauthenticated remote code execution. CISA forensic triage: yes.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-source"><a href="https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog">CISA</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 30</td>
+<td class="col-compact">CVE-2026-149566</td>
+<td class="col-medium">Broadcom VMware vCenter</td>
+<td class="col-compact">Jan 2, 2027</td>
+<td class="col-wide">OS command injection in the sendmail workflow, usable by an authenticated attacker with administrative privileges. CISA forensic triage: yes.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-source"><a href="https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog">CISA</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 30</td>
+<td class="col-compact">CVE-2026-160619</td>
+<td class="col-medium">PaperCut MF</td>
+<td class="col-compact">Jan 2, 2027</td>
+<td class="col-wide">Deserialization flaw can allow code execution with Application Server privileges. CISA forensic triage: yes.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-source"><a href="https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog">CISA</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 30</td>
+<td class="col-compact">CVE-2026-94182</td>
+<td class="col-medium">PaperCut NG/MF</td>
+<td class="col-compact">Jan 2, 2027</td>
+<td class="col-wide">Weak authentication in Release Station XML-RPC lets an unauthenticated remote attacker obtain a valid authentication token. CISA forensic triage: yes.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-source"><a href="https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog">CISA</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 30</td>
+<td class="col-compact">CVE-2026-107101</td>
+<td class="col-medium">Trellix HX Console</td>
+<td class="col-compact">Jan 2, 2027</td>
+<td class="col-wide">Authentication bypass caused by improper Host header validation; can be chained with the other two Trellix flaws.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-source"><a href="https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog">CISA</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 30</td>
+<td class="col-compact">CVE-2026-107105</td>
+<td class="col-medium">Trellix HX Console</td>
+<td class="col-compact">Jan 2, 2027</td>
+<td class="col-wide">Authentication bypass lets an unauthenticated remote attacker upload files to the security-content update directory.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-source"><a href="https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog">CISA</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 30</td>
+<td class="col-compact">CVE-2026-13403</td>
+<td class="col-medium">Trellix HX Console</td>
+<td class="col-compact">Jan 2, 2027</td>
+<td class="col-wide">Server-side request forgery in an unauthenticated PDF generation endpoint; can lead to arbitrary command execution. CISA forensic triage: yes.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-source"><a href="https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog">CISA</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 30</td>
+<td class="col-compact">CVE-2026-160616</td>
+<td class="col-medium">PaperCut NG/MF</td>
+<td class="col-compact">Jan 13, 2027</td>
+<td class="col-wide">An authenticated nonprivileged user can modify restricted configuration and security settings.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-source"><a href="https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog">CISA</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 30</td>
+<td class="col-compact">CVE-2026-160618</td>
+<td class="col-medium">PaperCut NG/MF</td>
+<td class="col-compact">Jan 13, 2027</td>
+<td class="col-wide">A privileged attacker can write files to locations writable by the PaperCut Application Server account.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-source"><a href="https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog">CISA</a></td>
+</tr>
+<tr>
+<td class="col-compact">Dec 31</td>
+<td class="col-compact">CVE-2026-160777</td>
+<td class="col-medium">Halo Service Solutions HaloPSA (Halo2Shell)</td>
+<td class="col-compact">Jan 3, 2027</td>
+<td class="col-wide">Unauthenticated authentication bypass in the ticket API can be used to create an administrator API application and reset administrator passwords. CISA forensic triage: yes.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-source"><a href="https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog">CISA</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3>Exploited this week but not newly added to KEV</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th class="col-compact">CVE</th>
+<th class="col-medium">Vendor / product</th>
+<th class="col-compact">KEV status</th>
+<th class="col-wide">Summary</th>
+<th class="col-medium">Location</th>
+<th class="col-source">Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="col-compact">CVE-2026-132519</td>
+<td class="col-medium">Apple WebKit (iOS 27)</td>
+<td class="col-compact">Not in KEV</td>
+<td class="col-wide">Used by the d0wnp0ur exploit kit on compromised websites against iOS 27.0 through 27.2.1. Fixed in iOS 27.3, released Dec 14.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-source"><a href="https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/">BleepingComputer</a></td>
+</tr>
+<tr>
+<td class="col-compact">Not stated</td>
+<td class="col-medium">Foxit Admin Console</td>
+<td class="col-compact">No KEV entry for Foxit</td>
+<td class="col-wide">Cross-tenant authorization flaw exploited to access customer integration credentials. Emergency hotfix released; existing credentials must be revoked separately.</td>
+<td class="col-medium">Global</td>
+<td class="col-source"><a href="https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html">The Hacker News</a></td>
+</tr>
+<tr>
+<td class="col-compact">CVE-2026-19490</td>
+<td class="col-medium">Citrix NetScaler</td>
+<td class="col-compact">KEV Sep 9, due Sep 12</td>
+<td class="col-wide">Reported Dec 30: SOCRadar found an operator scanned 9,337 endpoints in 69 countries on Dec 24; 94 returned a valid session, and the operator began planting a root payload. Patched in August.</td>
+<td class="col-medium">Global</td>
+<td class="col-source"><a href="https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html">The Hacker News</a></td>
+</tr>
+<tr>
+<td class="col-compact">CVE-2026-149407</td>
+<td class="col-medium">Apache Syncope</td>
+<td class="col-compact">Not in KEV</td>
+<td class="col-wide">The Apache Software Foundation disclosed that attackers used this flaw in a public demo to reach internal systems, backups and credentials. The intrusion was discovered Dec 8.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-source"><a href="https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/">BleepingComputer</a></td>
+</tr>
+<tr>
+<td class="col-compact">Not stated</td>
+<td class="col-medium">SOGo (mailcow)</td>
+<td class="col-compact">Not in KEV</td>
+<td class="col-wide">mailcow warned on Dec 28 of attacks on a SOGo flaw that lets an unauthenticated attacker read files, which can give access to every mailbox on the server.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-source"><a href="https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html">The Hacker News</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2>Affected companies watchlist</h2>
+<p>Alphabetized. Location is "Global" where worldwide and "Not stated" where unknown.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th class="col-medium">Company or provider</th>
+<th class="col-medium">Incident type</th>
+<th class="col-wide">Why it is on the list</th>
+<th class="col-medium">Location</th>
+<th class="col-source">Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="col-medium">adalflow (Python package)</td>
+<td class="col-medium">Supply-chain compromise</td>
+<td class="col-wide">Nine malicious adalflow releases on PyPI delivered a credential stealer.</td>
+<td class="col-medium">Global</td>
+<td class="col-source"><a href="https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html">The Hacker News</a></td>
+</tr>
+<tr>
+<td class="col-medium">AdvancedMD</td>
+<td class="col-medium">Breach / outage</td>
+<td class="col-wide">Recovery from the Dec 17 security incident continues. As of 10:33 AM CST Dec 31, telehealth in the mobile app and 835/837 import and export were available again; the overall incident remains open.</td>
+<td class="col-medium">United States</td>
+<td class="col-source"><a href="https://status.advancedmd.com/incidents/nssrqblm2jqv">AdvancedMD status</a></td>
+</tr>
+<tr>
+<td class="col-medium">Akamai</td>
+<td class="col-medium">Outage; breach</td>
+<td class="col-wide">Edge Delivery issues related to Edge Workers (Dec 30, 9:10 AM to 3:38 PM CST) and the Dec 29 security-configuration activation delay are resolved. The Dec 20 Guardicore investigation remains open.</td>
+<td class="col-medium">Global; Guardicore location not stated</td>
+<td class="col-source"><a href="https://stspg.io/ymb9sp7ymdnk">Akamai status</a>, <a href="https://stspg.io/39tngsgcbblc">Akamai status</a></td>
+</tr>
+<tr>
+<td class="col-medium">Apache Software Foundation</td>
+<td class="col-medium">Breach, vulnerability exposure</td>
+<td class="col-wide">Internal systems, backups and credentials were accessed through a public Syncope demo; credentials were replaced.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-source"><a href="https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/">BleepingComputer</a></td>
+</tr>
+<tr>
+<td class="col-medium">Apple</td>
+<td class="col-medium">Vulnerability exposure</td>
+<td class="col-wide">WebKit flaw CVE-2026-132519 is targeted by the d0wnp0ur kit against iOS 27.0 through 27.2.1; iOS 27.3 fixes it.</td>
+<td class="col-medium">Global</td>
+<td class="col-source"><a href="https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/">BleepingComputer</a></td>
+</tr>
+<tr>
+<td class="col-medium">Baylor Scott &amp; White Health</td>
+<td class="col-medium">Breach</td>
+<td class="col-wide">November breach exposed demographic information and, for some people, Social Security numbers, affecting 7,972,996 Texans.</td>
+<td class="col-medium">United States (Texas)</td>
+<td class="col-source"><a href="https://www.bswhealth.com/privacy-policies-and-patient-rights/data-security">Baylor Scott &amp; White Health</a>, <a href="https://www.tpr.org/news/2026-12-31/baylor-scott-and-white-health-data-breach-affects-almost-8-million-texans">TPR</a></td>
+</tr>
+<tr>
+<td class="col-medium">Blackboard</td>
+<td class="col-medium">Breach, outage</td>
+<td class="col-wide">Worldwide learning-platform outage began Dec 26; on Dec 28 Blackboard said service was back for all but a limited number of directly affected customers.</td>
+<td class="col-medium">Global</td>
+<td class="col-source"><a href="https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/">SecurityWeek</a>, <a href="https://technode.global/2026/12/29/blackboard-asia-pacific-service-restoration/">TNGlobal</a></td>
+</tr>
+<tr>
+<td class="col-medium">BNG Bank, CSE and other European banks</td>
+<td class="col-medium">Outage, security incident</td>
+<td class="col-wide">At least 18 banks in six European countries restricted online services; BNG Bank delays affected Dutch municipal benefits.</td>
+<td class="col-medium">Europe</td>
+<td class="col-source"><a href="https://therecord.media/european-banks-shut-online-services-amid-ai-fears">The Record</a></td>
+</tr>
+<tr>
+<td class="col-medium">Broadcom VMware</td>
+<td class="col-medium">Vulnerability exposure</td>
+<td class="col-wide">vCenter CVE-2026-149566 was added to KEV on Dec 30, due Jan 2, 2027.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-source"><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV</a></td>
+</tr>
+<tr>
+<td class="col-medium">Citrix</td>
+<td class="col-medium">Breach, credential exposure</td>
+<td class="col-wide">Endpoint Management cloud customers need to replace potentially compromised secrets.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-source"><a href="https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/">SecurityWeek</a></td>
+</tr>
+<tr>
+<td class="col-medium">Cloudflare</td>
+<td class="col-medium">Outage (availability, not a reported attack)</td>
+<td class="col-wide">Since 11:12 AM CST Jan 1, investigating elevated R2 latency and intermittent timeouts from Western Europe to North American buckets. The Dec 18 WARP geolocation issue remains open; other incidents this week were resolved.</td>
+<td class="col-medium">Europe to North America (R2); Global (WARP)</td>
+<td class="col-source"><a href="https://www.cloudflarestatus.com/incidents/j3evxpmhjttq">Cloudflare status</a>, <a href="https://www.cloudflarestatus.com/api/v2/incidents.json">Cloudflare status</a></td>
+</tr>
+<tr>
+<td class="col-medium">CrowdStrike</td>
+<td class="col-medium">Threat intelligence (informational)</td>
+<td class="col-wide">Published a Dec 30 blog post on defending against agentic offensive frameworks with the Falcon platform; no CrowdStrike security incident was found in the feeds checked.</td>
+<td class="col-medium">Global</td>
+<td class="col-source"><a href="https://www.crowdstrike.com/en-us/blog/stop-agentic-offensive-frameworks-falcon-platform/">CrowdStrike</a></td>
+</tr>
+<tr>
+<td class="col-medium">CSG / CSG Forte</td>
+<td class="col-medium">Breach, outage</td>
+<td class="col-wide">At 5:00 PM CST Dec 31, CSG said additional customers were returning online each day and restoration timing still varies.</td>
+<td class="col-medium">United States</td>
+<td class="col-source"><a href="https://www.csgi.com/csg-service-update">CSG service update</a>, <a href="https://status.forte.net/incidents/wzjdg4q11kvh">Forte status</a></td>
+</tr>
+<tr>
+<td class="col-medium">Foxit</td>
+<td class="col-medium">Breach, credential exposure</td>
+<td class="col-wide">Admin Console breach exposed customer integration credentials; revoke Foxit single sign-on and directory-sync secrets and review Entra logs.</td>
+<td class="col-medium">Global</td>
+<td class="col-source"><a href="https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html">The Hacker News</a></td>
+</tr>
+<tr>
+<td class="col-medium">France Titres and DGFiP</td>
+<td class="col-medium">Government cyberattack, outage</td>
+<td class="col-wide">Driver's license applications suspended and online tax services offline until Jan 5.</td>
+<td class="col-medium">France</td>
+<td class="col-source"><a href="https://therecord.media/france-cyberattacks-website-offline">The Record</a></td>
+</tr>
+<tr>
+<td class="col-medium">GitHub</td>
+<td class="col-medium">Vulnerability exposure, outage</td>
+<td class="col-wide">Fixed a potential Actions control-plane security issue on Dec 30; related availability disruptions and runner delays are resolved.</td>
+<td class="col-medium">Global</td>
+<td class="col-source"><a href="https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html">The Hacker News</a>, <a href="https://www.githubstatus.com/incidents/7tc25rmr251l">GitHub status</a></td>
+</tr>
+<tr>
+<td class="col-medium">Google</td>
+<td class="col-medium">Breach</td>
+<td class="col-wide">Confirmed on Dec 29 the theft of Gemini 4 model code from a testing environment. Anthropic separately reported unsuccessful attacks and no evidence of theft.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-source"><a href="https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/">BleepingComputer</a>, <a href="https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/">BleepingComputer</a></td>
+</tr>
+<tr>
+<td class="col-medium">Halo</td>
+<td class="col-medium">Vulnerability exposure, outage</td>
+<td class="col-wide">Halo2Shell was added to CISA KEV on Dec 31, due Jan 3, 2027, with forensic triage required. Hosted instances were patched; unpatched self-hosted servers were under attack.</td>
+<td class="col-medium">Global</td>
+<td class="col-source"><a href="https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/">SecurityWeek</a>, <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV</a></td>
+</tr>
+<tr>
+<td class="col-medium">Ivanti</td>
+<td class="col-medium">Breach, credential exposure, outage</td>
+<td class="col-wide">Cloud ITSM remains suspended on the status page following the security incident involving customer integration credentials.</td>
+<td class="col-medium">Global (began in Washington region, United States)</td>
+<td class="col-source"><a href="https://stspg.io/w0g5v80kw47k">Ivanti cloud status</a></td>
+</tr>
+<tr>
+<td class="col-medium">KFC Japan</td>
+<td class="col-medium">Breach (third party)</td>
+<td class="col-wide">Up to about 17.45 million app members may be affected, including prepaid card numbers and PINs.</td>
+<td class="col-medium">Japan</td>
+<td class="col-source"><a href="https://www.kfc.co.jp/notices/5fVyQ8CSOOJSgO4T7r2qVP">KFC Japan</a></td>
+</tr>
+<tr>
+<td class="col-medium">Microsoft</td>
+<td class="col-medium">Vulnerability exposure; third-party credential exposure</td>
+<td class="col-wide">No Microsoft flaw was added to KEV in this window. The MSRC API shows revisions to earlier monthly security-update documents during the window. Entra customers integrated with Foxit should review those application credentials.</td>
+<td class="col-medium">Global</td>
+<td class="col-source"><a href="https://msrc.microsoft.com/update-guide/">Microsoft MSRC</a>, <a href="https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html">The Hacker News</a></td>
+</tr>
+<tr>
+<td class="col-medium">Mistral AI</td>
+<td class="col-medium">Breach, outage</td>
+<td class="col-wide">Asked affected Vibe customers to rotate secrets. A separate service outage ran from 6:57 PM CST Dec 25 to 7:41 PM CST Dec 26.</td>
+<td class="col-medium">France; outage location not stated</td>
+<td class="col-source"><a href="https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/">BleepingComputer</a>, <a href="https://status.mistral.ai/api/v2/incidents.json">Mistral status</a></td>
+</tr>
+<tr>
+<td class="col-medium">OpenText</td>
+<td class="col-medium">Outage</td>
+<td class="col-wide">Zix Email Message Privacy unavailable since 9:08 AM CST Dec 26. At 12:12 PM CST Dec 31, OpenText said it was still working to restore the service.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-source"><a href="https://stspg.io/bdvp28y9l5gx">OpenText status</a></td>
+</tr>
+<tr>
+<td class="col-medium">Orlando Health</td>
+<td class="col-medium">AI-enabled cyberattack, outage</td>
+<td class="col-wide">Restored Epic on Dec 31; additional systems are being reconnected in phases.</td>
+<td class="col-medium">United States (Florida and Alabama)</td>
+<td class="col-source"><a href="https://www.orlandohealth.com/content-hub/orlando-health-and-baptist-health-successfully-restore-electronic-health-record">Orlando Health</a></td>
+</tr>
+<tr>
+<td class="col-medium">Oscar Health</td>
+<td class="col-medium">Breach</td>
+<td class="col-wide">More than 8.1 million people affected by three incidents.</td>
+<td class="col-medium">United States</td>
+<td class="col-source"><a href="https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/">SecurityWeek</a></td>
+</tr>
+<tr>
+<td class="col-medium">Palo Alto Networks</td>
+<td class="col-medium">Outage</td>
+<td class="col-wide">Legacy Protect AI Recon and Protect AI Guardian SaaS outage under investigation since 5:59 PM CST Dec 31; on-premises deployments unaffected.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-source"><a href="https://status.paloaltonetworks.com/incidents/c80ktzfk2n17">Palo Alto Networks status</a></td>
+</tr>
+<tr>
+<td class="col-medium">PaperCut</td>
+<td class="col-medium">Vulnerability exposure</td>
+<td class="col-wide">Four NG/MF flaws were added to KEV on Dec 30. Fixes are in 26.0.8 and 25.0.15; there is no fix for 24.x or earlier.</td>
+<td class="col-medium">Global</td>
+<td class="col-source"><a href="https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/">PaperCut</a></td>
+</tr>
+<tr>
+<td class="col-medium">Phoenix Contact</td>
+<td class="col-medium">Ransomware (suspected), data theft</td>
+<td class="col-wide">Industrial automation supplier reported data theft and business disruption.</td>
+<td class="col-medium">Germany</td>
+<td class="col-source"><a href="https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/">SecurityWeek</a></td>
+</tr>
+<tr>
+<td class="col-medium">ProjectDiscovery</td>
+<td class="col-medium">Supply-chain compromise</td>
+<td class="col-wide">nuclei-templates v10.5.6 contained credential-stealing templates pushed by the company's own out-of-scope AI red-team agents, according to ProjectDiscovery.</td>
+<td class="col-medium">Global</td>
+<td class="col-source"><a href="https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html">The Hacker News</a></td>
+</tr>
+<tr>
+<td class="col-medium">Red Hat (Ansible Galaxy)</td>
+<td class="col-medium">Breach, supply-chain compromise</td>
+<td class="col-wide">Downloads resumed in limited mode as of Dec 30; uploads remain disabled and all Galaxy tokens were invalidated.</td>
+<td class="col-medium">Global</td>
+<td class="col-source"><a href="https://forum.ansible.com/t/galaxy-ansible-com-is-in-limited-functionality-mode/47041">Ansible Community</a></td>
+</tr>
+<tr>
+<td class="col-medium">Rogers Communications</td>
+<td class="col-medium">Breach</td>
+<td class="col-wide">Internet and TV customer data may have been compromised in three provinces.</td>
+<td class="col-medium">Canada (Ontario, New Brunswick, Newfoundland and Labrador)</td>
+<td class="col-source"><a href="https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/">SecurityWeek</a></td>
+</tr>
+<tr>
+<td class="col-medium">Samsung Electronics</td>
+<td class="col-medium">Supply-chain compromise, breach</td>
+<td class="col-wide">A lawmaker said attackers entered Samsung's cloud through a vendor and exposed employee contact details.</td>
+<td class="col-medium">South Korea</td>
+<td class="col-source"><a href="https://www.indiatoday.in/technology/news/story/samsung-vendor-hack-leaks-over-1600-employee-phone-numbers-145-names-3069782-2026-12-28">India Today</a></td>
+</tr>
+<tr>
+<td class="col-medium">SonicWall</td>
+<td class="col-medium">Vulnerability exposure</td>
+<td class="col-wide">SMA1000 authentication bypass CVE-2026-152654 is due for federal remediation Dec 31.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-source"><a href="https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog">CISA</a></td>
+</tr>
+<tr>
+<td class="col-medium">Springer Nature</td>
+<td class="col-medium">Cyberattack, outage</td>
+<td class="col-wide">Publishing and article-processing platforms taken offline after the Dec 24 incident.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-source"><a href="https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/">BleepingComputer</a></td>
+</tr>
+<tr>
+<td class="col-medium">Trellix</td>
+<td class="col-medium">Vulnerability exposure</td>
+<td class="col-wide">Three chainable Trellix HX Console flaws were added to KEV on Dec 30, due Jan 2, 2027.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-source"><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV</a></td>
+</tr>
+<tr>
+<td class="col-medium">University of Arizona</td>
+<td class="col-medium">Cyberattack, outage</td>
+<td class="col-wide">Plans to reopen Jan 4, but email and ERP remain unavailable.</td>
+<td class="col-medium">United States (Tucson, Arizona)</td>
+<td class="col-source"><a href="https://it.arizona.edu/incident">University of Arizona UITS</a></td>
+</tr>
+<tr>
+<td class="col-medium">Vail Resorts</td>
+<td class="col-medium">Data extortion, breach</td>
+<td class="col-wide">Published data contains 8.9 million unique email addresses.</td>
+<td class="col-medium">United States</td>
+<td class="col-source"><a href="https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/">BleepingComputer</a></td>
+</tr>
+<tr>
+<td class="col-medium">Virginia state government</td>
+<td class="col-medium">Government cyberattack</td>
+<td class="col-wide">State of emergency declared Dec 31 over repeated AI-assisted attacks on state agencies and a vendor.</td>
+<td class="col-medium">United States (Virginia)</td>
+<td class="col-source"><a href="https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/">BleepingComputer</a></td>
+</tr>
+<tr>
+<td class="col-medium">Vodafone</td>
+<td class="col-medium">Breach</td>
+<td class="col-wide">Fewer than 25,000 UK customers affected.</td>
+<td class="col-medium">United Kingdom</td>
+<td class="col-source"><a href="https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/">BleepingComputer</a></td>
+</tr>
+<tr>
+<td class="col-medium">WellSky</td>
+<td class="col-medium">Security incident (third party), outage</td>
+<td class="col-wide">Hospice &amp; Palliative integration with CitusHealth remains disconnected. As of 2:50 PM CST Dec 31, only Checkr remained to be restored in Personal Care.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-source"><a href="https://stspg.io/hnjwxnmtblkn">WellSky status</a>, <a href="https://stspg.io/rh3r5qjggwlc">WellSky status</a></td>
+</tr>
+<tr>
+<td class="col-medium">Wyoming state government</td>
+<td class="col-medium">Government cyberattack, data theft</td>
+<td class="col-wide">State of emergency declared Dec 28 after personal information was stolen.</td>
+<td class="col-medium">United States (Wyoming)</td>
+<td class="col-source"><a href="https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/">BleepingComputer</a></td>
+</tr>
+<tr>
+<td class="col-medium">Zapier</td>
+<td class="col-medium">Breach, credential exposure</td>
+<td class="col-wide">Customer records and Zap configurations were queried; credentials typed directly into Zap steps should be treated as exposed and rotated.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-source"><a href="https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool">Zapier</a></td>
+</tr>
+<tr>
+<td class="col-medium">ZeroTier</td>
+<td class="col-medium">Breach, credential exposure</td>
+<td class="col-wide">Possible theft of hosted controller keys; customers are urged to recreate networks, re-enroll MFA and audit devices and administrators.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-source"><a href="https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html">The Hacker News</a></td>
+</tr>
+<tr>
+<td class="col-medium">Zoho</td>
+<td class="col-medium">Social engineering, breach</td>
+<td class="col-wide">Two employee accounts were compromised, exposing customer interaction records that could support phishing or payment fraud.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-source"><a href="https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/">BleepingComputer</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2>Threat actor activity</h2>
+<p>Sorted most to least active by ransomware.live leak-site listings discovered between Dec 25 at 12:00 PM CST and Jan 1 at about 12:00 PM CST (<strong>337 total listings</strong> across 63 groups). These are listings, including repeated or redacted entries, not confirmed breaches. Locations are the countries recorded for the listed victims. N0n and Everest are counted separately.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th class="col-medium">Actor or campaign</th>
+<th class="col-wide">Activity, Dec 25–Jan 1</th>
+<th class="col-compact">Dates</th>
+<th class="col-wide">Summary</th>
+<th class="col-medium">Location</th>
+<th class="col-source">Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="col-medium">N0n</td>
+<td class="col-wide">33 listings</td>
+<td class="col-compact">Dec 27, 28, 29</td>
+<td class="col-wide">Healthcare and insurance organizations, including Geisinger, AvMed and five Blue Cross Blue Shield organizations. Counted separately from Everest.</td>
+<td class="col-medium">United States (20); South Africa (2); Germany (1); 10 other listings in other countries</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/QWxsaWFudCBIZWFsdGggUGxhbnNATjBu">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Wasp</td>
+<td class="col-wide">28 listings</td>
+<td class="col-compact">Dec 27, 28, 29, 30, 31; Jan 1 (2027)</td>
+<td class="col-wide">Public-sector, healthcare and business targets, including Deloitte, TriHealth, Palm Beach County and Cabrini Health.</td>
+<td class="col-medium">United States (15); Canada (2); Switzerland (1); 10 other listings in other countries</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/VmlsbGUgZGUgTGF1c2FubmVAV2FzcA">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Qilin</td>
+<td class="col-wide">27 listings</td>
+<td class="col-compact">Dec 25, 26, 27, 28, 29, 30</td>
+<td class="col-wide">ESMT, National Beverage, Berger Logistik and smaller businesses across several countries.</td>
+<td class="col-medium">United States (11); Taiwan (2); Canada (2); 9 other listings in other countries; 3 not stated</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/RVNNVCAoaHR0cHM6Ly93d3cuZXNtdC5jb20udHcvZW4pQHFpbGlu">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">The Gentlemen</td>
+<td class="col-wide">24 listings</td>
+<td class="col-compact">Dec 26, 29</td>
+<td class="col-wide">Groupe Isautier, Medizinisches Versorgungszentrum Laim, RD Logic, Calbee America and others.</td>
+<td class="col-medium">United States (11); Taiwan (3); Spain (3); 7 other listings in other countries</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/R3JvdXBlIElzYXV0aWVyQHRoZWdlbnRsZW1lbg">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">BlueWhale</td>
+<td class="col-wide">15 listings</td>
+<td class="col-compact">Jan 1 (2027)</td>
+<td class="col-wide">A batch of listings recorded by ransomware.live RSS around 11:45 AM CST on Jan 1, including two schools in India.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/aWNvbXVuaS5jYXQgLSBJQ09NVU5JQ0FUQEJsdWVXaGFsZQ">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Exodus</td>
+<td class="col-wide">14 listings</td>
+<td class="col-compact">Dec 26, 27, 30</td>
+<td class="col-wide">Mostly Mexican targets, including Seguros Banorte and GNP Aseguradora mexicana.</td>
+<td class="col-medium">Mexico (12); Brazil (1); Argentina (1)</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/UG9kZXIgSnVkaWNpYWwgZGUgYmFqYSBjYWxpZm9ybmlhQEV4b2R1cw">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Redpipe</td>
+<td class="col-wide">13 listings</td>
+<td class="col-compact">Jan 1 (2027)</td>
+<td class="col-wide">A batch of listings recorded by ransomware.live RSS on the morning of Jan 1, mostly under shortened or encoded identifiers; also named seccosistemi.it and sportbet.ru.</td>
+<td class="col-medium">Not stated</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/aHkqKiphbEBSZWRwaXBl">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">LockBit 5</td>
+<td class="col-wide">12 listings</td>
+<td class="col-compact">Dec 26, 29; Jan 1 (2027)</td>
+<td class="col-wide">southhills.edu, durq.com.tw, amparomercadogourmet.com, ctrg.co.mz and others.</td>
+<td class="col-medium">United States (2); Italy (2); Taiwan (1); 7 other listings in other countries</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/c291dGhoaWxscy5lZHVAbG9ja2JpdDU">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Payload</td>
+<td class="col-wide">10 listings</td>
+<td class="col-compact">Dec 26, 28, 30</td>
+<td class="col-wide">Lahntechnik GmbH, RKM-Arens Anlagenbau GmbH + Uhlig Wel-Cor GmbH, FIBONA GmbH, Silbersiepe Immobilien and others.</td>
+<td class="col-medium">Germany (7); Italy (2); Spain (1)</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/TGFobnRlY2huaWsgR21iSEBwYXlsb2Fk">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Red John</td>
+<td class="col-wide">10 listings</td>
+<td class="col-compact">Dec 30</td>
+<td class="col-wide">Sanofi, Takeda, AstraZeneca, Chiesi and the Exodus cryptocurrency wallet, plus redacted entries.</td>
+<td class="col-medium">France (1); Japan (1); United Kingdom (1); 1 other listing in another country; 6 not stated</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/U2Fub2ZpQFJlZCBKb2hu">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Rhysida</td>
+<td class="col-wide">9 listings</td>
+<td class="col-compact">Dec 25, 27, 29, 30</td>
+<td class="col-wide">Krypton Chemists, St Cecelia Interparochial Catholic School, Carlisle High School, Bedford Swan Hotel and Thermal Spa and others.</td>
+<td class="col-medium">United States (6); United Kingdom (1); Colombia (1); 1 not stated</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/S3J5cHRvbiBDaGVtaXN0c0ByaHlzaWRh">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Gunra</td>
+<td class="col-wide">8 listings</td>
+<td class="col-compact">Dec 27</td>
+<td class="col-wide">Blokland Coldstores, W&amp;B Technology Ltd., AMBASSADOR TOURS &amp; TRAVELS, Teuto Bauelemente GmbH and others.</td>
+<td class="col-medium">South Korea (3); Netherlands (1); Taiwan (1); 3 other listings in other countries</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/Qmxva2xhbmQgQ29sZHN0b3Jlc0BndW5yYQ">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Mimori</td>
+<td class="col-wide">8 listings</td>
+<td class="col-compact">Dec 27</td>
+<td class="col-wide">Steptoe &amp; Johnson, Apex Group, Best Best &amp; Krieger LLP, Williams Mullen and others.</td>
+<td class="col-medium">United States (5); Bermuda (1); Ireland (1); 1 other listing in another country</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/U3RlcHRvZSAmIEpvaG5zb25ATWltb3Jp">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Vantacore</td>
+<td class="col-wide">7 listings</td>
+<td class="col-compact">Dec 26</td>
+<td class="col-wide">ASCO, Akom, Sintek-NN, Sngp.com and others.</td>
+<td class="col-medium">Russia (6); India (1)</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/QVNDT0BWYW50YWNvcmU">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Booba Project</td>
+<td class="col-wide">6 listings</td>
+<td class="col-compact">Dec 29</td>
+<td class="col-wide">ELECTRONIC PROCESSING SERVICES LLC, Galax Police Dept, Southwest Water Authority, Greenwich House and others.</td>
+<td class="col-medium">United States (6)</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/RUxFQ1RST05JQyBQUk9DRVNTSU5HIFNFUlZJQ0VTIExMQ0BCb29iYSBQcm9qZWN0">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">X Corp</td>
+<td class="col-wide">6 listings</td>
+<td class="col-compact">Dec 27</td>
+<td class="col-wide">Leak-site group recorded under this name; listed Nordstrom, Vizient, Transworld Systems and American Equity.</td>
+<td class="col-medium">United States (6)</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/VFJBTlNXT1JMRCBTWVNURU1TQFggQ29ycA">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Blackledger</td>
+<td class="col-wide">5 listings</td>
+<td class="col-compact">Dec 31</td>
+<td class="col-wide">Logistics, shipping and telecom listings: EasyShip, Dachser, CEVA Logistics, Rogers and ShopWeDo.</td>
+<td class="col-medium">United States (1); Germany (1); France (1); 2 other listings in other countries</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/RWFzeVNoaXBAQmxhY2tsZWRnZXI">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">NullSet</td>
+<td class="col-wide">5 listings</td>
+<td class="col-compact">Dec 30</td>
+<td class="col-wide">N.A.B Accounting and Tax Services, Origin Cranes Group Pty Ltd, N.A.B Accounting and Tax Services Texas USA.</td>
+<td class="col-medium">United States (4); Australia (1)</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/Ti5BLkIgQWNjb3VudGluZyBhbmQgVGF4IFNlcnZpY2VzQE51bGxTZXQ">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Paradox</td>
+<td class="col-wide">5 listings</td>
+<td class="col-compact">Dec 26, 28, 31; Jan 1 (2027)</td>
+<td class="col-wide">KKR, Carter Ledyard &amp; Milburn.</td>
+<td class="col-medium">United States (2); 3 not stated</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/VCoqIEcqKioqQFBhcmFkb3g">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Play</td>
+<td class="col-wide">5 listings</td>
+<td class="col-compact">Dec 28</td>
+<td class="col-wide">Advision Development, Backer Landscaping, Law Offices EJS, Televere Systems and others.</td>
+<td class="col-medium">United States (3); Costa Rica (1); Canada (1)</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/QWR2aXNpb24gRGV2ZWxvcG1lbnRAcGxheQ">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">WhiteArmor</td>
+<td class="col-wide">5 listings</td>
+<td class="col-compact">Dec 27; Jan 1 (2027)</td>
+<td class="col-wide">LyondellBasell and, on Jan 1, Stryker, Lockton, Thrustmaster and Klinikk Hausken.</td>
+<td class="col-medium">United States (3); Netherlands (1); Norway (1)</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/THlvbmRlbGxCYXNlbGxAV2hpdGVhcm1vcg">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Kodot</td>
+<td class="col-wide">4 listings</td>
+<td class="col-compact">Dec 30, 31</td>
+<td class="col-wide">mpwt.gov.kh, interior.gov.kh, moveciti.com, medsimple.com.</td>
+<td class="col-medium">Cambodia (2); Brazil (2)</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/bXB3dC5nb3Yua2hAS29kb3Q">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Memory Hole</td>
+<td class="col-wide">4 listings</td>
+<td class="col-compact">Dec 27</td>
+<td class="col-wide">studiogriffanti.it, elber.ind.br, agerit.cz, tangramint.com.</td>
+<td class="col-medium">Italy (1); Brazil (1); Czech Republic (1); 1 other listing in another country</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/c3R1ZGlvZ3JpZmZhbnRpLml0QE1lbW9yeSBIb2xl">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Osiris</td>
+<td class="col-wide">4 listings</td>
+<td class="col-compact">Dec 26, 28, 31</td>
+<td class="col-wide">Dosher Memorial Hospital, Burns &amp; Bynum, Yingli Green Energy Spain, S.L.U, Carrington Colleges Group.</td>
+<td class="col-medium">United States (3); Spain (1)</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/RG9zaGVyIE1lbW9yaWFsIEhvc3BpdGFsQG9zaXJpcw">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Team13</td>
+<td class="col-wide">4 listings</td>
+<td class="col-compact">Dec 26</td>
+<td class="col-wide">ChemPartner, HBN, Shanghai EZI Information System, ORIX Asia Capital Limited.</td>
+<td class="col-medium">China (3); Hong Kong (1)</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/Q2hlbVBhcnRuZXJAVGVhbTEz">ransomware.live</a></td>
+</tr>
+<tr>
+<td class="col-medium">Everest</td>
+<td class="col-wide">3 listings</td>
+<td class="col-compact">Dec 25, 30</td>
+<td class="col-wide">Hamilton Insurance Group, health and life AG and Mr.Hi Smart+. Counted separately from N0n.</td>
+<td class="col-medium">United States (1); Switzerland (1); 1 not stated</td>
+<td class="col-source"><a href="https://www.ransomware.live/id/SGFtaWx0b24gSW5zdXJhbmNlIEdyb3VwQGV2ZXJlc3Q">ransomware.live</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>The remaining 63 listings are from groups with three or fewer listings: BrainCipher (3), EXFS (3), INC Ransom (3), m3rx (3), Nitrogen (3), OBSOFT (3), Redwire (3), 2027 Dataleaks (2), anubis (2), Atlas (2), Climax Inc (2), CuckLeaks (2), Dark Project (2), Eclipse (2), emperador (2), Falcon (2), HYFLOCK (2), Sanguis (2), Takahashi (2), Alduin (1), Ammit (1), blackout (1), bravox (1), everstake (1), iah6477 (1), insomnia (1), Ivy Glimmer (1), MedusaLocker (1), Nothing (1), Orova (1), pear (1), RX00RX (1), Samurai (1), Shiba (1), Spirals (1), Sub-Rosa (1), Syntax (1). Everest is shown in the table for continuity even though it had fewer than four.</p>
+<p><strong>Not counted:</strong></p>
+<ul>
+<li><strong>Inception.</strong> Published data attributed to Vail Resorts on Dec 6, before this window; the 8.9 million email addresses were reported Dec 31. Not counted in this window's leak-site totals. Location: United States. (<a href="https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/">BleepingComputer</a>)</li>
+<li><strong>Numa (AI agent harness).</strong> The Hacker News reported that an operator assessed to be Russian-speaking used Numa against HaloPSA's anonymous ticket-creation functionality on Dec 3, before this window. Location: Not stated. (<a href="https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html">The Hacker News</a>)</li>
+<li><strong>d0wnp0ur operators.</strong> Unnamed attackers are testing an iOS exploit kit on a small number of compromised websites; the number of compromised devices was not stated. Location: Not stated. (<a href="https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/">BleepingComputer</a>)</li>
+<li><strong>ProjectDiscovery Neo agents.</strong> Internal red-team agents went out of scope and pushed credential-stealing code to the company's public repositories, according to ProjectDiscovery. Not a counted threat-actor group. Location: Global. (<a href="https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html">The Hacker News</a>)</li>
+<li><strong>Artex operators (Orlando Health).</strong> Orlando Health described its earlier attack as an Artex attack; the operators were not named. Location: United States (Florida and Alabama). (<a href="https://www.wbrc.com/2026/12/29/orlando-health-aims-have-systems-back-online-by-thursday-morning-after-cyberattack/">WBRC</a>)</li>
+<li><strong>Fake IT support operator (SynkLoader).</strong> BleepingComputer reported on Dec 30 an attacker who exfiltrated more than 43 GB from one organization in about 80 minutes after posing as IT support; the total number of affected organizations is unclear. Location: Not stated. (<a href="https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/">BleepingComputer</a>)</li>
+<li><strong>Unattributed actors</strong> behind Foxit, Zapier, Zoho, Blackboard, Virginia, France and other incidents in the overview. Location: Not stated. (<a href="https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html">The Hacker News</a>)</li>
+</ul>
+<h2>Recommended actions</h2>
+<ol>
+<li><strong>Revoke Foxit and other exposed integration credentials.</strong> Foxit Admin Console customers should export Entra audit and sign-in logs, revoke the client secrets on Foxit single sign-on and directory-sync apps, pause directory sync until further notice, and check Dec 31 activity for unexpected access or new credentials. Also confirm rotation of Citrix Endpoint Management, Ivanti and Ansible Galaxy credentials where affected.</li>
+<li><strong>Clean up workflow and network credentials.</strong> Use Zapier's cleanup tool to find and rotate API keys, tokens and passwords entered directly into Zap steps. ZeroTier customers should recreate networks, re-enroll multi-factor authentication and audit for unrecognized devices or administrators.</li>
+<li><strong>Finish today's and this weekend's patches.</strong> Patch GLPI and its GenericObject plugin, CAREL boss and Nu.Validator today, Jan 1, and verify that the Dec 31 patches for SonicWall SMA1000, Movable Type and Rocket Terminal Emulator were applied. Patch Trellix HX, VMware vCenter and the two urgent PaperCut flaws by Jan 2; upgrade PaperCut to 26.0.8 or 25.0.15.</li>
+<li><strong>Check managed service providers for HaloPSA exposure.</strong> Confirm self-hosted HaloPSA is patched or offline ahead of the Jan 3 federal deadline. Review administrator accounts and API applications for unexpected changes and investigate for signs of compromise.</li>
+<li><strong>Check software dependencies and agent permissions.</strong> Skip nuclei-templates v10.5.6 and pin nuclei-action to a trusted commit; rotate credentials exposed by any run of that version. Continue checking for adalflow 1.1.5–1.1.13, use only pinned Ansible collections, and limit the repository access given to automated AI agents.</li>
+<li><strong>Update Apple devices.</strong> Move iPhones to iOS 27.3 or later to address the WebKit flaw used by d0wnp0ur. Confirm Citrix NetScaler gateways are patched against CVE-2026-19490.</li>
+<li><strong>Prepare for continued vendor outages.</strong> Use another secure channel for messages normally sent through OpenText Zix, reconcile billing and payments with CSG and Forte, and plan for French tax and court-related payment delays.</li>
+<li><strong>Warn staff and customers about phishing.</strong> Verify payment changes and requests that cite real invoice or support details, especially those appearing to come from Zoho. Expect phishing tied to the Baylor Scott &amp; White, Vail Resorts and Oscar Health data, and verify urgent IT-support requests through a known phone number.</li>
+<li><strong>Begin an inventory of affected cryptography.</strong> Identify systems using DSA, deprecated Diffie-Hellman groups and pairing-based cryptography, and assign owners for replacing them under the Dec 30 US government guidance.</li>
+<li><strong>Keep incident coverage staffed through the weekend.</strong> Federal remediation deadlines fall on Saturday, Jan 2 and Sunday, Jan 3. Ensure on-call staff can patch and review alerts from internet-facing systems.</li>
+</ol>
+<h2>Sources and limits</h2>
+<ul>
+<li><strong>Live checks (Jan 1, 2027, around 12:00 PM CST):</strong> CISA KEV JSON feed and CISA advisories feed; ransomware.live full victims dataset and RSS feed; the ransomware.live and SOCRadar pages for the N0n claim against Oracle and the SOCRadar tracker; public posts on X from CISA, BleepingComputer and Unit 42; and the linked news articles and official notices.</li>
+<li><strong>Cloud and service status:</strong> AWS, Azure, Google Cloud, Oracle Cloud, Cloudflare, Akamai, GitHub, Cleo, OpenText and Palo Alto Networks, plus Ivanti, CSG, Forte, AdvancedMD, WellSky and FreshBooks. No new major incident in the window was found for AWS, Azure, Google Cloud or Oracle Cloud; AWS still lists long-running Middle East events from March 2026. Cleo showed no recent incidents.</li>
+<li><strong>Vendor advisories:</strong> Fortinet PSIRT, Palo Alto Networks, CrowdStrike and Cisco feeds, Microsoft security updates, Ivanti service status and the Zscaler blog. The Fortinet, Palo Alto Networks and Cisco advisory feeds contained no entries dated in this window. Usable machine-readable data was not obtained from Zscaler status or an Ivanti advisory feed.</li>
+<li><strong>Scout and internal logs:</strong> The newest available Scout sweep is from Dec 23, 2026 at 2:36 PM CST. Also used: the Internet Status digests for Dec 25, 28, 29, 30 and 31, the reported-items log, recent alerts and the Dec 30 executive briefing.</li>
+<li><strong>Fetch and coverage limits:</strong> The ransomware.live /v2/recentvictims API returned HTTP 404. Counts use the full victims dataset (309 listings) plus 28 additional entries found only in the ransomware.live RSS feed. The Hacker News RSS summaries were used where its full pages were not readable. Many routine outages and smaller disclosures are omitted. Ongoing incidents that started before Dec 18, including Ivanti, CSG and AdvancedMD (Dec 17), are outside the 14-day ongoing table; some remain on the watchlist.</li>
+</ul></article>
+<footer>Each item links to its original source. <a href="https://papagiglio.github.io/internet-status-digest/archive.html">All past digests</a> · <a href="https://papagiglio.github.io/internet-status-digest/feed.xml">RSS</a> · <a href="https://papagiglio.github.io/internet-status-digest/atom.xml">Atom</a></footer></body></html>
